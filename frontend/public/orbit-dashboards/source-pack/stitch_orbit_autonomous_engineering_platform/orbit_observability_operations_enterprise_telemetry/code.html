@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#d3c6a5","tertiary-fixed-dim":"#c9c4da","surface-container-lowest":"#0f0e0c","sidebar":"#0D1214","on-primary-fixed":"#211b07","on-surface-variant":"#cdc6b9","surface-container-highest":"#363432","success":"#64B89A","on-secondary-fixed":"#00201e","border":"#28383B","on-secondary":"#061514","on-surface":"#F0F2EF","surface":"#101719","surface-container":"#211f1d","error":"#CB7373","outline-variant":"#4b463d","inverse-on-surface":"#32302e","secondary":"#73d7ce","background":"#080B0C","on-tertiary-fixed-variant":"#474557","on-primary":"#373019","primary":"#eee0bf","surface-raised":"#162023","surface-container-low":"#1d1b19","on-error-container":"#ffdad6","on-tertiary-fixed":"#1c1a2a","on-primary-fixed-variant":"#4f462e","outline":"#969085","primary-fixed":"#efe1c0","selected":"#1B292C","tertiary-fixed":"#e5dff6","secondary-container":"#00837c","on-secondary-container":"#f3fffd","violet":"#B7A3D4","on-tertiary":"#312e3f","on-secondary-fixed-variant":"#00504b","error-container":"#93000a","on-error":"#690005","on-background":"#F0F2EF","surface-container-high":"#2b2a27","on-primary-container":"#5a5137","primary-fixed-dim":"#d3c6a5","secondary-fixed-dim":"#73d7ce","inverse-primary":"#675e43","surface-dim":"#141311","tertiary-container":"#c7c2d8","primary-container":"#d1c4a4","warning":"#D1AC69","tertiary":"#e3def5","on-tertiary-container":"#524f62","surface-variant":"#363432","inverse-surface":"#e7e2dd","surface-bright":"#3b3936","text-secondary":"#A2B1B4","secondary-fixed":"#90f3eb"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","lg":"24px","margin":"1.5rem","xl":"32px","gutter-desktop":"1rem","xs":"4px","sm":"8px","space-lg":"1.5rem","margin-desktop":"1.5rem","gutter":"1rem","space-md":"1rem","space-sm":"0.5rem","desktop":"{'sidebar': '240px', 'header': '56px', 'gutter': '16px'}","space-xl":"2rem","md":"16px"},"fontFamily":{"body-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"code-md":["JetBrains Mono"],"label-md":["Inter"],"headline-md":["Manrope"],"headline-lg":["Manrope"],"body-sm":["Inter"],"headline-lg-mobile":["Manrope"],"headline-sm":["Manrope"]},"fontSize":{"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"1.55","fontWeight":"400"}],"code-md":["13px",{"lineHeight":"1.6","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"1.35","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"1.3","fontWeight":"650"}],"headline-lg":["32px",{"lineHeight":"1.2","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 left-0 right-0 h-14 bg-sidebar z-40 px-gutter flex items-center justify-between border-b border-border shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><svg class="w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="currentColor" fill-opacity="0.6" r="3"></circle><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-25 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.5" stroke-dasharray="3 3" transform="rotate(35 12 12)"></ellipse></svg><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">ORBIT</span><span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded-full bg-primary-container/20 text-primary uppercase font-bold tracking-wider">OBSIDIAN</span></div><div class="h-4 w-px bg-border"></div><div class="flex items-center gap-space-xs px-space-xs py-1 rounded bg-surface hover:bg-surface-raised cursor-pointer transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-code-md text-code-md text-on-surface font-medium truncate max-w-[180px]">Project Phoenix / Core</span><span class="material-symbols-outlined text-[16px] text-text-secondary">expand_more</span></div></div><div class="hidden md:flex items-center flex-1 max-w-lg mx-space-lg"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-space-xs text-[18px] text-text-secondary">search</span><input class="w-full h-8 pl-8 pr-12 rounded bg-surface text-on-surface font-body-sm text-body-sm placeholder:text-text-secondary border border-border focus:outline-none focus:border-secondary transition-colors" placeholder="Search telemetry, artifacts, nodes, traces..." type="text"/><kbd class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-raised font-code-md text-[10px] text-text-secondary border border-border">⌘K</kbd></div></div><div class="flex items-center gap-space-sm"><div class="hidden xl:flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface border border-border"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-code-md text-label-sm text-text-secondary">Gemini 1.5 Pro &amp; Ollama · Optimal</span></div><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors relative" title="Notifications"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-sidebar"></span></button><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Command Palette"><span class="material-symbols-outlined text-[20px]">terminal</span></button><button class="hidden sm:flex items-center gap-1.5 h-7 px-3 rounded bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors"><span class="material-symbols-outlined text-[16px]">add</span><span>New Project</span></button><div class="h-4 w-px bg-border hidden sm:block"></div><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden 2xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-none">Alex Vance</span><span class="font-body-sm text-[10px] text-text-secondary leading-none mt-0.5">Lead Architect</span></div></div></div></header><aside class="fixed left-0 top-14 bottom-0 w-60 bg-sidebar z-30 flex flex-col border-r border-border overflow-hidden"><nav class="flex-1 overflow-y-auto py-space-sm px-space-xs space-y-space-md" data-active-classes="bg-selected text-secondary font-semibold border-l-2 border-secondary"><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Command</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="orbit-command-center" href="#"><span class="truncate">Command Center</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-portfolio" href="#"><span class="truncate">Project Portfolio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="attention-queue" href="#"><span class="truncate">Attention Queue</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Discover &amp; Design</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-intake" href="#"><span class="truncate">Project Intake</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="intelligence-report" href="#"><span class="truncate">Intelligence Report</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="requirements-engineering-studio" href="#"><span class="truncate">Requirements Engineering Studio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="clarifications" href="#"><span class="truncate">Clarifications</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="specification" href="#"><span class="truncate">Specification</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-decisions" href="#"><span class="truncate">Project Decisions</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="architecture-studio" href="#"><span class="truncate">Architecture Studio</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Plan &amp; Deliver</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="implementation-planning" href="#"><span class="truncate">Implementation Planning</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="resource-allocation" href="#"><span class="truncate">Resource Allocation</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="workforce" href="#"><span class="truncate">Workforce</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="engineering-studio-ide" href="#"><span class="truncate">Engineering Studio IDE</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="testing" href="#"><span class="truncate">Testing &amp; QA</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="deployment" href="#"><span class="truncate">Deployment Pipeline</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Intelligence &amp; Ops</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-agents" href="#"><span class="truncate">AI Agents</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="mcp-integrations" href="#"><span class="truncate">MCP Integrations</span></a><a aria-current="page" class="flex items-center px-2.5 py-1.5 rounded transition-colors bg-selected text-secondary font-semibold border-l-2 border-secondary" data-path="observability-and-operations" href="#"><span class="truncate">Observability &amp; Operations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="log-management" href="#"><span class="truncate">Log Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-execution-history" href="#"><span class="truncate">Execution History</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="background-jobs" href="#"><span class="truncate">Background Jobs</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Governance &amp; Admin</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="governance" href="#"><span class="truncate">Governance</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="evaluations" href="#"><span class="truncate">Evaluations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="master-management" href="#"><span class="truncate">Master Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="truncate">Settings</span></a></div></nav><div class="p-space-xs border-t border-border bg-sidebar flex items-center justify-between"><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-success animate-pulse"></span><span class="font-code-md text-[11px] text-text-secondary truncate">Backend · 14ms</span></div><button class="p-1 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Collapse Navigation"><span class="material-symbols-outlined text-[16px]">first_page</span></button></div></aside><div class="pl-60 pr-12 min-h-screen"><main class="relative w-full pt-14 px-gutter pb-xl"><div class="flex flex-col w-full gap-space-md text-on-surface">
+<!-- TOP CONSOLE / LOG MANAGEMENT BANNER -->
+<section class="w-full bg-surface rounded-xl p-space-md shadow-md flex flex-col gap-space-md border border-border/40">
+  <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm pb-2 border-b border-border/30">
+    <div class="flex flex-col gap-1">
+      <div class="flex items-center gap-2">
+        <span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Operations</span>
+        <span class="text-text-secondary/40 font-code-md text-label-sm">/</span>
+        <span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Log Management</span>
+        <span class="w-1 h-1 rounded-full bg-secondary"></span>
+        <span class="font-code-md text-[11px] text-success bg-surface-raised px-2 py-0.5 rounded-full flex items-center gap-1">
+          <span class="w-1.5 h-1.5 rounded-full bg-success animate-pulse"></span>
+          BACKEND CONNECTED
+        </span>
+      </div>
+      <div class="flex items-baseline gap-3 flex-wrap">
+        <h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">Log Management</h1>
+        <span class="font-body-sm text-body-sm text-text-secondary">Investigate system events, execution traces and operational activity.</span>
+      </div>
+    </div>
+    <div class="flex items-center gap-2 flex-wrap">
+      <button id="exportLogsBtn" class="flex items-center gap-1.5 h-8 px-3 rounded bg-surface hover:bg-surface-raised text-on-surface font-label-md text-label-md border border-border transition-colors shadow-sm">
+        <span class="material-symbols-outlined text-[16px] text-text-secondary">download</span>
+        <span>Export ↓</span>
+      </button>
+      <button class="flex items-center gap-1.5 h-8 px-3 rounded bg-surface hover:bg-surface-raised text-text-secondary hover:text-on-surface font-label-md text-label-md border border-border transition-colors shadow-sm">
+        <span class="material-symbols-outlined text-[16px]">settings</span>
+        <span>Settings ⚙</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- CONTROL STRIP -->
+  <div class="flex flex-wrap items-center justify-between gap-space-sm font-label-md text-label-md">
+    <div class="flex items-center gap-space-sm flex-wrap">
+      <!-- Project Indicator -->
+      <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-raised text-on-surface border border-border">
+        <span class="w-2 h-2 rounded-full bg-primary"></span>
+        <span class="font-code-md text-body-sm">Selected Project: PRJ-451</span>
+      </div>
+      <!-- Time segmented toggle -->
+      <div class="inline-flex p-0.5 rounded-lg bg-surface-raised text-text-secondary border border-border">
+        <button class="px-2.5 py-1 rounded bg-selected text-secondary font-semibold transition-colors">All Time</button>
+        <button class="px-2.5 py-1 rounded hover:text-on-surface transition-colors">15m</button>
+        <button class="px-2.5 py-1 rounded hover:text-on-surface transition-colors">1h</button>
+        <button class="px-2.5 py-1 rounded hover:text-on-surface transition-colors">24h</button>
+        <button class="px-2.5 py-1 rounded hover:text-on-surface transition-colors">7d</button>
+      </div>
+    </div>
+    <div>
+      <button id="liveTailBtn" class="flex items-center gap-1.5 h-8 px-3.5 rounded bg-surface hover:bg-surface-raised text-text-secondary hover:text-secondary border border-border font-label-md text-label-md transition-all shadow-sm">
+        <span class="material-symbols-outlined text-[16px]">play_arrow</span>
+        <span>Live Tail ▷</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- TOP 4 METRIC CARDS -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+  <!-- Card 1: Project Activity -->
+  <div class="bg-surface rounded-xl p-space-md border border-border/40 shadow-sm flex flex-col justify-between">
+    <span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Project Activity</span>
+    <div class="my-3">
+      <span id="log-metric-activity" class="font-headline-lg text-headline-lg font-bold text-on-surface">15</span>
+    </div>
+    <span class="text-text-secondary font-body-sm text-body-sm">Recorded activities</span>
+  </div>
+
+  <!-- Card 2: AI Executions -->
+  <div class="bg-surface rounded-xl p-space-md border border-border/40 shadow-sm flex flex-col justify-between">
+    <span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">AI Executions</span>
+    <div class="my-3">
+      <span id="log-metric-executions" class="font-headline-lg text-headline-lg font-bold text-primary">04</span>
+    </div>
+    <span class="text-text-secondary font-body-sm text-body-sm">Execution records</span>
+  </div>
+
+  <!-- Card 3: Background Jobs -->
+  <div class="bg-surface rounded-xl p-space-md border border-border/40 shadow-sm flex flex-col justify-between">
+    <span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Background Jobs</span>
+    <div class="my-3">
+      <span id="log-metric-jobs" class="font-headline-lg text-headline-lg font-bold text-secondary">01</span>
+    </div>
+    <span class="text-text-secondary font-body-sm text-body-sm">Recorded jobs</span>
+  </div>
+
+  <!-- Card 4: Incidents -->
+  <div class="bg-surface rounded-xl p-space-md border border-border/40 shadow-sm flex flex-col justify-between">
+    <span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Incidents</span>
+    <div class="my-3">
+      <span id="log-metric-incidents" class="font-headline-lg text-headline-lg font-bold text-text-secondary">—</span>
+    </div>
+    <span class="text-text-secondary font-body-sm text-body-sm">Not evaluated</span>
+  </div>
+</div>
+
+<!-- MIDDLE SECTION: EXECUTION BREAKDOWN & OPERATIONAL INTELLIGENCE -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+  <!-- Left Panel: Execution Breakdown -->
+  <div class="lg:col-span-7 bg-surface rounded-xl p-space-md border border-border/40 shadow-sm flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between pb-2 mb-3 border-b border-border/30">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-secondary text-[20px]">bar_chart</span>
+          <h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">Execution Breakdown</h2>
+        </div>
+        <span class="font-code-md text-label-sm text-text-secondary">Project Executions</span>
+      </div>
+      <div class="space-y-3 font-body-sm text-body-sm">
+        <div>
+          <div class="flex items-center justify-between text-label-sm mb-1">
+            <span class="text-on-surface">Project Chat</span>
+            <span id="log-breakdown-chat-count" class="font-code-md font-semibold text-secondary">3</span>
+          </div>
+          <div class="w-full bg-surface-raised h-2 rounded-full overflow-hidden">
+            <div id="log-breakdown-chat-bar" class="bg-secondary h-full rounded-full transition-all duration-700" style="width: 75%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="flex items-center justify-between text-label-sm mb-1">
+            <span class="text-on-surface">Project Understanding</span>
+            <span id="log-breakdown-under-count" class="font-code-md font-semibold text-primary">1</span>
+          </div>
+          <div class="w-full bg-surface-raised h-2 rounded-full overflow-hidden">
+            <div id="log-breakdown-under-bar" class="bg-primary h-full rounded-full transition-all duration-700" style="width: 25%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-4 pt-3 border-t border-border/30 grid grid-cols-3 gap-2 text-[11px] font-body-sm">
+      <div>
+        <span class="text-text-secondary block">Total Executions:</span>
+        <span id="log-breakdown-total" class="font-code-md font-bold text-on-surface">4</span>
+      </div>
+      <div>
+        <span class="text-text-secondary block">Execution success rate:</span>
+        <span class="font-code-md text-text-secondary">—</span>
+      </div>
+      <div>
+        <span class="text-text-secondary block">Failure rate:</span>
+        <span class="font-code-md text-text-secondary">—</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Panel: Operational Intelligence -->
+  <div class="lg:col-span-5 bg-surface rounded-xl p-space-md border border-border/40 shadow-sm flex flex-col justify-between">
+    <div>
+      <div class="flex items-center justify-between pb-2 mb-3 border-b border-border/30">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[20px]">smart_toy</span>
+          <h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">Operational Intelligence</h2>
+        </div>
+        <span class="font-code-md text-label-sm text-success">Active</span>
+      </div>
+      <div class="space-y-2 text-body-sm text-text-secondary">
+        <div class="p-2.5 rounded bg-surface-raised border border-border/60">
+          <span class="text-label-sm uppercase tracking-wider text-text-secondary text-[10px] block">Telemetry Context</span>
+          <span class="text-on-surface font-medium">Backend records available</span>
+          <p class="text-[12px] text-text-secondary mt-0.5">4 AI execution traces, 15 activity logs, 1 background workflow in MySQL.</p>
+        </div>
+        <div class="p-2.5 rounded bg-surface-raised border border-border/60">
+          <span class="text-label-sm uppercase tracking-wider text-text-secondary text-[10px] block">Incident Analysis</span>
+          <span class="text-text-secondary font-medium">Not evaluated</span>
+          <p class="text-[12px] text-text-secondary mt-0.5">Automated anomaly detection suspended; execution records awaiting operator review.</p>
+        </div>
+      </div>
+    </div>
+    <div class="mt-4 pt-3 border-t border-border/30 flex justify-end">
+      <button id="investigateCopilotBtn" class="flex items-center gap-1.5 h-8 px-3 rounded bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors shadow-sm">
+        <span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+        <span>Investigate with Copilot ↗</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- LOG EXPLORER: PRIMARY WORKSPACE -->
+<div id="log-management-workspace" class="bg-surface rounded-xl border border-border/40 shadow-sm flex flex-col overflow-hidden">
+  <!-- TAB STRIP -->
+  <div class="px-space-md pt-space-md pb-0 border-b border-border/40 flex items-center justify-between gap-space-md flex-wrap bg-surface">
+    <div class="flex items-center gap-space-md overflow-x-auto">
+      <button data-orbit-log-tab="all" class="pb-2 px-1 text-secondary font-semibold border-b-2 border-secondary font-label-md flex items-center gap-1.5">
+        <span>All Events</span>
+        <span class="log-tab-count font-code-md text-[11px]">(20*)</span>
+      </button>
+      <button data-orbit-log-tab="activity" class="pb-2 px-1 text-text-secondary hover:text-on-surface transition-colors font-label-md flex items-center gap-1.5">
+        <span>Activity</span>
+        <span class="log-tab-count font-code-md text-[11px]">(15)</span>
+      </button>
+      <button data-orbit-log-tab="executions" class="pb-2 px-1 text-text-secondary hover:text-on-surface transition-colors font-label-md flex items-center gap-1.5">
+        <span>Executions</span>
+        <span class="log-tab-count font-code-md text-[11px]">(4)</span>
+      </button>
+      <button data-orbit-log-tab="jobs" class="pb-2 px-1 text-text-secondary hover:text-on-surface transition-colors font-label-md flex items-center gap-1.5">
+        <span>Jobs</span>
+        <span class="log-tab-count font-code-md text-[11px]">(1)</span>
+      </button>
+      <button data-orbit-log-tab="audit" class="pb-2 px-1 text-text-secondary hover:text-on-surface transition-colors font-label-md flex items-center gap-1.5">
+        <span>Audit</span>
+      </button>
+      <button data-orbit-log-tab="incidents" class="pb-2 px-1 text-text-secondary hover:text-on-surface transition-colors font-label-md flex items-center gap-1.5">
+        <span>Incidents</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SEARCH & FILTER TOOLBAR -->
+  <div class="p-space-md border-b border-border/40 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-sm bg-surface-raised/40">
+    <!-- Search Bar -->
+    <div class="relative flex-1 max-w-lg flex items-center">
+      <span class="material-symbols-outlined absolute left-2.5 text-[18px] text-text-secondary">search</span>
+      <input id="logSearchInput" type="text" placeholder="Search events, trace IDs, services and execution paths..." class="w-full h-8 pl-9 pr-3 rounded bg-surface border border-border text-on-surface font-body-sm text-[12px] focus:outline-none focus:border-secondary transition-colors" />
+    </div>
+    <!-- Filter Selects -->
+    <div class="flex items-center gap-2 flex-wrap">
+      <select id="logSeveritySelect" class="h-8 px-2.5 rounded bg-surface border border-border text-text-secondary text-[12px] font-body-sm focus:outline-none focus:border-secondary transition-colors">
+        <option value="all">Severity: All</option>
+        <option value="info">Severity: INFO</option>
+        <option value="warn">Severity: WARN</option>
+        <option value="error">Severity: ERROR</option>
+      </select>
+      <select id="logSourceSelect" class="h-8 px-2.5 rounded bg-surface border border-border text-text-secondary text-[12px] font-body-sm focus:outline-none focus:border-secondary transition-colors">
+        <option value="all">Source: All</option>
+        <option value="ollama">Source: ollama</option>
+        <option value="gemini">Source: gemini</option>
+        <option value="local-stitch-ui">Source: local-stitch-ui</option>
+        <option value="background_worker">Source: background_worker</option>
+      </select>
+      <select id="logStatusSelect" class="h-8 px-2.5 rounded bg-surface border border-border text-text-secondary text-[12px] font-body-sm focus:outline-none focus:border-secondary transition-colors">
+        <option value="all">Status: All</option>
+        <option value="not_recorded">Not recorded</option>
+        <option value="completed">Completed / 200</option>
+        <option value="queued">Queued</option>
+        <option value="error">Error</option>
+      </select>
+      <button class="h-8 px-3 rounded bg-surface hover:bg-surface-raised border border-border text-text-secondary hover:text-on-surface text-[12px] font-label-md transition-colors flex items-center gap-1">
+        <span class="material-symbols-outlined text-[14px]">view_column</span>
+        <span>Columns ⚙</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN SPLIT WORKSPACE: TABLE (LEFT) + EVENT INSPECTOR (RIGHT) -->
+  <div class="grid grid-cols-1 xl:grid-cols-12 min-h-[480px]">
+    <!-- Left Table: 8 Columns on desktop -->
+    <div class="xl:col-span-8 overflow-x-auto border-r border-border/40">
+      <table class="w-full text-left font-body-sm text-[12px]">
+        <thead>
+          <tr class="bg-surface-raised/80 font-label-sm text-[11px] text-text-secondary uppercase tracking-wider border-b border-border/60">
+            <th class="py-2 px-3">Timestamp</th>
+            <th class="py-2 px-3">Severity</th>
+            <th class="py-2 px-3">Source</th>
+            <th class="py-2 px-3">Operation</th>
+            <th class="py-2 px-3">Message</th>
+            <th class="py-2 px-3 text-right">Duration</th>
+            <th class="py-2 px-3">Status</th>
+            <th class="py-2 px-3">Trace ID</th>
+            <th class="py-2 px-3 text-right">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="logTableBody" class="divide-y divide-border/20">
+          <!-- Populated dynamically -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Right Panel: Event Inspector (4 Columns on desktop) -->
+    <div id="eventInspectorPanel" class="xl:col-span-4 p-space-md bg-surface flex flex-col justify-between border-t xl:border-t-0 border-border/40">
+      <div>
+        <div class="flex items-center justify-between pb-2 mb-3 border-b border-border/30">
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-secondary text-[18px]">terminal</span>
+              <span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Event Inspector</span>
+            </div>
+            <div id="inspector-event-title" class="font-headline-sm text-headline-sm font-bold text-on-surface mt-0.5">PROJECT CHAT</div>
+            <div id="inspector-event-subtitle" class="font-body-sm text-[11px] text-text-secondary">Execution Record</div>
+          </div>
+          <button id="inspectorCloseBtn" class="p-1 rounded hover:bg-surface-raised text-text-secondary hover:text-on-surface transition-colors" title="Close Panel">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+
+        <!-- Inspector Subtabs -->
+        <div class="flex items-center gap-4 mb-3 border-b border-border/20 pb-1">
+          <button data-orbit-inspector-subtab="overview" class="pb-1 text-secondary font-semibold border-b-2 border-secondary text-label-md">Overview</button>
+          <button data-orbit-inspector-subtab="context" class="pb-1 text-text-secondary hover:text-on-surface transition-colors text-label-md">Context</button>
+          <button data-orbit-inspector-subtab="json" class="pb-1 text-text-secondary hover:text-on-surface transition-colors text-label-md">JSON</button>
+        </div>
+
+        <!-- Subtab Dynamic Body -->
+        <div id="inspector-subtab-body">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- AI Investigation Module -->
+        <div class="mt-4 pt-3 border-t border-border/30">
+          <span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary block mb-1">AI INVESTIGATION</span>
+          <div class="p-2.5 rounded bg-surface-raised border border-border/60 font-body-sm text-[11px] text-text-secondary mb-2">
+            No analysis performed.
+          </div>
+          <button id="copilotAnalyzeBtn" class="w-full flex items-center justify-center gap-1.5 h-8 rounded bg-surface hover:bg-selected text-secondary hover:text-on-surface border border-secondary/30 font-label-md text-label-md transition-colors">
+            <span class="material-symbols-outlined text-[16px]">psychology</span>
+            <span>Analyze with ORBIT Copilot</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Action buttons -->
+      <div class="mt-4 pt-3 border-t border-border/30 flex items-center gap-2 flex-wrap justify-end">
+        <button id="copyJsonBtn" class="px-2.5 py-1 rounded bg-surface hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border text-[11px] font-label-md transition-colors flex items-center gap-1">
+          <span class="material-symbols-outlined text-[14px]">content_copy</span>
+          <span>Copy JSON</span>
+        </button>
+        <button id="copyTraceIdBtn" class="px-2.5 py-1 rounded bg-surface hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border text-[11px] font-label-md transition-colors flex items-center gap-1">
+          <span class="material-symbols-outlined text-[14px]">tag</span>
+          <span>Copy Trace ID</span>
+        </button>
+        <button id="viewTraceBtn" class="px-2.5 py-1 rounded bg-surface hover:bg-surface-raised text-secondary border border-secondary/30 text-[11px] font-label-md transition-colors flex items-center gap-1">
+          <span class="material-symbols-outlined text-[14px]">visibility</span>
+          <span>View Trace</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER STATUS -->
+  <div class="px-space-md py-2.5 bg-surface-raised border-t border-border/40 flex items-center justify-between text-text-secondary font-code-md text-[11px]">
+    <div>Source: ORBIT Backend &bull; 4 execution records &bull; Project-scoped data</div>
+    <div>Observation Region: Local Development Cluster</div>
+  </div>
+</div>
+
+<!-- ORBIT COPILOT INVESTIGATION DRAWER -->
+<div id="copilotDrawer" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden items-center justify-center p-4">
+  <div class="bg-surface border border-border rounded-xl shadow-2xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+    <div class="px-6 py-4 border-b border-border flex items-center justify-between bg-surface-raised">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-secondary text-[22px]">smart_toy</span>
+        <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">ORBIT Copilot &mdash; Operational Investigation</h3>
+      </div>
+      <button id="copilotDrawerClose" class="p-1 rounded hover:bg-surface text-text-secondary hover:text-on-surface transition-colors">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+    <!-- Quick Actions Pills -->
+    <div class="p-4 border-b border-border/30 bg-surface flex flex-wrap gap-1.5">
+      <button data-copilot-action="Explain Execution" class="px-2.5 py-1 rounded-full bg-surface-raised hover:bg-selected text-text-secondary hover:text-secondary border border-border text-[11px] font-label-md transition-colors">Explain Execution</button>
+      <button data-copilot-action="Find Related Events" class="px-2.5 py-1 rounded-full bg-surface-raised hover:bg-selected text-text-secondary hover:text-secondary border border-border text-[11px] font-label-md transition-colors">Find Related Events</button>
+      <button data-copilot-action="Investigate Failure" class="px-2.5 py-1 rounded-full bg-surface-raised hover:bg-selected text-error/80 hover:text-error border border-error/30 text-[11px] font-label-md transition-colors">Investigate Failure</button>
+      <button data-copilot-action="Compare Execution Durations" class="px-2.5 py-1 rounded-full bg-surface-raised hover:bg-selected text-text-secondary hover:text-secondary border border-border text-[11px] font-label-md transition-colors">Compare Execution Durations</button>
+      <button data-copilot-action="Identify Repeated Errors" class="px-2.5 py-1 rounded-full bg-surface-raised hover:bg-selected text-warning/80 hover:text-warning border border-warning/30 text-[11px] font-label-md transition-colors">Identify Repeated Errors</button>
+      <button data-copilot-action="Generate Incident Report" class="px-2.5 py-1 rounded-full bg-surface-raised hover:bg-selected text-text-secondary hover:text-secondary border border-border text-[11px] font-label-md transition-colors">Generate Incident Report</button>
+      <button data-copilot-action="Recommend Resolution" class="px-2.5 py-1 rounded-full bg-surface-raised hover:bg-selected text-success/80 hover:text-success border border-success/30 text-[11px] font-label-md transition-colors">Recommend Resolution</button>
+    </div>
+    <!-- Output -->
+    <div class="p-6 overflow-y-auto flex-1 bg-surface">
+      <div id="copilotInvestigationOutput">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+    <div class="px-6 py-3 border-t border-border flex justify-end bg-surface-raised">
+      <button type="button" onclick="document.getElementById('copilotDrawer').style.display='none'" class="px-4 py-1.5 rounded bg-surface hover:bg-selected text-text-secondary font-label-md text-label-md transition-colors">Close</button>
+    </div>
+  </div>
+</div>
+
+</div></main></div><aside class="fixed right-0 top-14 bottom-0 w-12 bg-sidebar border-l border-border z-30 flex flex-col items-center py-space-sm gap-space-sm"><button class="w-8 h-8 rounded flex items-center justify-center bg-selected text-secondary hover:bg-secondary-container hover:text-on-secondary-container transition-colors" title="ORBIT Copilot Inspector"><span class="material-symbols-outlined text-[20px]">auto_awesome</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Telemetry Stream"><span class="material-symbols-outlined text-[20px]">speed</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Graph Explorer"><span class="material-symbols-outlined text-[20px]">hub</span></button></aside>
+<script src="/orbit-dashboards/orbit-api.js" defer></script>
+</body></html>

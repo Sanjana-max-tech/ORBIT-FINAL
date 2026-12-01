@@ -1,0 +1,18 @@
+description: ORBIT project-intake prompt checks (optional local Ollama run)
+prompts:
+  - "{{description}}"
+providers:
+  - id: ollama:chat:qwen2.5:7b
+    config:
+      temperature: 0
+tests:
+  - vars:
+      description: "A clinic system schedules visits and protects patient records."
+    assert:
+      - type: contains
+        value: patient
+  - vars:
+      description: "A store supports checkout, order tracking, and refunds."
+    assert:
+      - type: contains
+        value: order

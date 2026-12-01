@@ -1,0 +1,11 @@
+[
+  {"id":"finance_reports","domain":"finance","description":"A finance portal where account holders review transactions and download monthly financial reports. Reports must be encrypted at rest.","expected":{"domain":"finance","terms":["transactions","reports"]}},
+  {"id":"healthcare_clinic","domain":"healthcare","description":"A clinic system lets practitioners schedule visits and review patient records with strict access controls.","expected":{"domain":"healthcare","terms":["schedule","patient"]}},
+  {"id":"education_lms","domain":"education","description":"An online learning platform provides course enrollment, lessons, quizzes, and instructor feedback.","expected":{"domain":"education","terms":["course","quiz"]}},
+  {"id":"ecommerce_store","domain":"e-commerce","description":"An online store supports product search, shopping carts, checkout, order tracking, and refunds.","expected":{"domain":"e-commerce","terms":["checkout","order"]}},
+  {"id":"recruitment_portal","domain":"recruitment","description":"Recruiters publish job openings, review applicant profiles, and schedule interviews.","expected":{"domain":"recruitment","terms":["applicant","interview"]}},
+  {"id":"enterprise_workflow","domain":"enterprise","description":"A company workflow system routes purchase requests through managers and records approvals.","expected":{"domain":"enterprise","terms":["approval","request"]}},
+  {"id":"ai_assistant","domain":"ai","description":"An AI assistant summarizes uploaded documents and answers questions with links to source passages.","expected":{"domain":"ai","terms":["summarizes","source"]}},
+  {"id":"social_platform","domain":"social","description":"A community app lets members publish posts, follow topics, and report abusive content.","expected":{"domain":"social","terms":["posts","report"]}},
+  {"id":"unconventional","domain":"unknown","description":"A field team maps migrating fireflies using acoustic notes, lantern markers, and seasonal observations.","expected":{"domain":"unknown","terms":["observations"]}}
+]

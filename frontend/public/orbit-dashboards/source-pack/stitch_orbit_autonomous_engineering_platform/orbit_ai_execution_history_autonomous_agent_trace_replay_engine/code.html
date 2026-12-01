@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#d3c6a5","tertiary-fixed-dim":"#c9c4da","surface-container-lowest":"#0f0e0c","sidebar":"#0D1214","on-primary-fixed":"#211b07","on-surface-variant":"#cdc6b9","surface-container-highest":"#363432","success":"#64B89A","on-secondary-fixed":"#00201e","border":"#28383B","on-secondary":"#061514","on-surface":"#F0F2EF","surface":"#101719","surface-container":"#211f1d","error":"#CB7373","outline-variant":"#4b463d","inverse-on-surface":"#32302e","secondary":"#73d7ce","background":"#080B0C","on-tertiary-fixed-variant":"#474557","on-primary":"#373019","primary":"#eee0bf","surface-raised":"#162023","surface-container-low":"#1d1b19","on-error-container":"#ffdad6","on-tertiary-fixed":"#1c1a2a","on-primary-fixed-variant":"#4f462e","outline":"#969085","primary-fixed":"#efe1c0","selected":"#1B292C","tertiary-fixed":"#e5dff6","secondary-container":"#00837c","on-secondary-container":"#f3fffd","violet":"#B7A3D4","on-tertiary":"#312e3f","on-secondary-fixed-variant":"#00504b","error-container":"#93000a","on-error":"#690005","on-background":"#F0F2EF","surface-container-high":"#2b2a27","on-primary-container":"#5a5137","primary-fixed-dim":"#d3c6a5","secondary-fixed-dim":"#73d7ce","inverse-primary":"#675e43","surface-dim":"#141311","tertiary-container":"#c7c2d8","primary-container":"#d1c4a4","warning":"#D1AC69","tertiary":"#e3def5","on-tertiary-container":"#524f62","surface-variant":"#363432","inverse-surface":"#e7e2dd","surface-bright":"#3b3936","text-secondary":"#A2B1B4","secondary-fixed":"#90f3eb"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","lg":"24px","margin":"1.5rem","xl":"32px","gutter-desktop":"1rem","xs":"4px","sm":"8px","space-lg":"1.5rem","margin-desktop":"1.5rem","gutter":"1rem","space-md":"1rem","space-sm":"0.5rem","desktop":"{'sidebar': '240px', 'header': '56px', 'gutter': '16px'}","space-xl":"2rem","md":"16px"},"fontFamily":{"body-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"code-md":["JetBrains Mono"],"label-md":["Inter"],"headline-md":["Manrope"],"headline-lg":["Manrope"],"body-sm":["Inter"],"headline-lg-mobile":["Manrope"],"headline-sm":["Manrope"]},"fontSize":{"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"1.55","fontWeight":"400"}],"code-md":["13px",{"lineHeight":"1.6","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"1.35","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"1.3","fontWeight":"650"}],"headline-lg":["32px",{"lineHeight":"1.2","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 left-0 right-0 h-14 bg-sidebar z-40 px-gutter flex items-center justify-between border-b border-border shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><svg class="w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="currentColor" fill-opacity="0.6" r="3"></circle><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-25 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.5" stroke-dasharray="3 3" transform="rotate(35 12 12)"></ellipse></svg><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">ORBIT</span><span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded-full bg-primary-container/20 text-primary uppercase font-bold tracking-wider">OBSIDIAN</span></div><div class="h-4 w-px bg-border"></div><div class="flex items-center gap-space-xs px-space-xs py-1 rounded bg-surface hover:bg-surface-raised cursor-pointer transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-code-md text-code-md text-on-surface font-medium truncate max-w-[180px]">Project Phoenix / Core</span><span class="material-symbols-outlined text-[16px] text-text-secondary">expand_more</span></div></div><div class="hidden md:flex items-center flex-1 max-w-lg mx-space-lg"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-space-xs text-[18px] text-text-secondary">search</span><input class="w-full h-8 pl-8 pr-12 rounded bg-surface text-on-surface font-body-sm text-body-sm placeholder:text-text-secondary border border-border focus:outline-none focus:border-secondary transition-colors" placeholder="Search telemetry, artifacts, nodes, traces..." type="text"/><kbd class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-raised font-code-md text-[10px] text-text-secondary border border-border">⌘K</kbd></div></div><div class="flex items-center gap-space-sm"><div class="hidden xl:flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface border border-border"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-code-md text-label-sm text-text-secondary">Gemini 1.5 Pro &amp; Ollama · Optimal</span></div><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors relative" title="Notifications"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-sidebar"></span></button><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Command Palette"><span class="material-symbols-outlined text-[20px]">terminal</span></button><button class="hidden sm:flex items-center gap-1.5 h-7 px-3 rounded bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors"><span class="material-symbols-outlined text-[16px]">add</span><span>New Project</span></button><div class="h-4 w-px bg-border hidden sm:block"></div><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden 2xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-none">Alex Vance</span><span class="font-body-sm text-[10px] text-text-secondary leading-none mt-0.5">Lead Architect</span></div></div></div></header><aside class="fixed left-0 top-14 bottom-0 w-60 bg-sidebar z-30 flex flex-col border-r border-border overflow-hidden"><nav class="flex-1 overflow-y-auto py-space-sm px-space-xs space-y-space-md" data-active-classes="bg-selected text-secondary font-semibold border-l-2 border-secondary"><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Command</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="orbit-command-center" href="#"><span class="truncate">Command Center</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-portfolio" href="#"><span class="truncate">Project Portfolio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="attention-queue" href="#"><span class="truncate">Attention Queue</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Discover &amp; Design</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-intake" href="#"><span class="truncate">Project Intake</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="intelligence-report" href="#"><span class="truncate">Intelligence Report</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="requirements-engineering-studio" href="#"><span class="truncate">Requirements Engineering Studio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="clarifications" href="#"><span class="truncate">Clarifications</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="specification" href="#"><span class="truncate">Specification</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-decisions" href="#"><span class="truncate">Project Decisions</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="architecture-studio" href="#"><span class="truncate">Architecture Studio</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Plan &amp; Deliver</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="implementation-planning" href="#"><span class="truncate">Implementation Planning</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="resource-allocation" href="#"><span class="truncate">Resource Allocation</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="workforce" href="#"><span class="truncate">Workforce</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="engineering-studio-ide" href="#"><span class="truncate">Engineering Studio IDE</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="testing" href="#"><span class="truncate">Testing &amp; QA</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="deployment" href="#"><span class="truncate">Deployment Pipeline</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Develop &amp; Operate</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-agents" href="#"><span class="truncate">AI Agents</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="mcp-integrations" href="#"><span class="truncate">MCP Integrations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="observability-and-operations" href="#"><span class="truncate">Observability &amp; Operations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-activity-and-audit-trail" href="#"><span class="truncate">Activity &amp; Audit Trail</span></a><a aria-current="page" class="flex items-center px-2.5 py-1.5 rounded transition-colors bg-selected text-secondary font-semibold border-l-2 border-secondary" data-path="ai-execution-history" href="#"><span class="truncate">AI Execution History</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="log-management" href="#"><span class="truncate">Log Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="background-jobs" href="#"><span class="truncate">Background Jobs</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Governance &amp; Admin</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="governance" href="#"><span class="truncate">Governance</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="evaluations" href="#"><span class="truncate">Evaluations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="master-management" href="#"><span class="truncate">Master Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="truncate">Settings</span></a></div></nav><div class="p-space-xs border-t border-border bg-sidebar flex items-center justify-between"><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-success animate-pulse"></span><span class="font-code-md text-[11px] text-text-secondary truncate">Backend · 14ms</span></div><button class="p-1 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Collapse Navigation"><span class="material-symbols-outlined text-[16px]">first_page</span></button></div></aside><div class="pl-60 pr-12 min-h-screen"><main class="relative w-full pt-14 px-gutter pb-xl"><div class="flex flex-col w-full">
+<!-- Context Breadcrumb & Top Command Bar -->
+<section class="flex flex-col xl:flex-row xl:items-end justify-between gap-space-md mb-space-lg">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-label-sm text-text-secondary tracking-widest uppercase">PROJECT PHOENIX</span>
+<span class="font-code-md text-label-sm text-text-secondary/50">/</span>
+<span class="font-code-md text-label-sm text-text-secondary tracking-widest uppercase">INTELLIGENCE &amp; OPS</span>
+<span class="font-code-md text-label-sm text-text-secondary/50">/</span>
+<span class="font-code-md text-label-sm text-secondary font-semibold tracking-widest uppercase">AI EXECUTION HISTORY</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight font-bold">
+        AI Autonomous Execution History &amp; Trace Inspector
+      </h1>
+<div class="flex flex-wrap items-center gap-2 mt-1">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-raised border border-border">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-code-md text-label-sm text-on-surface">64 AUTONOMOUS WORKERS</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-raised border border-border">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-code-md text-label-sm text-text-secondary">DUAL-ENGINE: GEMINI 1.5 PRO &amp; OLLAMA DEEPSEEK-R1</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-raised border border-border">
+<span class="material-symbols-outlined text-[14px] text-success">verified_user</span>
+<span class="font-code-md text-label-sm text-success">Z3 SOLVER GUARD: ACTIVE</span>
+</div>
+</div>
+</div>
+<!-- Global Actions -->
+<div class="flex flex-wrap items-center gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border font-label-md text-label-md transition-colors" title="Purge cached ephemeral traces older than 48 hours">
+<span class="material-symbols-outlined text-[16px]">delete_sweep</span>
+<span>Purge Ephemeral Traces</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border font-label-md text-label-md transition-colors" title="Export trace spans via OpenTelemetry gRPC">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Export Telemetry (OTel)</span>
+</button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded bg-primary text-on-primary hover:bg-surface-tint font-label-md text-label-md font-semibold transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[16px]">replay</span>
+<span>Replay Execution Run</span>
+</button>
+</div>
+</section>
+<!-- KPI Summary Strip (4 Cards) -->
+<section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter mb-space-lg">
+<!-- KPI 1 -->
+<div class="bg-surface border border-border rounded-xl p-space-md flex flex-col justify-between hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-code-md text-label-sm text-text-secondary uppercase tracking-wider">TOTAL INVOCATIONS</span>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface mt-1">142,850</span>
+</div>
+<span class="p-2 rounded bg-surface-raised text-secondary material-symbols-outlined text-[20px]">smart_toy</span>
+</div>
+<div class="flex items-center justify-between pt-3 mt-3 border-t border-border">
+<div class="flex items-center gap-1.5 text-success font-code-md text-body-sm">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="font-semibold">99.94%</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Tool-call deterministic rate</span>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface border border-border rounded-xl p-space-md flex flex-col justify-between hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-code-md text-label-sm text-text-secondary uppercase tracking-wider">TOKEN CONSUMPTION</span>
+<span class="font-headline-lg text-headline-lg font-bold text-primary mt-1">842.6M</span>
+</div>
+<span class="p-2 rounded bg-surface-raised text-primary material-symbols-outlined text-[20px]">token</span>
+</div>
+<div class="flex items-center justify-between pt-3 mt-3 border-t border-border">
+<div class="flex items-center gap-1.5 font-code-md text-body-sm text-on-surface">
+<span class="text-secondary font-semibold">$312.40</span>
+<span class="text-text-secondary">($0.37/1k vLoC)</span>
+</div>
+<span class="font-code-md text-label-sm px-1.5 py-0.5 rounded bg-secondary-container/20 text-secondary">76% Local Ollama</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface border border-border rounded-xl p-space-md flex flex-col justify-between hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-code-md text-label-sm text-text-secondary uppercase tracking-wider">MEAN INFERENCE LATENCY</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">420ms</span>
+<span class="font-code-md text-body-sm text-text-secondary">p50</span>
+<span class="font-code-md text-body-sm text-warning font-semibold ml-1">1.1s</span>
+<span class="font-code-md text-label-sm text-text-secondary">p95</span>
+</div>
+</div>
+<span class="p-2 rounded bg-surface-raised text-warning material-symbols-outlined text-[20px]">speed</span>
+</div>
+<div class="flex items-center justify-between pt-3 mt-3 border-t border-border">
+<div class="flex items-center gap-1.5 font-code-md text-body-sm text-text-secondary">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>4x H100 SXM5 80GB</span>
+</div>
+<span class="font-label-sm text-label-sm text-text-secondary">DeepSeek-R1 Cluster</span>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface border border-border rounded-xl p-space-md flex flex-col justify-between hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-code-md text-label-sm text-text-secondary uppercase tracking-wider">HALLUCINATION &amp; DRIFT</span>
+<span class="font-headline-lg text-headline-lg font-bold text-success mt-1">0.00%</span>
+</div>
+<span class="p-2 rounded bg-surface-raised text-success material-symbols-outlined text-[20px]">security</span>
+</div>
+<div class="flex items-center justify-between pt-3 mt-3 border-t border-border">
+<span class="font-body-sm text-body-sm text-text-secondary">Z3 Formal AST solver guard</span>
+<span class="font-code-md text-label-sm text-success font-semibold">0 Violations</span>
+</div>
+</div>
+</section>
+<!-- Filter & Search Toolbar -->
+<section class="bg-surface border border-border rounded-xl p-3 mb-space-md flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+<!-- Search Bar -->
+<div class="relative flex-1 min-w-[280px]">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-[18px] text-text-secondary">search</span>
+<input class="w-full h-9 pl-9 pr-24 rounded bg-sidebar text-on-surface font-body-sm placeholder:text-text-secondary/70 border border-border focus:outline-none focus:border-secondary transition-colors" placeholder="Search by Execution ID, Agent (dev-003, qa-sentinel), Prompt, Tool Call..." type="text" value="#EXEC-89412"/>
+<span class="absolute right-2.5 top-2 font-code-md text-[11px] px-1.5 py-0.5 rounded bg-surface-raised text-text-secondary border border-border">Ctrl+K</span>
+</div>
+<!-- Status Filter Pills -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1 lg:pb-0">
+<button class="px-2.5 py-1 rounded-full bg-selected border border-secondary text-secondary font-label-md text-label-md whitespace-nowrap">
+        All Runs <span class="font-code-md text-label-sm text-secondary/80 ml-1">142.8k</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-sidebar hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border font-label-md text-label-md whitespace-nowrap">
+        Completed <span class="font-code-md text-label-sm text-success ml-1">141.2k</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-sidebar hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border font-label-md text-label-md whitespace-nowrap">
+        Awaiting Gate <span class="font-code-md text-label-sm text-warning ml-1">12</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-sidebar hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border font-label-md text-label-md whitespace-nowrap">
+        In-Flight <span class="font-code-md text-label-sm text-secondary ml-1">8</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-sidebar hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border font-label-md text-label-md whitespace-nowrap">
+        Failed/Retried <span class="font-code-md text-label-sm text-error ml-1">4</span>
+</button>
+</div>
+<!-- Model Filter Dropdown -->
+<div class="flex items-center gap-2">
+<span class="font-code-md text-label-sm text-text-secondary hidden sm:inline">Engine:</span>
+<div class="relative">
+<select class="h-9 px-3 pr-8 rounded bg-sidebar text-on-surface font-code-md text-body-sm border border-border focus:outline-none focus:border-secondary appearance-none cursor-pointer">
+<option>All Models (Dual-Engine)</option>
+<option selected="">DeepSeek-R1 (Local 70b-q8)</option>
+<option>Gemini 1.5 Pro</option>
+<option>Claude 3.5 Sonnet</option>
+<option>CodeLlama-70b</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-2.5 text-[18px] text-text-secondary pointer-events-none">expand_more</span>
+</div>
+</div>
+</section>
+<!-- Main Split Cockpit: Execution Registry Stream (Left) + Trace Inspector (Right) -->
+<section class="grid grid-cols-1 xl:grid-cols-12 gap-space-md mb-space-lg">
+<!-- LEFT PANEL: Execution Run Registry (7 cols) -->
+<div class="xl:col-span-7 flex flex-col gap-3">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Execution Session Stream</span>
+<span class="font-code-md text-label-sm px-2 py-0.5 rounded-full bg-surface text-text-secondary border border-border">Live 10Hz Feed</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-code-md text-[11px] text-text-secondary">Auto-scroll: ON</span>
+<button class="p-1 rounded hover:bg-surface text-text-secondary hover:text-on-surface" title="Pause telemetry stream">
+<span class="material-symbols-outlined text-[18px]">pause</span>
+</button>
+</div>
+</div>
+<!-- Execution Cards List -->
+<div class="flex flex-col gap-2.5">
+<!-- RUN 1: SELECTED ACTIVE (#EXEC-89412) -->
+<div class="p-4 rounded-xl bg-selected border-2 border-secondary/60 shadow-lg relative cursor-pointer hover:border-secondary transition-all">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary rounded-l-xl"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-border/80">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-body-md font-bold text-secondary">#EXEC-89412</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-success/15 text-success border border-success/30 font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Completed
+              </span>
+<span class="font-code-md text-label-sm px-1.5 py-0.5 rounded bg-surface-raised text-primary border border-primary/20">Z3 Invariant Verified</span>
+</div>
+<div class="flex items-center gap-3 text-text-secondary font-code-md text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 3m ago</span>
+<span class="text-on-surface font-semibold">1.42s</span>
+</div>
+</div>
+<div class="mb-2.5">
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+              Synthesize Raft State Machine Re-serialization Routine
+            </h3>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-3 mt-1 font-body-sm text-body-sm text-text-secondary">
+<span class="flex items-center gap-1 text-on-surface font-medium">
+<span class="material-symbols-outlined text-[16px] text-secondary">psychology</span>
+                dev-003-agent
+                <span class="text-text-secondary text-[11px] font-normal">(Autonomous Consensus Specialist)</span>
+</span>
+<span class="text-text-secondary/50">•</span>
+<span class="font-code-md text-[12px] text-primary">DeepSeek-R1 (Local Ollama H100)</span>
+</div>
+</div>
+<!-- Tools Invoked & Tokens telemetry -->
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border/50 text-text-secondary font-code-md text-body-sm">
+<div class="flex flex-wrap items-center gap-1.5">
+<span class="text-text-secondary/80 text-[11px] uppercase">Tools:</span>
+<code class="px-1.5 py-0.5 rounded bg-sidebar text-[12px] text-secondary border border-border">ast_parse</code>
+<code class="px-1.5 py-0.5 rounded bg-sidebar text-[12px] text-secondary border border-border">generate_code_diff</code>
+<code class="px-1.5 py-0.5 rounded bg-sidebar text-[12px] text-secondary border border-border">run_microvm_test</code>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-on-surface font-semibold">4,892 tokens</span>
+<span class="text-text-secondary text-[11px]">($0.0021)</span>
+</div>
+</div>
+</div>
+<!-- RUN 2 (#EXEC-89411) -->
+<div class="p-4 rounded-xl bg-surface border border-border hover:bg-surface-raised hover:border-secondary/40 cursor-pointer transition-all">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-border">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-body-md font-bold text-on-surface">#EXEC-89411</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-success/15 text-success border border-success/30 font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Completed
+              </span>
+<span class="font-code-md text-label-sm px-1.5 py-0.5 rounded bg-surface-raised text-text-secondary border border-border">142 Assertions Pass</span>
+</div>
+<div class="flex items-center gap-3 text-text-secondary font-code-md text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 18m ago</span>
+<span class="text-on-surface font-semibold">2.84s</span>
+</div>
+</div>
+<div class="mb-2.5">
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+              Generate BDD Chaos Injection Scenarios for Network Partition
+            </h3>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-3 mt-1 font-body-sm text-body-sm text-text-secondary">
+<span class="flex items-center gap-1 text-on-surface font-medium">
+<span class="material-symbols-outlined text-[16px] text-secondary">pest_control</span>
+                qa-sentinel-01
+                <span class="text-text-secondary text-[11px] font-normal">(Testing &amp; QA Swarm)</span>
+</span>
+<span class="text-text-secondary/50">•</span>
+<span class="font-code-md text-[12px] text-text-secondary">Gemini 1.5 Pro</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border text-text-secondary font-code-md text-body-sm">
+<div class="flex flex-wrap items-center gap-1.5">
+<span class="text-text-secondary/80 text-[11px] uppercase">Tools:</span>
+<code class="px-1.5 py-0.5 rounded bg-sidebar text-[12px] text-text-secondary border border-border">fetch_srs_requirement(REQ-089)</code>
+<code class="px-1.5 py-0.5 rounded bg-sidebar text-[12px] text-text-secondary border border-border">emit_chaos_script(k3s)</code>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-on-surface font-semibold">12,410 tokens</span>
+<span class="text-text-secondary text-[11px]">($0.014)</span>
+</div>
+</div>
+</div>
+<!-- RUN 3: AWAITING GATE (#EXEC-89410) -->
+<div class="p-4 rounded-xl bg-surface border border-warning/30 hover:bg-surface-raised cursor-pointer transition-all">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-border">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-body-md font-bold text-warning">#EXEC-89410</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-warning/15 text-warning border border-warning/40 font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-warning animate-ping"></span> Awaiting Principal Sign-Off
+              </span>
+<span class="font-code-md text-label-sm px-1.5 py-0.5 rounded bg-sidebar text-text-secondary border border-border">Target: Alex Vance</span>
+</div>
+<div class="flex items-center gap-3 text-text-secondary font-code-md text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 44m ago</span>
+<span class="text-on-surface font-semibold">3.10s</span>
+</div>
+</div>
+<div class="mb-2.5">
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+              Resolve Ambiguity in Offline Partition SPIFFE Key Rotation
+            </h3>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-3 mt-1 font-body-sm text-body-sm text-text-secondary">
+<span class="flex items-center gap-1 text-on-surface font-medium">
+<span class="material-symbols-outlined text-[16px] text-secondary">fact_check</span>
+                spec-copilot-02
+                <span class="text-text-secondary text-[11px] font-normal">(SRS Verification Engine)</span>
+</span>
+<span class="text-text-secondary/50">•</span>
+<span class="font-code-md text-[12px] text-text-secondary">Gemini 1.5 Pro</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border text-text-secondary font-code-md text-body-sm">
+<div class="flex flex-wrap items-center gap-1.5">
+<span class="text-text-secondary/80 text-[11px] uppercase">Tools:</span>
+<code class="px-1.5 py-0.5 rounded bg-sidebar text-[12px] text-text-secondary border border-border">search_domain_corpus</code>
+<code class="px-1.5 py-0.5 rounded bg-sidebar text-[12px] text-text-secondary border border-border">synthesize_clarification_options</code>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-on-surface font-semibold">8,200 tokens</span>
+<span class="text-warning text-[11px] font-medium">Pending Human Approval</span>
+</div>
+</div>
+</div>
+<!-- RUN 4 (#EXEC-89409) -->
+<div class="p-4 rounded-xl bg-surface border border-border hover:bg-surface-raised cursor-pointer transition-all">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-border">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-body-md font-bold text-on-surface">#EXEC-89409</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-success/15 text-success border border-success/30 font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Completed
+              </span>
+<span class="font-code-md text-label-sm px-1.5 py-0.5 rounded bg-surface-raised text-success border border-success/20">Egress Violations: 0</span>
+</div>
+<div class="flex items-center gap-3 text-text-secondary font-code-md text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 1h 05m ago</span>
+<span class="text-on-surface font-semibold">0.88s</span>
+</div>
+</div>
+<div class="mb-2.5">
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+              Automated MicroVM AST Static Analysis &amp; Memory Bound Prover
+            </h3>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-3 mt-1 font-body-sm text-body-sm text-text-secondary">
+<span class="flex items-center gap-1 text-on-surface font-medium">
+<span class="material-symbols-outlined text-[16px] text-secondary">lock</span>
+                secgate-daemon-04
+                <span class="text-text-secondary text-[11px] font-normal">(Security Compliance)</span>
+</span>
+<span class="text-text-secondary/50">•</span>
+<span class="font-code-md text-[12px] text-primary">DeepSeek-R1</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border text-text-secondary font-code-md text-body-sm">
+<span class="font-code-md text-[12px] text-text-secondary">Invariant formal checks passed across 18 binaries</span>
+<div class="flex items-center gap-2">
+<span class="text-on-surface font-semibold">3,120 tokens</span>
+<span class="text-text-secondary text-[11px]">($0.0013)</span>
+</div>
+</div>
+</div>
+<!-- RUN 5 (#EXEC-89408) -->
+<div class="p-4 rounded-xl bg-surface border border-border hover:bg-surface-raised cursor-pointer transition-all">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 mb-2 border-b border-border">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-body-md font-bold text-on-surface">#EXEC-89408</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-success/15 text-success border border-success/30 font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Completed
+              </span>
+</div>
+<div class="flex items-center gap-3 text-text-secondary font-code-md text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 1h 42m ago</span>
+<span class="text-on-surface font-semibold">1.15s</span>
+</div>
+</div>
+<div class="mb-2.5">
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+              eBPF Filter Packet Trace Deserializer Optimization
+            </h3>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-3 mt-1 font-body-sm text-body-sm text-text-secondary">
+<span class="flex items-center gap-1 text-on-surface font-medium">
+<span class="material-symbols-outlined text-[16px] text-secondary">psychology</span>
+                dev-003-agent
+              </span>
+<span class="text-text-secondary/50">•</span>
+<span class="font-code-md text-[12px] text-primary">DeepSeek-R1</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border text-text-secondary font-code-md text-body-sm">
+<span class="font-code-md text-[12px] text-text-secondary">Throughput delta: +28.4% packet/sec</span>
+<div class="flex items-center gap-2">
+<span class="text-on-surface font-semibold">6,450 tokens</span>
+<span class="text-text-secondary text-[11px]">($0.0028)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination / Feed Telemetry Footer -->
+<div class="flex items-center justify-between px-3 py-2 bg-surface rounded-lg border border-border">
+<span class="font-code-md text-label-sm text-text-secondary">Showing 5 of 142,850 runs</span>
+<div class="flex items-center gap-1">
+<button class="p-1 rounded hover:bg-surface-raised text-text-secondary hover:text-on-surface"><span class="material-symbols-outlined text-[18px]">chevron_left</span></button>
+<span class="font-code-md text-label-sm px-2 py-0.5 rounded bg-surface-raised text-secondary font-bold">1</span>
+<span class="font-code-md text-label-sm px-2 py-0.5 text-text-secondary">2</span>
+<span class="font-code-md text-label-sm px-2 py-0.5 text-text-secondary">3</span>
+<span class="font-code-md text-label-sm text-text-secondary">...</span>
+<span class="font-code-md text-label-sm px-2 py-0.5 text-text-secondary">2,857</span>
+<button class="p-1 rounded hover:bg-surface-raised text-text-secondary hover:text-on-surface"><span class="material-symbols-outlined text-[18px]">chevron_right</span></button>
+</div>
+</div>
+</div>
+<!-- RIGHT PANEL: Deep Trace & Replay Inspector (5 cols) -->
+<div class="xl:col-span-5 flex flex-col gap-3">
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Deep Trace Inspector</span>
+<span class="font-code-md text-label-sm px-2 py-0.5 rounded bg-secondary-container/20 text-secondary border border-secondary/30">EXEC-89412</span>
+</div>
+<div class="flex items-center gap-1.5">
+<button class="p-1 rounded hover:bg-surface text-text-secondary hover:text-on-surface" title="Expand view">
+<span class="material-symbols-outlined text-[18px]">open_in_full</span>
+</button>
+<button class="p-1 rounded hover:bg-surface text-text-secondary hover:text-on-surface" title="Close inspector">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Main Inspector Panel Container -->
+<div class="bg-surface-raised border border-border rounded-xl p-space-md flex flex-col gap-4 shadow-xl">
+<!-- Run Meta Header -->
+<div class="flex flex-col gap-2 pb-3 border-b border-border">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-label-sm uppercase tracking-wider text-text-secondary">METADATA VECTOR</span>
+<span class="font-code-md text-[11px] text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">fingerprint</span> trace_id: 8fa928dfc91
+            </span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 font-code-md text-label-sm">
+<div class="p-2 rounded bg-sidebar border border-border flex flex-col">
+<span class="text-text-secondary text-[10px] uppercase">Agent</span>
+<span class="text-secondary font-semibold truncate">dev-003</span>
+</div>
+<div class="p-2 rounded bg-sidebar border border-border flex flex-col">
+<span class="text-text-secondary text-[10px] uppercase">Context</span>
+<span class="text-on-surface font-semibold">64k</span>
+</div>
+<div class="p-2 rounded bg-sidebar border border-border flex flex-col">
+<span class="text-text-secondary text-[10px] uppercase">Temp</span>
+<span class="text-on-surface font-semibold">0.10</span>
+</div>
+<div class="p-2 rounded bg-sidebar border border-border flex flex-col">
+<span class="text-text-secondary text-[10px] uppercase">Seed</span>
+<span class="text-on-surface font-semibold">42918</span>
+</div>
+</div>
+</div>
+<!-- Multi-Step Chain-of-Thought & Tool Timeline -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-label-sm uppercase tracking-wider text-text-secondary">Execution Trace Timeline (4 Spans)</span>
+<span class="font-code-md text-[11px] text-text-secondary">Total: 1,420ms</span>
+</div>
+<div class="relative pl-5 border-l-2 border-border/80 space-y-4 py-1">
+<!-- Step 1 -->
+<div class="relative">
+<div class="absolute -left-[27px] top-0.5 w-3 h-3 rounded-full bg-secondary ring-4 ring-surface-raised"></div>
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5 font-code-md font-semibold text-secondary">
+<span>Step 1:</span>
+<code>ast_parse</code>
+</div>
+<span class="font-code-md text-[11px] text-text-secondary">+0.12s</span>
+</div>
+<div class="mt-1 p-2 rounded bg-sidebar border border-border font-code-md text-[12px] text-on-surface">
+                Target: <span class="text-primary">pkg/consensus/raft.go</span>
+<div class="text-[11px] text-text-secondary mt-0.5">↳ Output: AST Tree constructed (42 structs, 18 active channels parsed)</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative">
+<div class="absolute -left-[27px] top-0.5 w-3 h-3 rounded-full bg-primary ring-4 ring-surface-raised"></div>
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5 font-code-md font-semibold text-primary">
+<span>Step 2:</span>
+<code>reasoning_chain</code>
+</div>
+<span class="font-code-md text-[11px] text-text-secondary">+0.65s</span>
+</div>
+<div class="mt-1 p-2 rounded bg-sidebar border border-border font-body-sm text-body-sm text-text-secondary">
+                Evaluated lock-free circular buffer vs <code class="text-on-surface font-code-md">sync.Mutex</code>. Selected atomic pointer swap (<code class="text-secondary font-code-md">atomic.SwapPointer</code>) to avoid kernel context switches and preserve sub-microsecond serialization speed.
+              </div>
+</div>
+<!-- Step 3 -->
+<div class="relative">
+<div class="absolute -left-[27px] top-0.5 w-3 h-3 rounded-full bg-secondary ring-4 ring-surface-raised"></div>
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5 font-code-md font-semibold text-secondary">
+<span>Step 3:</span>
+<code>generate_code_diff</code>
+</div>
+<span class="font-code-md text-[11px] text-text-secondary">+1.10s</span>
+</div>
+<div class="mt-1 p-2 rounded bg-sidebar border border-border font-code-md text-[11px] text-text-secondary flex items-center justify-between">
+<span>Unified Diff synthetically compiled</span>
+<span class="text-success font-semibold">+148</span>
+<span class="text-error font-semibold">-32</span>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="relative">
+<div class="absolute -left-[27px] top-0.5 w-3 h-3 rounded-full bg-success ring-4 ring-surface-raised"></div>
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5 font-code-md font-semibold text-success">
+<span>Step 4:</span>
+<code>run_microvm_test</code>
+</div>
+<span class="font-code-md text-[11px] text-text-secondary">+1.42s</span>
+</div>
+<div class="mt-1 p-2 rounded bg-sidebar border border-border font-code-md text-[12px] text-success">
+                Isolated K3s cgroup: dev-003-sbx · 142/142 tests passed in 420ms
+              </div>
+</div>
+</div>
+</div>
+<!-- System Prompt & Code Preview -->
+<div class="flex flex-col gap-2 pt-2 border-t border-border">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-label-sm uppercase tracking-wider text-text-secondary">Synthesized Output Snippet</span>
+<span class="font-code-md text-[11px] text-primary">Go 1.23 / Consensus</span>
+</div>
+<!-- Code Snippet Box -->
+<div class="bg-sidebar rounded-lg p-3 border border-border font-code-md text-[12px] overflow-x-auto leading-relaxed">
+<div class="text-text-secondary/60">// dev-003-agent verified consensus invariant</div>
+<div class="text-secondary"><span class="text-primary font-bold">func</span> (s *RaftStateMachine) <span class="text-on-surface">CommitAtomic</span>(nextIndex <span class="text-primary">uint64</span>) <span class="text-primary">bool</span> {</div>
+<div class="pl-4 text-on-surface">
+<span class="text-primary">for</span> {<br/>
+                current := atomic.LoadUint64(&amp;s.commitIndex)<br/>
+                <span class="text-primary">if</span> nextIndex &lt;= current { <span class="text-primary">return</span> <span class="text-secondary">false</span> }<br/>
+                <span class="text-primary">if</span> atomic.CompareAndSwapUint64(&amp;s.commitIndex, current, nextIndex) {<br/>
+                  s.notifyAppliedChan &lt;- nextIndex<br/>
+                  <span class="text-primary">return</span> <span class="text-secondary">true</span><br/>
+                }<br/>
+              }
+            </div>
+<div class="text-secondary">}</div>
+</div>
+</div>
+<!-- Guardrail Prover Status Cards -->
+<div class="grid grid-cols-3 gap-2 pt-1 font-code-md text-label-sm">
+<div class="p-2 rounded bg-sidebar border border-border flex flex-col items-center text-center">
+<span class="text-text-secondary text-[10px] uppercase">AST Drift</span>
+<span class="text-success font-bold mt-0.5">0.00%</span>
+</div>
+<div class="p-2 rounded bg-sidebar border border-border flex flex-col items-center text-center">
+<span class="text-text-secondary text-[10px] uppercase">Escape Analysis</span>
+<span class="text-success font-bold mt-0.5">Zero Heap</span>
+</div>
+<div class="p-2 rounded bg-sidebar border border-border flex flex-col items-center text-center">
+<span class="text-text-secondary text-[10px] uppercase">Cryptographic Sign</span>
+<span class="text-secondary font-bold mt-0.5">ECDSA P-256</span>
+</div>
+</div>
+<!-- Inspector Actions -->
+<div class="flex flex-col sm:flex-row items-center gap-2 pt-2 border-t border-border">
+<button class="w-full sm:flex-1 h-8 rounded bg-surface hover:bg-surface-raised text-on-surface border border-border font-label-md text-label-md flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+<span>Replay in Sandbox</span>
+</button>
+<button class="w-full sm:flex-1 h-8 rounded bg-surface hover:bg-surface-raised text-text-secondary hover:text-on-surface border border-border font-label-md text-label-md flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Context Dump</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Strip: Compute Velocity & MicroVM Sandbox Health -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Token Velocity Telemetry Visualizer (8 cols) -->
+<div class="lg:col-span-8 bg-surface border border-border rounded-xl p-space-md flex flex-col justify-between">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">show_chart</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Rolling Token Velocity &amp; Throughput</span>
+</div>
+<div class="flex items-center gap-4 font-code-md text-label-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 rounded-full bg-secondary"></span>
+<span class="text-text-secondary">Ollama Local Cluster (DeepSeek-R1)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 rounded-full bg-primary"></span>
+<span class="text-text-secondary">Cloud API (Gemini)</span>
+</div>
+</div>
+</div>
+<!-- Real SVG Telemetry Graph -->
+<div class="relative w-full h-32 flex items-end">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 800 120">
+<defs>
+<lineargradient id="localGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#73d7ce" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#73d7ce" stop-opacity="0.0"></stop>
+</lineargradient>
+<lineargradient id="cloudGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#eee0bf" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#eee0bf" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Horizontal Grid Lines -->
+<line stroke="#28383B" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="800" y1="20" y2="20"></line>
+<line stroke="#28383B" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="800" y1="60" y2="60"></line>
+<line stroke="#28383B" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="800" y1="100" y2="100"></line>
+<!-- Cloud Fill & Line (Gemini) -->
+<path d="M0,85 C100,75 200,90 300,70 C400,60 500,80 600,65 C700,55 750,70 800,60 L800,120 L0,120 Z" fill="url(#cloudGradient)"></path>
+<path d="M0,85 C100,75 200,90 300,70 C400,60 500,80 600,65 C700,55 750,70 800,60" fill="none" stroke="#eee0bf" stroke-width="2"></path>
+<!-- Local Ollama H100 Fill & Line -->
+<path d="M0,60 C120,40 220,55 320,30 C420,15 520,45 620,25 C720,10 760,20 800,15 L800,120 L0,120 Z" fill="url(#localGradient)"></path>
+<path d="M0,60 C120,40 220,55 320,30 C420,15 520,45 620,25 C720,10 760,20 800,15" fill="none" stroke="#73d7ce" stroke-width="2.5"></path>
+<!-- Ping Point at peak -->
+<circle class="animate-pulse" cx="720" cy="10" fill="#73d7ce" r="4"></circle>
+</svg>
+</div>
+<div class="flex items-center justify-between pt-3 mt-2 border-t border-border font-code-md text-label-sm text-text-secondary">
+<span>T-60m</span>
+<span>T-45m</span>
+<span>T-30m</span>
+<span>T-15m</span>
+<span class="text-secondary font-bold">Now (Peak: 3,420 tokens/sec)</span>
+</div>
+</div>
+<!-- Active Sandboxes & Cost Meter (4 cols) -->
+<div class="lg:col-span-4 bg-surface border border-border rounded-xl p-space-md flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">MicroVM Worker Concurrency</span>
+<span class="w-2 h-2 rounded-full bg-success animate-ping"></span>
+</div>
+<div class="flex flex-col gap-3 my-auto">
+<div>
+<div class="flex items-center justify-between font-code-md text-body-sm mb-1.5">
+<span class="text-text-secondary">18 Active Isolated Sandboxes</span>
+<span class="text-secondary font-semibold">18 / 32 Slots (56%)</span>
+</div>
+<!-- Progress bar -->
+<div class="w-full h-2 rounded-full bg-sidebar overflow-hidden border border-border">
+<div class="h-full bg-secondary rounded-full" style="width: 56.25%"></div>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-raised border border-border flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-label-sm uppercase tracking-wider text-text-secondary">CURRENT BURN RATE</span>
+<span class="font-code-md text-label-sm px-1.5 py-0.5 rounded bg-success/15 text-success">Within Bounds</span>
+</div>
+<div class="flex items-baseline justify-between mt-1">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$1.42 <span class="font-body-sm text-body-sm text-text-secondary font-normal">/ hr</span></span>
+<span class="font-code-md text-body-sm text-text-secondary">Cap: $25.00 / hr</span>
+</div>
+</div>
+</div>
+<div class="pt-2 border-t border-border flex items-center justify-between text-text-secondary font-code-md text-[11px]">
+<span>Cgroup isolation: cgroups-v2</span>
+<span class="text-success">Zero Memory Leak</span>
+</div>
+</div>
+</section>
+</div></main></div><aside class="fixed right-0 top-14 bottom-0 w-12 bg-sidebar border-l border-border z-30 flex flex-col items-center py-space-sm gap-space-sm"><button class="w-8 h-8 rounded flex items-center justify-center bg-selected text-secondary hover:bg-secondary-container hover:text-on-secondary-container transition-colors" title="ORBIT Copilot Inspector"><span class="material-symbols-outlined text-[20px]">auto_awesome</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Telemetry Stream"><span class="material-symbols-outlined text-[20px]">speed</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Graph Explorer"><span class="material-symbols-outlined text-[20px]">hub</span></button></aside>
+<script src="/orbit-dashboards/orbit-api.js" defer></script>
+</body></html>

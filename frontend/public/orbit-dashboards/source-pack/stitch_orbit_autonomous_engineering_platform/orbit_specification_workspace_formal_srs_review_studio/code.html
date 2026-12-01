@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#d3c6a5","tertiary-fixed-dim":"#c9c4da","surface-container-lowest":"#0f0e0c","sidebar":"#0D1214","on-primary-fixed":"#211b07","on-surface-variant":"#cdc6b9","surface-container-highest":"#363432","success":"#64B89A","on-secondary-fixed":"#00201e","border":"#28383B","on-secondary":"#061514","on-surface":"#F0F2EF","surface":"#101719","surface-container":"#211f1d","error":"#CB7373","outline-variant":"#4b463d","inverse-on-surface":"#32302e","secondary":"#73d7ce","background":"#080B0C","on-tertiary-fixed-variant":"#474557","on-primary":"#373019","primary":"#eee0bf","surface-raised":"#162023","surface-container-low":"#1d1b19","on-error-container":"#ffdad6","on-tertiary-fixed":"#1c1a2a","on-primary-fixed-variant":"#4f462e","outline":"#969085","primary-fixed":"#efe1c0","selected":"#1B292C","tertiary-fixed":"#e5dff6","secondary-container":"#00837c","on-secondary-container":"#f3fffd","violet":"#B7A3D4","on-tertiary":"#312e3f","on-secondary-fixed-variant":"#00504b","error-container":"#93000a","on-error":"#690005","on-background":"#F0F2EF","surface-container-high":"#2b2a27","on-primary-container":"#5a5137","primary-fixed-dim":"#d3c6a5","secondary-fixed-dim":"#73d7ce","inverse-primary":"#675e43","surface-dim":"#141311","tertiary-container":"#c7c2d8","primary-container":"#d1c4a4","warning":"#D1AC69","tertiary":"#e3def5","on-tertiary-container":"#524f62","surface-variant":"#363432","inverse-surface":"#e7e2dd","surface-bright":"#3b3936","text-secondary":"#A2B1B4","secondary-fixed":"#90f3eb"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","lg":"24px","margin":"1.5rem","xl":"32px","gutter-desktop":"1rem","xs":"4px","sm":"8px","space-lg":"1.5rem","margin-desktop":"1.5rem","gutter":"1rem","space-md":"1rem","space-sm":"0.5rem","desktop":"{'sidebar': '240px', 'header': '56px', 'gutter': '16px'}","space-xl":"2rem","md":"16px"},"fontFamily":{"body-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"code-md":["JetBrains Mono"],"label-md":["Inter"],"headline-md":["Manrope"],"headline-lg":["Manrope"],"body-sm":["Inter"],"headline-lg-mobile":["Manrope"],"headline-sm":["Manrope"]},"fontSize":{"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"1.55","fontWeight":"400"}],"code-md":["13px",{"lineHeight":"1.6","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"1.35","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"1.3","fontWeight":"650"}],"headline-lg":["32px",{"lineHeight":"1.2","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 left-0 right-0 h-14 bg-sidebar z-40 px-gutter flex items-center justify-between border-b border-border shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><svg class="w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="currentColor" fill-opacity="0.6" r="3"></circle><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-25 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.5" stroke-dasharray="3 3" transform="rotate(35 12 12)"></ellipse></svg><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">ORBIT</span><span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded-full bg-primary-container/20 text-primary uppercase font-bold tracking-wider">OBSIDIAN</span></div><div class="h-4 w-px bg-border"></div><div class="flex items-center gap-space-xs px-space-xs py-1 rounded bg-surface hover:bg-surface-raised cursor-pointer transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-code-md text-code-md text-on-surface font-medium truncate max-w-[180px]">Project Phoenix / Core</span><span class="material-symbols-outlined text-[16px] text-text-secondary">expand_more</span></div></div><div class="hidden md:flex items-center flex-1 max-w-lg mx-space-lg"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-space-xs text-[18px] text-text-secondary">search</span><input class="w-full h-8 pl-8 pr-12 rounded bg-surface text-on-surface font-body-sm text-body-sm placeholder:text-text-secondary border border-border focus:outline-none focus:border-secondary transition-colors" placeholder="Search telemetry, artifacts, nodes, traces..." type="text"/><kbd class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-raised font-code-md text-[10px] text-text-secondary border border-border">⌘K</kbd></div></div><div class="flex items-center gap-space-sm"><div class="hidden xl:flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface border border-border"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-code-md text-label-sm text-text-secondary">Gemini 1.5 Pro &amp; Ollama · Optimal</span></div><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors relative" title="Notifications"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-sidebar"></span></button><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Command Palette"><span class="material-symbols-outlined text-[20px]">terminal</span></button><button class="hidden sm:flex items-center gap-1.5 h-7 px-3 rounded bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors"><span class="material-symbols-outlined text-[16px]">add</span><span>New Project</span></button><div class="h-4 w-px bg-border hidden sm:block"></div><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden 2xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-none">Alex Vance</span><span class="font-body-sm text-[10px] text-text-secondary leading-none mt-0.5">Lead Architect</span></div></div></div></header><aside class="fixed left-0 top-14 bottom-0 w-60 bg-sidebar z-30 flex flex-col border-r border-border overflow-hidden"><nav class="flex-1 overflow-y-auto py-space-sm px-space-xs space-y-space-md" data-active-classes="bg-selected text-secondary font-semibold border-l-2 border-secondary"><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Command</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="orbit-command-center" href="#"><span class="truncate">Command Center</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-portfolio" href="#"><span class="truncate">Project Portfolio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="attention-queue" href="#"><span class="truncate">Attention Queue</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Discover &amp; Design</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-intake" href="#"><span class="truncate">Project Intake</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="intelligence-report" href="#"><span class="truncate">Intelligence Report</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="requirements-engineering-studio" href="#"><span class="truncate">Requirements Engineering Studio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="clarifications" href="#"><span class="truncate">Clarifications</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="specification" href="#"><span class="truncate">Specification</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-decisions" href="#"><span class="truncate">Project Decisions</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="architecture-studio" href="#"><span class="truncate">Architecture Studio</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Plan &amp; Deliver</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="implementation-planning" href="#"><span class="truncate">Implementation Planning</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="resource-allocation" href="#"><span class="truncate">Resource Allocation</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="workforce" href="#"><span class="truncate">Workforce</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="engineering-studio-ide" href="#"><span class="truncate">Engineering Studio IDE</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="testing" href="#"><span class="truncate">Testing &amp; QA</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="deployment" href="#"><span class="truncate">Deployment Pipeline</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Intelligence &amp; Ops</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-agents" href="#"><span class="truncate">AI Agents</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="mcp-integrations" href="#"><span class="truncate">MCP Integrations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="observability-and-operations" href="#"><span class="truncate">Observability &amp; Operations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="log-management" href="#"><span class="truncate">Log Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-execution-history" href="#"><span class="truncate">Execution History</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="background-jobs" href="#"><span class="truncate">Background Jobs</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Governance &amp; Admin</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="governance" href="#"><span class="truncate">Governance</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="evaluations" href="#"><span class="truncate">Evaluations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="master-management" href="#"><span class="truncate">Master Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="truncate">Settings</span></a></div></nav><div class="p-space-xs border-t border-border bg-sidebar flex items-center justify-between"><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-success animate-pulse"></span><span class="font-code-md text-[11px] text-text-secondary truncate">Backend · 14ms</span></div><button class="p-1 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Collapse Navigation"><span class="material-symbols-outlined text-[16px]">first_page</span></button></div></aside><div class="pl-60 pr-12 min-h-screen"><main class="relative w-full pt-14 px-gutter pb-xl"><div class="flex flex-col w-full">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6">
+<div class="flex flex-col gap-1.5 min-w-0">
+<div class="flex items-center gap-2 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">
+<span>PROJECT PHOENIX</span>
+<span class="text-text-secondary/50">&gt;</span>
+<span>DISCOVER &amp; DESIGN</span>
+<span class="text-text-secondary/50">&gt;</span>
+<span class="text-secondary">SPECIFICATION</span>
+</div>
+<div class="flex flex-wrap items-center gap-3">
+<h1 class="font-headline-lg text-headline-lg text-on-background tracking-tight">Software Requirements Specification</h1>
+<span class="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          v2.4-RC · Formal Review
+        </span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2.5 shrink-0">
+<button class="inline-flex items-center gap-1.5 h-9 px-3.5 rounded-lg bg-surface hover:bg-surface-raised text-on-surface font-label-md text-label-md transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-text-secondary">compare_arrows</span>
+<span>Compare v2.3 vs v2.4</span>
+</button>
+<button class="inline-flex items-center gap-1.5 h-9 px-3.5 rounded-lg bg-surface hover:bg-surface-raised text-on-surface font-label-md text-label-md transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-text-secondary">download</span>
+<span>Export PDF/MD</span>
+</button>
+<button class="inline-flex items-center gap-1.5 h-9 px-3.5 rounded-lg bg-secondary hover:bg-secondary-fixed text-on-secondary font-label-md text-label-md transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>Generate Specification</span>
+</button>
+<button class="inline-flex items-center gap-1.5 h-9 px-4 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors shadow-sm" id="approveSpecBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Approve &amp; Lock Spec</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col xl:flex-row gap-4 items-start w-full">
+<aside class="w-full xl:w-[20%] flex flex-col gap-4 shrink-0">
+<div class="bg-surface rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Document Sections</span>
+<span class="font-code-md text-body-sm text-text-secondary">6 nodes</span>
+</div>
+<nav class="flex flex-col gap-1" id="docOutline">
+<button class="outline-item w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-left hover:bg-surface-raised transition-colors" type="button">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-success shrink-0">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">1.0 Executive &amp; System Scope</span>
+</div>
+<span class="font-label-sm text-label-sm text-success shrink-0">Approved</span>
+</button>
+<div class="flex flex-col gap-1">
+<button class="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-left bg-surface-raised/60 hover:bg-surface-raised transition-colors" id="toggleSec2" type="button">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-secondary shrink-0 transition-transform" id="sec2Chevron">expand_more</span>
+<span class="font-label-md text-label-md text-on-surface truncate">2.0 Functional Architecture &amp; Ingestion</span>
+</div>
+<span class="font-label-sm text-label-sm text-warning shrink-0">In Review</span>
+</button>
+<div class="flex flex-col gap-1 pl-4" id="sec2Children">
+<button class="outline-item w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-left bg-selected text-secondary transition-colors" type="button">
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-secondary truncate">2.1 Vector Indexing Fabric</span>
+<span class="font-code-md text-[11px] text-text-secondary">REQ-089</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-secondary shrink-0"></span>
+</button>
+<button class="outline-item w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-left hover:bg-surface-raised transition-colors" type="button">
+<div class="flex flex-col min-w-0">
+<span class="font-body-sm text-body-sm text-on-surface truncate">2.2 Kafka Event Mesh &amp; DLQ</span>
+<span class="font-code-md text-[11px] text-text-secondary">REQ-090</span>
+</div>
+</button>
+</div>
+</div>
+<button class="outline-item w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-left hover:bg-surface-raised transition-colors" type="button">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-success shrink-0">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">3.0 Non-Functional &amp; Latency SLAs</span>
+</div>
+<span class="font-label-sm text-label-sm text-success shrink-0">Approved</span>
+</button>
+<button class="outline-item w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-lg text-left hover:bg-surface-raised transition-colors" type="button">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-error shrink-0">error</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">4.0 Security &amp; Zero-Trust Attestation</span>
+</div>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded bg-error/15 text-error font-code-md text-[10px] shrink-0">CLR-042</span>
+</button>
+</nav>
+</div>
+<div class="bg-surface rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Approval Readiness</span>
+<span class="font-code-md text-label-sm text-secondary">94.8% Complete</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative w-14 h-14 shrink-0 flex items-center justify-center">
+<svg class="w-14 h-14 -rotate-90" viewbox="0 0 56 56">
+<circle class="text-surface-raised" cx="28" cy="28" fill="none" r="22" stroke="currentColor" stroke-width="5"></circle>
+<circle class="text-secondary" cx="28" cy="28" fill="none" r="22" stroke="currentColor" stroke-dasharray="138.2" stroke-dashoffset="7.2" stroke-linecap="round" stroke-width="5"></circle>
+</svg>
+<span class="absolute font-code-md text-[11px] text-on-surface">95%</span>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-success shrink-0"></span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">18/19 Sections Verified</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-warning shrink-0"></span>
+<span class="font-body-sm text-body-sm text-warning truncate">1 Open Clarification (CLR-042)</span>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<section class="w-full xl:w-[52%] bg-surface rounded-xl p-6 lg:p-8 shadow-md flex flex-col gap-8 min-w-0">
+<div class="flex flex-col gap-3 pb-4 bg-gradient-to-br from-transparent via-secondary/5 to-transparent rounded-lg">
+<div class="flex flex-wrap items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Section 2.1 · Active Review</span>
+<div class="flex flex-wrap items-center gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-raised text-secondary font-code-md text-[11px]">[REQ-089]</span>
+<span class="px-2 py-0.5 rounded bg-surface-raised text-primary font-code-md text-[11px]">[ADR-038]</span>
+<span class="px-2 py-0.5 rounded bg-surface-raised text-success font-code-md text-[11px]">[TST-104]</span>
+</div>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-background">2.1 Vector Indexing Fabric (REQ-089)</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          The Core Engine SHALL maintain a distributed, low-latency vector indexing fabric capable of ingesting high-dimensional telemetry embeddings from the Kafka Event Mesh while guaranteeing sub-25ms p99 approximate nearest neighbor (ANN) recall across tenant-isolated shards.
+        </p>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-background">2.1.1 Partitioning &amp; HNSW Graph Parameters</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Each tenant namespace is partitioned across consistent-hash virtual nodes. Index segments SHALL construct Hierarchical Navigable Small World (HNSW) graphs using deterministic cosine-similarity distance metrics with the following immutable baseline parameters:
+        </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+<div class="bg-surface-raised rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Graph Connectivity</span>
+<span class="font-code-md text-headline-sm text-secondary">M = 16</span>
+<span class="font-body-sm text-body-sm text-text-secondary">Bi-directional links per node</span>
+</div>
+<div class="bg-surface-raised rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Build Beam Width</span>
+<span class="font-code-md text-headline-sm text-primary">efConstruction = 200</span>
+<span class="font-body-sm text-body-sm text-text-secondary">Index-time candidate queue</span>
+</div>
+<div class="bg-surface-raised rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Vector Dimensionality</span>
+<span class="font-code-md text-headline-sm text-on-surface">dim = 1536</span>
+<span class="font-body-sm text-body-sm text-text-secondary">FP16 quantized storage</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-background">2.1.2 Transactional Rollback &amp; Replay</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Write-ahead logs (WAL) SHALL checkpoint every <span class="font-code-md text-code-md text-primary">5,000</span> vector mutations or <span class="font-code-md text-code-md text-primary">2,000ms</span>, whichever occurs first. In the event of shard corruption or failed schema migration, the fabric MUST support deterministic point-in-time replay from Kafka offset checkpoints without dropping in-flight query traffic.
+        </p>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-background">Acceptance Criteria Coverage</h3>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success/15 text-success font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+            5/5 Given-When-Then Verified
+          </span>
+</div>
+<div class="bg-surface-raised rounded-xl overflow-hidden shadow-sm">
+<div class="grid grid-cols-12 gap-2 px-4 py-2.5 bg-sidebar font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">
+<div class="col-span-2">ID</div>
+<div class="col-span-8">Given-When-Then Assertion</div>
+<div class="col-span-2 text-right">Status</div>
+</div>
+<div class="flex flex-col">
+<div class="grid grid-cols-12 gap-2 px-4 py-2.5 items-center hover:bg-selected/40 transition-colors">
+<div class="col-span-2 font-code-md text-code-md text-secondary">AC-01</div>
+<div class="col-span-8 font-body-sm text-body-sm text-on-surface truncate">Given 10M vectors, when querying top-10 ANN, then p99 latency &lt; 25ms</div>
+<div class="col-span-2 text-right font-label-sm text-label-sm text-success">Verified</div>
+</div>
+<div class="grid grid-cols-12 gap-2 px-4 py-2.5 items-center bg-surface/40 hover:bg-selected/40 transition-colors">
+<div class="col-span-2 font-code-md text-code-md text-secondary">AC-02</div>
+<div class="col-span-8 font-body-sm text-body-sm text-on-surface truncate">Given WAL checkpoint failure, when shard recovers, then 0 vectors lost</div>
+<div class="col-span-2 text-right font-label-sm text-label-sm text-success">Verified</div>
+</div>
+<div class="grid grid-cols-12 gap-2 px-4 py-2.5 items-center hover:bg-selected/40 transition-colors">
+<div class="col-span-2 font-code-md text-code-md text-secondary">AC-03</div>
+<div class="col-span-8 font-body-sm text-body-sm text-on-surface truncate">Given tenant-A query, when HNSW traverses, then tenant-B nodes isolated</div>
+<div class="col-span-2 text-right font-label-sm text-label-sm text-success">Verified</div>
+</div>
+<div class="grid grid-cols-12 gap-2 px-4 py-2.5 items-center bg-surface/40 hover:bg-selected/40 transition-colors">
+<div class="col-span-2 font-code-md text-code-md text-secondary">AC-04</div>
+<div class="col-span-8 font-body-sm text-body-sm text-on-surface truncate">Given efConstruction=200, when indexing batch, then recall@10 ≥ 0.985</div>
+<div class="col-span-2 text-right font-label-sm text-label-sm text-success">Verified</div>
+</div>
+<div class="grid grid-cols-12 gap-2 px-4 py-2.5 items-center hover:bg-selected/40 transition-colors">
+<div class="col-span-2 font-code-md text-code-md text-secondary">AC-05</div>
+<div class="col-span-8 font-body-sm text-body-sm text-on-surface truncate">Given Kafka replay trigger, when offset rewinds, then idempotent upsert</div>
+<div class="col-span-2 text-right font-label-sm text-label-sm text-success">Verified</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-raised rounded-xl p-4 flex flex-col gap-3 shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-error/20 text-error flex items-center justify-center font-label-sm text-label-sm">MK</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Marcus Kane <span class="text-text-secondary font-body-sm">(CISO)</span></span>
+<span class="font-code-md text-[11px] text-text-secondary">On Section 4.0 · Security &amp; Zero-Trust Attestation</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-error/15 text-error font-label-sm text-label-sm">Blocker · CLR-042</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          "Before we lock v2.4-RC, Section 4.0 must explicitly specify mTLS certificate rotation intervals for inter-shard gRPC traffic. Currently CLR-042 is still open with the Infrastructure Security team."
+        </p>
+</div>
+</section>
+<aside class="w-full xl:w-[28%] bg-surface rounded-xl p-4 shadow-sm flex flex-col gap-4 shrink-0">
+<div class="flex items-center gap-1 bg-sidebar p-1 rounded-lg" id="rightPanelTabs">
+<button class="tab-btn flex-1 py-1.5 px-2 rounded-md font-label-sm text-label-sm text-text-secondary hover:text-on-surface transition-colors" data-tab="traceability" type="button">Traceability</button>
+<button class="tab-btn flex-1 py-1.5 px-2 rounded-md font-label-sm text-label-sm text-text-secondary hover:text-on-surface transition-colors" data-tab="validation" type="button">Validation (1)</button>
+<button class="tab-btn flex-1 py-1.5 px-2 rounded-md font-label-sm text-label-sm bg-selected text-secondary transition-colors" data-tab="copilot" type="button">AI Copilot</button>
+</div>
+<div class="tab-panel flex flex-col gap-4" id="tab-copilot">
+<div class="bg-surface-raised rounded-xl p-3.5 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Traceability Matrix</span>
+<span class="font-code-md text-[11px] text-secondary">REQ-089</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<div class="bg-surface rounded-lg p-2.5 flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface">12</span>
+<span class="font-body-sm text-[11px] text-text-secondary">Linked Reqs</span>
+</div>
+<div class="bg-surface rounded-lg p-2.5 flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">6</span>
+<span class="font-body-sm text-[11px] text-text-secondary">Arch Nodes</span>
+</div>
+<div class="bg-surface rounded-lg p-2.5 flex flex-col">
+<span class="font-headline-md text-headline-md text-success">8</span>
+<span class="font-body-sm text-[11px] text-text-secondary">Test Suites</span>
+</div>
+</div>
+</div>
+<div class="bg-warning/10 rounded-xl p-3.5 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-warning shrink-0 mt-0.5">warning</span>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-warning">Validation Finding (1)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Section 4.0 references <span class="font-code-md text-warning">CLR-042</span> which is pending resolution.</p>
+</div>
+</div>
+<div class="bg-surface-raised rounded-xl p-4 flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">auto_awesome</span>
+<span class="font-headline-sm text-headline-sm text-on-background">ORBIT Spec Copilot</span>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<button class="copilot-action px-2.5 py-1 rounded-full bg-surface hover:bg-selected text-on-surface font-label-sm text-label-sm transition-colors" data-prompt="explain" type="button">Explain Section</button>
+<button class="copilot-action px-2.5 py-1 rounded-full bg-surface hover:bg-selected text-on-surface font-label-sm text-label-sm transition-colors" data-prompt="changes" type="button">Summarize Changes from v2.3</button>
+<button class="copilot-action px-2.5 py-1 rounded-full bg-surface hover:bg-selected text-on-surface font-label-sm text-label-sm transition-colors" data-prompt="ambiguities" type="button">Check Ambiguities</button>
+</div>
+<div class="bg-surface rounded-lg p-3 font-body-sm text-body-sm text-on-surface-variant leading-relaxed" id="copilotResponse">
+            Section 2.1 defines the HNSW vector indexing parameters (<span class="font-code-md text-secondary">M=16</span>, <span class="font-code-md text-primary">efConstruction=200</span>, <span class="font-code-md text-on-surface">dim=1536</span>) and WAL checkpointing. All 5 acceptance criteria are verified against <span class="font-code-md text-success">[TST-104]</span>.
+          </div>
+<div class="relative flex items-center">
+<input class="w-full h-9 pl-3 pr-9 rounded-lg bg-sidebar text-on-surface font-body-sm text-body-sm placeholder:text-text-secondary focus:outline-none" id="copilotInput" placeholder="Ask Copilot about this specification..." type="text"/>
+<button class="absolute right-1.5 p-1 rounded text-secondary hover:bg-surface-raised transition-colors" id="copilotSend" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="tab-panel hidden flex-col gap-3" id="tab-traceability">
+<div class="bg-surface-raised rounded-xl p-3.5 flex flex-col gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Upstream &amp; Downstream Links</span>
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface">
+<span class="font-code-md text-code-md text-secondary">REQ-089</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Vector Indexing Fabric</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface">
+<span class="font-code-md text-code-md text-primary">ADR-038</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">HNSW over IVF-Flat</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface">
+<span class="font-code-md text-code-md text-success">TST-104</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">p99 Recall Benchmark</span>
+</div>
+</div>
+</div>
+</div>
+<div class="tab-panel hidden flex-col gap-3" id="tab-validation">
+<div class="bg-warning/10 rounded-xl p-3.5 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-warning shrink-0 mt-0.5">warning</span>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-warning">Pending Clarification: CLR-042</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Section 4.0 references CLR-042 (mTLS rotation interval) which is pending resolution by Marcus Kane (CISO).</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<script>
+  (function () {
+    var toggleSec2 = document.getElementById('toggleSec2');
+    var sec2Children = document.getElementById('sec2Children');
+    var sec2Chevron = document.getElementById('sec2Chevron');
+    if (toggleSec2 && sec2Children && sec2Chevron) {
+      toggleSec2.addEventListener('click', function () {
+        var isHidden = sec2Children.classList.toggle('hidden');
+        sec2Chevron.style.transform = isHidden ? 'rotate(-90deg)' : 'rotate(0deg)';
+      });
+    }
+
+    var tabBtns = document.querySelectorAll('.tab-btn');
+    var tabPanels = document.querySelectorAll('.tab-panel');
+    tabBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-tab');
+        tabBtns.forEach(function (b) {
+          b.classList.remove('bg-selected', 'text-secondary');
+          b.classList.add('text-text-secondary');
+        });
+        btn.classList.add('bg-selected', 'text-secondary');
+        btn.classList.remove('text-text-secondary');
+        tabPanels.forEach(function (p) {
+          if (p.id === 'tab-' + target) {
+            p.classList.remove('hidden');
+            p.classList.add('flex');
+          } else {
+            p.classList.add('hidden');
+            p.classList.remove('flex');
+          }
+        });
+      });
+    });
+
+    var copilotResponse = document.getElementById('copilotResponse');
+    var responses = {
+      explain: 'Section 2.1 defines the HNSW vector indexing parameters (M=16, efConstruction=200, dim=1536) and WAL checkpointing. All 5 acceptance criteria are verified against [TST-104].',
+      changes: 'v2.4-RC increased efConstruction from 128 to 200 to guarantee recall@10 >= 0.985 under 10M-vector load, and added deterministic Kafka offset replay.',
+      ambiguities: 'No ambiguities detected in Section 2.1. However, Section 4.0 contains 1 open clarification (CLR-042) regarding mTLS certificate rotation intervals.'
+    };
+    document.querySelectorAll('.copilot-action').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-prompt');
+        if (copilotResponse && responses[key]) {
+          copilotResponse.textContent = responses[key];
+        }
+      });
+    });
+  })();
+</script></main></div><aside class="fixed right-0 top-14 bottom-0 w-12 bg-sidebar border-l border-border z-30 flex flex-col items-center py-space-sm gap-space-sm"><button class="w-8 h-8 rounded flex items-center justify-center bg-selected text-secondary hover:bg-secondary-container hover:text-on-secondary-container transition-colors" title="ORBIT Copilot Inspector"><span class="material-symbols-outlined text-[20px]">auto_awesome</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Telemetry Stream"><span class="material-symbols-outlined text-[20px]">speed</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Graph Explorer"><span class="material-symbols-outlined text-[20px]">hub</span></button></aside>
+<script src="/orbit-dashboards/orbit-api.js" defer></script>
+</body></html>

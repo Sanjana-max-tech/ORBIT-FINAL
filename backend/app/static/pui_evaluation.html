@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ORBIT · PUI review</title>
+  <style>
+    :root { color-scheme: light; --ink:#17252d; --muted:#61727b; --line:#d6e0e3; --paper:#f5f8f8; --blue:#176a78; --blue-light:#e5f3f4; --amber:#805513; --amber-light:#fff5dc; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { padding:24px max(24px,calc((100vw - 1240px)/2)); background:#122c36; color:#fff; }
+    header h1 { margin:0 0 4px; font-size:24px; }
+    header p { margin:0; color:#c5dadd; }
+    main { max-width:1240px; margin:24px auto; padding:0 20px 48px; }
+    section,.panel { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:16px; }
+    h2 { margin:0 0 12px; font-size:18px; }
+    h3 { margin:16px 0 6px; font-size:15px; }
+    label { display:block; font-weight:650; margin:8px 0 4px; }
+    input,select,textarea,button { font:inherit; }
+    input,select,textarea { width:100%; padding:9px 11px; border:1px solid #b9c9cd; border-radius:7px; background:#fff; color:var(--ink); }
+    textarea { min-height:100px; resize:vertical; }
+    #specJson { min-height:480px; font:13px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    button { border:0; border-radius:7px; padding:9px 14px; background:var(--blue); color:white; font-weight:650; cursor:pointer; }
+    button.secondary { color:var(--blue); background:var(--blue-light); }
+    button:disabled { opacity:.55; cursor:wait; }
+    .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .toolbar { display:flex; flex-wrap:wrap; align-items:end; gap:10px; }
+    .toolbar .grow { flex:1 1 160px; }
+    .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+    .subtle { color:var(--muted); font-size:13px; }
+    .status { padding:10px 12px; border-radius:7px; background:var(--blue-light); color:#16545f; white-space:pre-wrap; }
+    .status.error { background:#fff0ee; color:#8a2a21; }
+    .card { border-top:1px solid var(--line); padding:12px 0; }
+    .card:first-child { border-top:0; }
+    .tag { display:inline-block; margin:0 5px 4px 0; padding:2px 7px; border-radius:999px; background:#edf2f3; color:#43545a; font-size:12px; }
+    .tag.pending { background:var(--amber-light); color:var(--amber); }
+    .quote { padding:10px 12px; background:#f2f6f7; border-left:3px solid #77aeb6; white-space:pre-wrap; overflow-wrap:anywhere; }
+    .question { display:grid; grid-template-columns:1.2fr 1fr auto; align-items:end; gap:8px; padding:10px 0; border-top:1px solid var(--line); }
+    .question p { margin:0; }
+    .two-col { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .empty { color:var(--muted); font-style:italic; }
+    @media(max-width:720px) { .row,.two-col { grid-template-columns:1fr; } .question { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Project Understanding review</h1>
+    <p>Compare the original project brief with ORBIT's interpretation, requirements, reviewer changes, and approved specification.</p>
+  </header>
+  <main>
+    <section>
+      <div class="toolbar">
+        <div class="grow"><label for="projectId">Project ID</label><input id="projectId" type="number" min="1" placeholder="Enter a project ID"></div>
+        <div class="grow"><label for="audience">Conversation style</label><select id="audience"><option value="beginner">Beginner-friendly</option><option value="professional">Professional</option></select></div>
+        <div class="grow"><label for="history">Analysis version</label><select id="history"><option value="">Load a project first</option></select></div>
+        <button id="loadBtn" class="secondary">Load project</button>
+        <button id="analyzeBtn">Analyze project</button>
+      </div>
+      <p class="subtle">Use Analyze to include saved clarification answers and the latest review decisions in a new version.</p>
+      <div id="message" class="status" role="status">Enter a project ID to begin.</div>
+    </section>
+
+    <div class="two-col">
+      <section><h2>Original user input</h2><div id="originalInput" class="quote empty">No analysis loaded.</div></section>
+      <section><h2>ORBIT's interpretation</h2><div id="interpretation" class="empty">No interpretation loaded.</div></section>
+    </div>
+    <div class="two-col">
+      <section><h2>Generated requirements</h2><div id="requirements" class="empty">No requirements loaded.</div></section>
+      <section><h2>Inferences and recommendations</h2><div id="suggestions" class="empty">No suggestions loaded.</div></section>
+    </div>
+    <section><h2>Clarification questions</h2><p class="subtle">Saved answers become context on the next analysis run. Update the open question in the specification before approval.</p><div id="clarifications" class="empty">Load a project to see its clarification history.</div></section>
+    <section><h2>Reviewer corrections</h2><div id="corrections" class="empty">No reviewer corrections recorded for this version.</div></section>
+    <section>
+      <h2>Review and edit the specification</h2>
+      <p class="subtle">Edit the JSON below. Keep existing requirement_id values to preserve traceability. The specification.requirements array is the preferred place to edit requirements; the API synchronizes the compatibility copy.</p>
+      <label for="reviewNotes">Review notes or clarification context</label>
+      <textarea id="reviewNotes" placeholder="Optional: explain decisions or corrections for this version."></textarea>
+      <label for="specJson">Editable analysis and specification JSON</label>
+      <textarea id="specJson" spellcheck="false" placeholder="Load an analysis version to edit its JSON."></textarea>
+      <div class="actions"><button id="saveReviewBtn" class="secondary">Save reviewed draft</button><button id="approveBtn">Approve latest specification</button></div>
+    </section>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let project = null;
+    let historyRecords = [];
+    let currentRecord = null;
+    let decisions = new Map();
+
+    function setMessage(message, error=false) { $('message').textContent = message; $('message').className = error ? 'status error' : 'status'; }
+    function node(tag, text, className) { const n = document.createElement(tag); if (text !== undefined) n.textContent = text; if (className) n.className = className; return n; }
+    async function api(path, options={}) {
+      const response = await fetch(path, {headers:{'Content-Type':'application/json'}, ...options});
+      const body = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(typeof body.detail === 'string' ? body.detail : JSON.stringify(body.detail || body));
+      return body;
+    }
+    function analysisOf(record) { return record?.analysis_result || null; }
+    function editableCopy(analysis) {
+      const copy = JSON.parse(JSON.stringify(analysis));
+      if (!copy.specification) {
+        copy.specification = {
+          project_overview: {project_name:project?.name || null, project_objective:(copy.objectives || []).join('; ') || null},
+          requirements:copy.requirements || [], non_functional_requirements:[], user_roles:[], workflows:[],
+          business_rules:[], technical_specification:{}, data_entities:[], dependencies:copy.dependencies || [],
+          risks:copy.potential_risks || [], open_questions:copy.clarification_questions || [],
+          missing_information:copy.missing_information || [], critical_missing_information:copy.critical_missing_information || [],
+          ambiguities:copy.ambiguities || [], contradictions:copy.contradictions || [], validation_status:'draft',
+        };
+      }
+      return copy;
+    }
+
+    function renderRequirements(analysis) {
+      const root = $('requirements'); root.replaceChildren();
+      const nestedRows = analysis?.specification?.requirements || [];
+      const rows = nestedRows.length ? nestedRows : (analysis?.requirements || []);
+      if (!rows.length) { root.append(node('p','No confirmed requirements in this version.','empty')); return; }
+      rows.forEach(item => {
+        const card = node('div', undefined, 'card');
+        const tags = node('div');
+        [item.requirement_id || 'Unassigned ID', item.requirement_kind || 'REQ', item.origin || 'unknown', item.priority || 'medium'].forEach(v => tags.append(node('span',v,'tag')));
+        card.append(tags, node('strong', item.title || 'Untitled requirement'), node('p', item.description || ''));
+        if (item.source_text) card.append(node('div', `Evidence: ${item.source_text}`, 'quote'));
+        if (item.acceptance_criteria?.length) {
+          const list = node('ul');
+          item.acceptance_criteria.forEach(c => list.append(node('li', `${c.description} (basis: ${c.basis})`)));
+          card.append(node('h3','Acceptance criteria'), list);
+        } else if (item.requirement_kind === 'FR' && item.priority !== 'low') card.append(node('span','Acceptance criteria needed for approval.','tag pending'));
+        root.append(card);
+      });
+    }
+
+    function renderSuggestions(analysis) {
+      const root = $('suggestions'); root.replaceChildren(); decisions = new Map();
+      const values = [
+        ...(analysis?.inferred_requirements || []).map(item => ({...item, _kind:'Inference'})),
+        ...(analysis?.recommendations || []).map(item => ({...item, _kind:'Recommendation'})),
+      ];
+      if (!values.length) { root.append(node('p','No pending suggestions.','empty')); return; }
+      values.forEach(item => {
+        const card = node('div', undefined, 'card');
+        const tags = node('div');
+        tags.append(node('span', item._kind, 'tag pending'), node('span', item.suggestion_id || 'Missing suggestion ID', 'tag'));
+        card.append(tags, node('strong', item.title || 'Untitled suggestion'), node('p', item.description || ''));
+        const decision = document.createElement('select');
+        decision.append(new Option('Leave undecided',''), new Option('Accept','accepted'), new Option('Reject','rejected'));
+        decision.addEventListener('change', () => item.suggestion_id && decisions.set(item.suggestion_id, decision.value));
+        card.append(node('label','Reviewer decision'), decision);
+        root.append(card);
+      });
+    }
+
+    function renderQuestions(analysis) {
+      const root = $('clarifications'); root.replaceChildren();
+      const nestedQuestions = analysis?.specification?.open_questions || [];
+      const questions = [...(nestedQuestions.length ? nestedQuestions : (analysis?.clarification_questions || []))];
+      if (!questions.length) root.append(node('p','No open questions in this specification version.','empty'));
+      questions.forEach(q => root.append(node('div', q, 'card')));
+    }
+
+    function render(record) {
+      currentRecord = record;
+      const analysis = analysisOf(record);
+      if (!analysis) return;
+      $('originalInput').textContent = record.original_input || project?.description || '';
+      $('originalInput').className = 'quote';
+      const overview = analysis.specification?.project_overview || {};
+      const interpretation = $('interpretation'); interpretation.replaceChildren(); interpretation.className = '';
+      const entries = [
+        ['Project', overview.project_name || project?.name], ['Problem', overview.problem_statement],
+        ['Objective', overview.project_objective], ['Proposed solution', overview.proposed_solution],
+        ['Intended users', (overview.intended_users || []).join(', ')], ['Expected outcomes', (overview.expected_outcomes || []).join(', ')],
+      ];
+      entries.forEach(([label,value]) => { if (value) { interpretation.append(node('h3',label), node('p',value)); } });
+      if (!interpretation.childNodes.length) interpretation.append(node('p','The specification has no overview fields yet.','empty'));
+      renderRequirements(analysis);
+      renderSuggestions(analysis);
+      renderQuestions(analysis);
+      const changes = $('corrections'); changes.replaceChildren();
+      const corrections = analysis.review_corrections || [];
+      if (!corrections.length) changes.append(node('p','No reviewer corrections recorded for this version.','empty'));
+      corrections.forEach(change => changes.append(node('div',change,'card')));
+      $('reviewNotes').value = analysis.review_notes || '';
+      $('specJson').value = JSON.stringify(editableCopy(analysis), null, 2);
+      setMessage(`Loaded analysis version ${record.analysis_version} · ${record.analysis_status}${record.approved_at ? ' · approved' : ''}`);
+    }
+
+    async function loadClarifications() {
+      const root = $('clarifications'); root.replaceChildren();
+      const values = await api(`/api/v1/projects/${project.id}/clarifications`);
+      if (!values.length) root.append(node('p','No clarification history.','empty'));
+      values.forEach(item => {
+        const row = node('div', undefined, 'question');
+        const question = node('p', `${item.status === 'answered' ? 'Answered' : 'Open'}: ${item.question}`);
+        row.append(question);
+        if (item.status === 'answered') row.append(node('p', `Answer: ${item.answer || ''}`));
+        else {
+          const answer = document.createElement('textarea'); answer.placeholder = 'Write the user’s answer';
+          const button = node('button','Save answer','secondary');
+          button.addEventListener('click', async () => {
+            try {
+              await api(`/api/v1/clarifications/${item.id}/answer`, {method:'POST',body:JSON.stringify({answer:answer.value})});
+              setMessage('Clarification answer saved. Run analysis again to incorporate it into the specification.');
+              await loadClarifications();
+            } catch (error) { setMessage(error.message,true); }
+          });
+          row.append(answer,button);
+        }
+        root.append(row);
+      });
+    }
+
+    async function loadProject() {
+      const id = Number($('projectId').value);
+      if (!id) return setMessage('Enter a valid project ID.', true);
+      try {
+        project = await api(`/api/v1/projects/${id}`);
+        historyRecords = await api(`/api/v1/projects/${id}/analyses`);
+        const selector = $('history'); selector.replaceChildren();
+        historyRecords.forEach(item => selector.append(new Option(`v${item.analysis_version} · ${item.analysis_status}${item.approved_at ? ' · approved' : ''}`, item.id)));
+        selector.onchange = async () => {
+          const selected = historyRecords.find(item => String(item.id) === selector.value);
+          if (selected) { render(selected); await loadClarifications(); }
+        };
+        if (historyRecords.length) { selector.value = String(historyRecords[0].id); render(historyRecords[0]); }
+        else {
+          $('originalInput').textContent = project.description;
+          $('interpretation').textContent = project.name;
+          setMessage(`Loaded ${project.name}; no analyses yet.`);
+        }
+        await loadClarifications();
+      } catch (error) { setMessage(error.message,true); }
+    }
+
+    async function analyze() {
+      if (!project) await loadProject();
+      if (!project) return;
+      try {
+        const result = await api(`/api/v1/projects/${project.id}/analyze`, {method:'POST',body:JSON.stringify({audience:$('audience').value})});
+        await loadProject();
+        const selected = historyRecords.find(item => item.id === result.analysis_id);
+        if (selected) render(selected);
+        setMessage(`Created analysis version ${result.analysis_version}. Review the specification and resolve its open decisions.`);
+      } catch (error) { setMessage(error.message,true); }
+    }
+
+    async function saveReview() {
+      if (!project || !currentRecord) return setMessage('Load an analysis version before reviewing it.',true);
+      try {
+        const analysis = JSON.parse($('specJson').value);
+        const decisionsPayload = [...decisions.entries()].filter(([,decision]) => decision).map(([suggestion_id,decision]) => ({suggestion_id,decision}));
+        const result = await api(`/api/v1/projects/${project.id}/analyses/${currentRecord.id}/review`, {
+          method:'POST', body:JSON.stringify({analysis, decisions:decisionsPayload, review_notes:$('reviewNotes').value || null}),
+        });
+        await loadProject();
+        const selected = historyRecords.find(item => item.id === result.analysis_id);
+        if (selected) render(selected);
+        setMessage(`Saved review as analysis version ${result.analysis_version}.`);
+      } catch (error) { setMessage(error instanceof SyntaxError ? 'The JSON is invalid. Fix it and save again.' : error.message,true); }
+    }
+
+    async function approve() {
+      if (!project || !currentRecord) return setMessage('Load the latest analysis before approval.',true);
+      try {
+        const result = await api(`/api/v1/projects/${project.id}/analyses/${currentRecord.id}/approve`, {method:'POST'});
+        await loadProject();
+        const selected = historyRecords.find(item => item.id === result.id);
+        if (selected) render(selected);
+        setMessage('Specification approved and marked finalized.');
+      } catch (error) { setMessage(error.message,true); }
+    }
+
+    $('loadBtn').addEventListener('click', loadProject);
+    $('analyzeBtn').addEventListener('click', analyze);
+    $('saveReviewBtn').addEventListener('click', saveReview);
+    $('approveBtn').addEventListener('click', approve);
+  </script>
+</body>
+</html>

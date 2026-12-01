@@ -1,0 +1,126 @@
+.obsidian-dashboard { gap: 16px; }
+.obsidian-dashboard__hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, .46fr);
+  align-items: center;
+  min-height: 185px;
+  padding: clamp(20px, 2vw, 27px);
+  border: 1px solid var(--orbit-border);
+  border-radius: var(--orbit-radius-lg);
+  background: radial-gradient(ellipse at 75% 100%, color-mix(in srgb, var(--orbit-gold) 13%, transparent), transparent 52%),
+    linear-gradient(135deg, var(--orbit-surface-raised), var(--orbit-surface) 64%);
+}
+.obsidian-dashboard__hero::before { position: absolute; inset: 0 auto 0 0; width: 3px; content: ""; background: var(--orbit-gold); }
+.obsidian-dashboard__hero-content { position: relative; z-index: 1; min-width: 0; }
+.obsidian-dashboard__eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 13px; color: var(--orbit-gold); font-size: 11px; font-weight: 750; letter-spacing: .17em; }
+.obsidian-dashboard__hero h2 { margin: 0 0 7px; color: var(--orbit-text-primary); font: 500 clamp(30px, 3vw, 44px)/1.08 var(--orbit-font-display); letter-spacing: -.035em; }
+.obsidian-dashboard__hero-accent { color: var(--orbit-gold); }
+.obsidian-dashboard__lead { margin: 0; max-width: 62ch; color: var(--orbit-text-secondary); font-size: 14px; line-height: 1.5; }
+.obsidian-dashboard__lead strong { color: var(--orbit-gold-light); font-weight: 650; }
+.obsidian-dashboard__quicklinks { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 15px; }
+.obsidian-dashboard__quicklinks button { display: inline-flex; align-items: center; gap: 9px; min-height: 37px; padding: 7px 12px; border: 1px solid color-mix(in srgb, var(--orbit-gold) 42%, var(--orbit-border)); border-radius: 8px; background: color-mix(in srgb, var(--orbit-gold) 7%, var(--orbit-surface)); color: var(--orbit-text-primary); font-size: 12px; font-weight: 600; }
+.obsidian-dashboard__quicklinks button svg:first-child { color: var(--orbit-gold); }
+.obsidian-dashboard__quicklinks button svg:last-child { color: var(--orbit-text-muted); }
+.obsidian-dashboard__quicklinks button:hover { background: var(--orbit-selection); border-color: var(--orbit-gold); }
+.obsidian-dashboard__hero-art { position: relative; min-height: 154px; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; padding-inline-end: 8px; text-align: right; }
+.obsidian-dashboard__hero-art::before { position: absolute; z-index: -1; width: 195px; height: 195px; right: 46px; top: -31px; content: ""; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--orbit-gold) 48%, transparent); background: radial-gradient(circle at 29% 24%, color-mix(in srgb, var(--orbit-gold) 34%, var(--orbit-surface)), #151312 56%, #090a0c 72%); box-shadow: 0 0 36px color-mix(in srgb, var(--orbit-gold) 12%, transparent); }
+.obsidian-dashboard__orbit { position: absolute; z-index: -1; width: 270px; height: 79px; right: 6px; top: 37px; border: 1px solid color-mix(in srgb, var(--orbit-gold) 72%, transparent); border-radius: 50%; transform: rotate(-25deg); }
+.obsidian-dashboard__hero-art p { margin: 0 0 8px; color: var(--orbit-text-primary); font: 500 clamp(18px, 1.7vw, 25px)/1.18 var(--orbit-font-display); text-shadow: 0 2px 12px var(--orbit-bg); }
+.obsidian-dashboard__hero-art p strong { color: var(--orbit-gold-light); font-weight: 500; }
+.obsidian-dashboard__hero-art small { color: var(--orbit-text-secondary); font-size: 10px; font-weight: 700; letter-spacing: .08em; text-shadow: 0 2px 8px var(--orbit-bg); }
+.obsidian-dashboard__insights { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(260px, .8fr); gap: 14px; align-items: start; }
+.obsidian-dashboard__chart-placeholder { min-height: 228px; animation: dashboard-pulse 1.4s ease-in-out infinite alternate; }
+@keyframes dashboard-pulse { to { background: var(--orbit-surface-raised); } }
+.obsidian-dashboard__map { border: 1px solid var(--orbit-border); border-radius: var(--orbit-radius-lg); background: var(--orbit-surface); }
+.obsidian-dashboard__map > summary { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 16px 18px; cursor: pointer; list-style: none; }
+.obsidian-dashboard__map > summary::-webkit-details-marker { display: none; }
+.obsidian-dashboard__map > summary span { display: inline-flex; align-items: center; gap: 9px; }
+.obsidian-dashboard__map > summary span:first-child { color: var(--orbit-text-primary); font: 600 19px/1.3 var(--orbit-font-display); }
+.obsidian-dashboard__map > summary span:first-child svg { color: var(--orbit-gold); }
+.obsidian-dashboard__map > summary span:last-child { color: var(--orbit-text-secondary); font-size: 12px; }
+.obsidian-dashboard__map[open] > summary { border-bottom: 1px solid var(--orbit-border); }
+.obsidian-dashboard__map > .obsidian-command { padding: 14px; }
+
+.obsidian-dashboard .obsidian-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.obsidian-dashboard .obsidian-metric,
+.obsidian-dashboard .obsidian-panel { border-radius: var(--orbit-radius-lg); background: var(--orbit-material); }
+.obsidian-dashboard .obsidian-metric {
+  position: relative;
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  align-content: center;
+  column-gap: 13px;
+  min-height: 112px;
+  padding: 14px;
+  border-color: var(--orbit-border);
+  background: var(--orbit-material) !important;
+}
+.obsidian-dashboard .obsidian-metric--link:hover { border-color: var(--orbit-gold); background: var(--orbit-surface-hover) !important; }
+.obsidian-dashboard .obsidian-metric__top { grid-column: 1; grid-row: 1 / 4; align-self: center; }
+.obsidian-dashboard .obsidian-metric__top .obsidian-icon { width: 48px; height: 48px; border-radius: 50%; border-color: color-mix(in srgb, var(--orbit-gold) 34%, var(--orbit-border)); background: color-mix(in srgb, var(--orbit-gold) 12%, var(--orbit-surface)); color: var(--orbit-gold-light); }
+.obsidian-dashboard .obsidian-metric__top .obsidian-icon svg { width: 24px; height: 24px; }
+.obsidian-dashboard .obsidian-metric__link { position: absolute; right: 14px; top: 13px; color: var(--orbit-gold); }
+.obsidian-dashboard .obsidian-metric__value { grid-column: 2; grid-row: 1; margin-right: 12px; font: 500 clamp(21px, 2vw, 29px)/1.15 var(--orbit-font-display); letter-spacing: -.025em; }
+.obsidian-dashboard .obsidian-metric[data-value-kind="string"] .obsidian-metric__value { font-size: clamp(18px, 1.65vw, 24px); }
+.obsidian-dashboard .obsidian-metric__label { grid-column: 2; grid-row: 2; color: var(--orbit-text-primary); font-size: 13px; font-weight: 650; line-height: 1.3; }
+.obsidian-dashboard .obsidian-metric__detail { grid-column: 2; grid-row: 3; padding-top: 4px; color: var(--orbit-text-muted); font-size: 11px; }
+.obsidian-dashboard .obsidian-panel { padding: 18px; }
+.obsidian-dashboard .obsidian-panel__header { align-items: center; margin-bottom: 14px; }
+.obsidian-dashboard .obsidian-panel__header h3 { font: 500 21px/1.3 var(--orbit-font-display); letter-spacing: -.015em; }
+.obsidian-dashboard .obsidian-panel__header h3 > svg { color: var(--orbit-gold); }
+.obsidian-dashboard .obsidian-panel__header p { font-size: 12px; }
+.obsidian-dashboard .obsidian-link { color: var(--orbit-gold-light) !important; font-size: 12px; font-weight: 650; }
+.obsidian-dashboard .obsidian-lifecycle { min-height: 216px; overflow: hidden; }
+.obsidian-dashboard .obsidian-lifecycle__current { padding: 5px 9px; border: 1px solid color-mix(in srgb, var(--orbit-gold) 39%, var(--orbit-border)); border-radius: 7px; color: var(--orbit-gold-light); background: var(--orbit-selection); font-size: 12px; text-transform: capitalize; }
+.obsidian-dashboard .obsidian-lifecycle__track { display: flex; overflow-x: auto; gap: 0; padding: 23px 0 7px; scrollbar-width: thin; }
+.obsidian-dashboard .obsidian-lifecycle__track li { position: relative; flex: 1 0 72px; min-width: 0; }
+.obsidian-dashboard .obsidian-lifecycle__track li:not(:last-child)::after { position: absolute; z-index: 0; content: ""; top: 21px; left: calc(50% + 22px); right: calc(-50% + 22px); height: 2px; background: var(--orbit-border); }
+.obsidian-dashboard .obsidian-lifecycle__track li[data-status="complete"]::after { background: var(--orbit-success); }
+.obsidian-dashboard .obsidian-lifecycle__track button { position: relative; z-index: 1; display: grid; justify-items: center; align-content: start; gap: 9px; min-height: 81px; padding: 0 3px; border: 0; background: transparent; font-size: 11px; line-height: 1.25; }
+.obsidian-dashboard .obsidian-lifecycle__track button:hover { color: var(--orbit-gold-light); }
+.obsidian-dashboard .obsidian-lifecycle__icon { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--orbit-border); border-radius: 50%; background: var(--orbit-surface-raised); color: var(--orbit-text-secondary); }
+.obsidian-dashboard .obsidian-lifecycle__track [data-status="complete"] .obsidian-lifecycle__icon { border-color: var(--orbit-success); background: color-mix(in srgb, var(--orbit-success) 18%, var(--orbit-surface)); }
+.obsidian-dashboard .obsidian-lifecycle__track [data-current] .obsidian-lifecycle__icon { color: var(--orbit-gold-light); border-color: var(--orbit-gold); background: var(--orbit-selection); box-shadow: 0 0 0 5px color-mix(in srgb, var(--orbit-gold) 11%, transparent); }
+.obsidian-dashboard .obsidian-lifecycle__track :is([data-status="blocked"],[data-status="revision required"]) .obsidian-lifecycle__icon { border-color: var(--orbit-warning); }
+.obsidian-dashboard__insights .obsidian-agent-panel { min-height: 226px; }
+.obsidian-dashboard__insights .obsidian-agents li { font-size: 12px; }
+.obsidian-dashboard .obsidian-analytics { gap: 14px; }
+.obsidian-dashboard .obsidian-observatory__count strong { font: 500 31px/1 var(--orbit-font-display); }
+.obsidian-dashboard .obsidian-chart-legend li { font-size: 12px; padding: 6px 0; }
+.obsidian-dashboard .obsidian-execution__caption { font-size: 12px; }
+.obsidian-dashboard .obsidian-range { min-height: 34px; font-size: 12px; }
+.obsidian-dashboard .obsidian-dashboard__columns { gap: 14px; }
+.obsidian-dashboard .obsidian-table { font-size: 12px; }
+.obsidian-dashboard .obsidian-table :is(td,th) { padding: 11px 9px; }
+.obsidian-dashboard .obsidian-table thead th { color: var(--orbit-gold-light); font-size: 11px; font-weight: 650; letter-spacing: .045em; }
+.obsidian-dashboard .obsidian-table tbody tr:hover { background: var(--orbit-surface-hover); }
+.obsidian-dashboard .obsidian-activity li { padding: 11px 0; font-size: 13px; }
+.obsidian-dashboard .obsidian-activity time { font-size: 11px; }
+.obsidian-dashboard .obsidian-attention button { font-size: 13px; padding: 11px 4px; }
+.obsidian-dashboard .obsidian-requirement-health { font-size: 13px; }
+
+@media (max-width: 1240px) {
+  .obsidian-dashboard .obsidian-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .obsidian-dashboard__insights { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 850px) {
+  .obsidian-dashboard__hero { grid-template-columns: minmax(0, 1fr); }
+  .obsidian-dashboard__hero-art { display: none; }
+  .obsidian-dashboard .obsidian-dashboard__columns,
+  .obsidian-dashboard .obsidian-analytics { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .obsidian-dashboard__hero { min-height: 0; padding: 21px 18px; }
+  .obsidian-dashboard__hero h2 { font-size: 31px; }
+  .obsidian-dashboard__quicklinks button { flex: 1 1 auto; justify-content: center; }
+  .obsidian-dashboard .obsidian-metrics { grid-template-columns: minmax(0, 1fr); }
+  .obsidian-dashboard .obsidian-metric { min-height: 105px; }
+  .obsidian-dashboard .obsidian-panel { padding: 15px; }
+  .obsidian-dashboard .obsidian-lifecycle__track li { flex-basis: 89px; }
+  .obsidian-dashboard__map > summary span:last-child { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .obsidian-dashboard__chart-placeholder { animation: none; } }

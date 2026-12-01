@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ORBIT Browser Test</title>
+  </head>
+  <body>
+    <main>
+      <h1>ORBIT Browser Test</h1>
+      <form id="greeting-form">
+        <label for="name">Enter your name</label>
+        <input id="name" name="name" type="text" required maxlength="80" />
+        <button id="submit" type="submit">Submit</button>
+      </form>
+      <p id="success" role="status" aria-live="polite"></p>
+    </main>
+    <script>
+      document.querySelector("#greeting-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const name = document.querySelector("#name").value.trim();
+        document.querySelector("#success").textContent = name
+          ? `Welcome, ${name}!`
+          : "Please enter your name.";
+      });
+    </script>
+  </body>
+</html>

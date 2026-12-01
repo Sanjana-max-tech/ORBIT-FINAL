@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Manrope:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary": "#003734", "on-tertiary": "#312e3f", "primary-fixed-dim": "#d3c6a5", "background": "#080B0C", "surface-container": "#211f1d", "on-primary-fixed": "#211b07", "inverse-on-surface": "#32302e", "on-surface-variant": "#cdc6b9", "surface-tint": "#d3c6a5", "sidebar": "#0D1214", "inverse-surface": "#e7e2dd", "primary": "#eee0bf", "surface-container-low": "#1d1b19", "outline-variant": "#4b463d", "on-tertiary-fixed": "#1c1a2a", "on-primary": "#373019", "outline": "#969085", "on-surface": "#F0F2EF", "tertiary-fixed": "#e5dff6", "surface-container-high": "#2b2a27", "primary-fixed": "#efe1c0", "secondary-fixed-dim": "#73d7ce", "surface-bright": "#3b3936", "inverse-primary": "#675e43", "on-tertiary-fixed-variant": "#474557", "on-error": "#690005", "surface": "#101719", "on-secondary-fixed": "#00201e", "surface-dim": "#141311", "tertiary-container": "#c7c2d8", "surface-container-highest": "#363432", "surface-container-lowest": "#0f0e0c", "error": "#CB7373", "tertiary": "#e3def5", "on-background": "#e7e2dd", "on-error-container": "#ffdad6", "text-secondary": "#A2B1B4", "primary-container": "#d1c4a4", "warning": "#D1AC69", "tertiary-fixed-dim": "#c9c4da", "violet": "#B7A3D4", "on-secondary-container": "#f3fffd", "surface-raised": "#162023", "error-container": "#93000a", "on-secondary-fixed-variant": "#00504b", "on-primary-container": "#5a5137", "on-tertiary-container": "#524f62", "border": "#28383B", "selected": "#1B292C", "surface-variant": "#363432", "secondary": "#73d7ce", "success": "#64B89A", "secondary-fixed": "#90f3eb", "on-primary-fixed-variant": "#4f462e", "secondary-container": "#00837c" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.5rem", "gutter": "1rem", "xl": "32px", "space-xs": "0.25rem", "space-sm": "0.5rem", "xs": "4px", "sm": "8px", "lg": "24px", "md": "16px", "space-md": "1rem", "margin-desktop": "1.5rem", "space-xl": "2rem", "gutter-desktop": "1rem", "space-lg": "1.5rem", "desktop": "{'sidebar': '240px', 'header': '56px', 'gutter': '16px'}" }, "fontFamily": { "headline-md": ["Manrope"], "headline-sm": ["Manrope"], "code-md": ["JetBrains Mono"], "label-md": ["Inter"], "body-sm": ["Inter"], "body-lg": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Manrope"], "headline-lg-mobile": ["Manrope"] }, "fontSize": { "headline-md": ["20px", { "lineHeight": "1.3", "fontWeight": "650" }], "headline-sm": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "code-md": ["13px", { "lineHeight": "1.6", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "1.35", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "1.55", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.025em", "fontWeight": "700" }], "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-selected selection:text-secondary"><aside class="fixed left-0 top-0 bottom-0 w-[240px] bg-sidebar border-r border-border z-50 flex flex-col justify-between select-none"><div class="flex flex-col h-full"><div class="h-[56px] px-4 flex items-center justify-between border-b border-border bg-surface-container-lowest"><div class="flex items-center gap-2"><div class="w-7 h-7 rounded bg-surface-raised border border-border flex items-center justify-center text-primary font-headline-sm text-headline-sm font-bold shadow-inner">Ø</div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">ORBIT</span><span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Obsidian</span></div></div><span class="px-1.5 py-0.5 rounded bg-surface border border-border font-code-md text-[10px] text-text-secondary">v2.4</span></div><div class="flex-1 overflow-y-auto py-3 px-2 space-y-4"><nav class="space-y-4" data-active-classes="bg-selected text-secondary font-semibold border-l-2 border-secondary pl-[14px]"><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Command</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="command-center" href="#">Command Center</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="project-portfolio" href="#">Project Portfolio</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="attention-queue" href="#">Attention Queue</a></div><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Discover &amp; Design</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="project-intake" href="#">Project Intake</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="intelligence-report" href="#">Intelligence Report</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="requirements" href="#">Requirements</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="clarifications" href="#">Clarifications</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="specification" href="#">Specification</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="project-decisions" href="#">Project Decisions</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="architecture-studio" href="#">Architecture Studio</a></div><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Plan &amp; Deliver</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="implementation-planning" href="#">Implementation Plan</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="resource-allocation" href="#">Resource Allocation</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="workforce" href="#">Workforce</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="engineering-studio-ide" href="#">Engineering Studio</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="testing-and-qa" href="#">Testing &amp; QA</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="deployment-pipeline" href="#">Deployment Pipeline</a></div><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Intelligence &amp; Ops</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="orbit-copilot" href="#">19 ORBIT Copilot</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="ai-agents" href="#">AI Agents</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="mcp-integrations" href="#">MCP Integrations</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="observability-and-operations" href="#">Observability</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="activity-and-audit-trail" href="#">Activity &amp; Audit</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="ai-execution-history" href="#">Execution History</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="background-jobs" href="#">Background Jobs</a></div><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Governance &amp; Admin</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="governance" href="#">Governance</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="evaluations" href="#">Evaluations</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="ai-settings" href="#">AI Settings</a><a aria-current="page" class="flex items-center px-2 py-1.5 rounded transition-colors bg-selected text-secondary font-semibold border-l-2 border-secondary pl-[14px]" data-path="ai-provider-settings" href="#">25 AI Provider Settings</a></div></nav></div><div class="p-3 border-t border-border bg-surface-container-lowest flex items-center justify-between font-code-md text-code-md"><div class="flex items-center gap-2 text-text-secondary"><span class="w-2 h-2 rounded-full bg-success animate-pulse"></span><span class="text-[11px]">Backend · 14ms</span></div><button class="text-text-secondary hover:text-on-surface p-1 rounded hover:bg-surface-raised transition-colors"><span class="material-symbols-outlined text-[16px]">first_page</span></button></div></div></aside><div class="pl-[240px]"><header class="fixed top-0 left-[240px] right-0 h-[56px] bg-background/90 backdrop-blur-md border-b border-border z-40 px-4 flex items-center justify-between gap-4"><div class="flex items-center gap-3"><div class="flex items-center gap-2 px-2.5 py-1.5 rounded bg-surface border border-border cursor-pointer hover:border-outline-variant transition-colors"><span class="material-symbols-outlined text-secondary text-[18px]">deployed_code</span><span class="font-label-md text-label-md text-on-surface font-medium">Project Phoenix / Core</span><span class="material-symbols-outlined text-text-secondary text-[16px]">expand_more</span></div><div class="h-4 w-[1px] bg-border"></div><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-2.5 text-text-secondary text-[16px]">search</span><input class="w-80 h-9 bg-sidebar border border-border rounded-lg pl-8 pr-12 font-body-sm text-body-sm text-on-surface placeholder:text-text-secondary focus:outline-none focus:border-secondary transition-all" placeholder="Search telemetry, artifacts, nodes, traces..." type="text"/><kbd class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-raised border border-border font-code-md text-[10px] text-text-secondary">⌘K</kbd></div></div><div class="flex items-center gap-3"><div class="flex items-center gap-2 px-2.5 py-1 rounded-full bg-surface border border-border"><span class="w-2 h-2 rounded-full bg-success shadow-[0_0_8px_rgba(100,184,154,0.6)]"></span><span class="font-label-sm text-label-sm text-on-surface font-mono">Gemini 1.5 Pro &amp; Ollama</span><span class="font-label-sm text-label-sm text-secondary font-semibold">· Optimal</span></div><button class="relative p-1.5 rounded hover:bg-surface-raised text-text-secondary hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full ring-2 ring-background"></span></button><button class="p-1.5 rounded hover:bg-surface-raised text-text-secondary hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">terminal</span></button><button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold hover:bg-primary transition-all shadow-sm"><span class="material-symbols-outlined text-[16px]">add</span><span>New Action</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="w-full pt-[56px] min-h-screen bg-background text-on-surface"><div class="flex flex-col w-full">
+<!-- Top Command & Breadcrumbs Bar -->
+<section class="p-6 pb-2 space-y-4">
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
+<div class="space-y-1.5">
+<div class="flex items-center gap-2 font-code-md text-body-sm text-text-secondary">
+<span class="text-primary hover:text-on-surface cursor-pointer">PROJECT PHOENIX</span>
+<span>/</span>
+<span>SYSTEM SETTINGS</span>
+<span>/</span>
+<span class="text-secondary font-semibold">AI PROVIDERS &amp; ORCHESTRATION</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">AI Provider Settings &amp; Model Mesh</h1>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner"><span class="px-2.5 py-0.5 rounded-full bg-secondary/10 border border-secondary/40 font-code-md text-label-sm text-secondary font-medium tracking-wider shadow-[0_0_8px_rgba(100,184,154,0.6)]">ROUTER v3.8.4</span><span class="px-2.5 py-0.5 rounded-full bg-primary/10 border border-primary/40 font-code-md text-label-sm text-primary font-medium tracking-wider">HYBRID: OLLAMA + VERTEX</span><span class="px-2.5 py-0.5 rounded-full bg-surface-raised border border-success/30 font-code-md text-label-sm text-success flex items-center gap-1.5 shadow-[0_0_8px_rgba(100,184,154,0.6)]"><span class="w-1.5 h-1.5 rounded-full bg-success animate-pulse"></span>KMS ATTESTED · SECURE HUD</span></div>
+</div>
+</div>
+<!-- Action Cluster -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-raised transition-colors">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">file_download</span>
+<span>Export Manifest</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-raised transition-colors">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">key</span>
+<span>Rotate Keys</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-secondary font-label-md text-label-md hover:bg-surface-raised transition-colors">
+<span class="material-symbols-outlined text-secondary text-[16px]">speed</span>
+<span>Benchmark Matrix</span>
+</button>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold hover:bg-primary transition-all shadow-[0_0_8px_rgba(100,184,154,0.6)] border border-secondary/40"><span class="material-symbols-outlined text-[16px]">add</span><span>Register Provider</span></button>
+</div>
+</div>
+<!-- Telemetry Metric Quad -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
+<!-- Card 1 -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center justify-between text-text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<span>Active Clusters</span>
+<span class="material-symbols-outlined text-[16px] text-success">memory</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">4 Active <span class="text-text-secondary font-body-md text-body-md font-normal">/ 5 Registered</span></div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+            Zero Failover Incidents (30d)
+          </div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="bg-secondary h-full" style="width: 40%"></div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner" style="width: 40%"></div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner" style="width: 20%"></div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center justify-between text-text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<span>Traffic Split</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">pie_chart</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="font-headline-md text-headline-md text-secondary font-bold tracking-tight">76% Local <span class="text-text-secondary font-body-md text-body-md font-normal">/ 24% Cloud</span></div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+            Saving <span class="text-primary font-semibold">$18,400/mo</span> vs Cloud-only
+          </div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<span class="text-secondary">$0.37 / 1k vLoC</span>
+<span class="text-surface-bright">·</span>
+<span>Zero Data Retention</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center justify-between text-text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<span>Mean Dispatch Latency</span>
+<span class="material-symbols-outlined text-[16px] text-primary">bolt</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">38ms <span class="text-text-secondary font-body-md text-body-md font-normal">Router p99</span></div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+            Local TTFT: <span class="text-secondary">420ms</span> · Cloud: <span class="text-primary">680ms</span>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<span class="h-full flex-1 rounded bg-secondary"></span>
+<span class="h-full flex-1 rounded bg-secondary"></span>
+<span class="h-full flex-1 rounded bg-secondary/80"></span>
+<span class="h-full flex-1 rounded bg-secondary/40"></span>
+<span class="h-full flex-1 rounded bg-surface-bright"></span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center justify-between text-text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<span>Token Quota (Month)</span>
+<span class="material-symbols-outlined text-[16px] text-warning">data_usage</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">842.6M <span class="text-text-secondary font-body-md text-body-md font-normal">/ 1.2B</span></div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+            70.2% Consumed ($312.40 spent)
+          </div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="bg-warning h-full rounded-full" style="width: 70.2%"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Workspace Core: Split View -->
+<section class="p-6 pt-2 grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Left Column: Registry, Ledger & Routing Policies (7 cols) -->
+<div class="lg:col-span-8 flex flex-col space-y-6">
+<!-- Filter and Filter Tooling -->
+<div class="bg-surface p-3.5 rounded-xl flex flex-wrap items-center justify-between gap-3">
+<div class="flex items-center gap-1 bg-background p-1 rounded-lg">
+<button class="px-3 py-1 rounded bg-surface-raised text-secondary font-label-sm text-label-sm font-semibold">All Providers (5)</button>
+<button class="px-3 py-1 rounded text-text-secondary hover:text-on-surface font-label-sm text-label-sm transition-colors">On-Prem GPU (2)</button>
+<button class="px-3 py-1 rounded text-text-secondary hover:text-on-surface font-label-sm text-label-sm transition-colors">Managed Cloud (2)</button>
+<button class="px-3 py-1 rounded text-text-secondary hover:text-on-surface font-label-sm text-label-sm transition-colors">Sandbox (1)</button>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="relative w-full flex items-center">
+<span class="material-symbols-outlined absolute left-2.5 text-text-secondary text-[16px]">search</span>
+<input class="w-full h-8 pl-8 pr-3 bg-background rounded-md font-body-sm text-body-sm text-on-surface placeholder:text-text-secondary focus:outline-none focus:bg-surface-raised" placeholder="Filter models (e.g. deepseek-r1, gpt-4o, claude-3-5)..." type="text"/>
+</div>
+<button class="p-1.5 bg-background rounded text-text-secondary hover:text-on-surface">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Active Provider Cards Stack -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<!-- Provider 1: Selected / Primary H100 Cluster -->
+<div class="bg-selected rounded-xl p-5 shadow-lg relative overflow-hidden transition-all border border-secondary shadow-[0_0_8px_rgba(100,184,154,0.6)]">
+<div class="absolute top-0 left-0 w-1.5 h-full bg-secondary"></div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-raised flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">terminal</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">ollama-cluster-us-east-h100</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary/10 text-secondary font-code-md text-label-sm">PRIMARY TIER 0</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+                  http://10.240.18.4:11434/v1/chat/completions
+                </div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="text-right">
+<div class="font-code-md text-label-sm text-success flex items-center justify-end gap-1.5">
+<span class="w-2 h-2 rounded-full bg-success"></span>
+                  HEALTHY (ONLINE)
+                </div>
+<span class="font-code-md text-[11px] text-text-secondary">Direct PCIe · 18ms ping</span>
+</div>
+<button class="p-2 rounded-lg bg-surface-raised text-on-surface hover:text-secondary">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Specs & Model Mesh Breakdown -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="font-label-sm text-label-sm text-text-secondary uppercase">Active Consensus Models</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">DeepSeek-R1-70B-Q4_K_M</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">Qwen2.5-Coder-32B · Llama-3.3</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase">GPU VRAM Mesh</span>
+<span class="font-code-md text-label-sm text-secondary">77.5%</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">248GB / 320GB</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="bg-secondary h-full rounded-full" style="width: 77.5%"></div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="font-label-sm text-label-sm text-text-secondary uppercase">Hardware Allocation</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">4x NVIDIA H100 SXM5</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">SLA 99.99% · FP16 TensorRT</div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-raised font-code-md text-[11px] text-text-secondary">AST Invariant Verifier</span>
+<span class="px-2 py-0.5 rounded bg-surface-raised font-code-md text-[11px] text-text-secondary">Deterministic Seed #42918</span>
+<span class="px-2 py-0.5 rounded bg-surface-raised font-code-md text-[11px] text-text-secondary">Concurrency: 14/32</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<span class="font-code-md text-body-sm text-text-secondary">Throughput: <strong class="text-on-surface">1,840 tok/s</strong></span>
+<button class="text-secondary font-label-md text-label-md flex items-center gap-1 hover:underline">
+<span>View Node Inspector</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Provider 2: Google Vertex AI -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-raised flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">cloud</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">vertex-ai-gemini-enterprise</span>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-code-md text-label-sm">CLOUD TIER 1</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+                  https://us-central1-aiplatform.googleapis.com/v1 (Private Service Connect)
+                </div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="text-right">
+<div class="font-code-md text-label-sm text-success flex items-center justify-end gap-1.5">
+<span class="w-2 h-2 rounded-full bg-success"></span>
+                  CONNECTED
+                </div>
+<span class="font-code-md text-[11px] text-text-secondary">SOC2 + FedRAMP High · 112ms</span>
+</div>
+<button class="p-2 rounded-lg bg-surface text-text-secondary hover:text-on-surface">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="font-label-sm text-label-sm text-text-secondary uppercase">Active Cloud Models</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">Gemini 1.5 Pro (002)</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">Gemini 1.5 Flash · Gemini 2.0</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase">Today's Token Burn</span>
+<span class="font-code-md text-label-sm text-primary">$89.50</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">24.2M Tokens</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="bg-primary h-full rounded-full" style="width: 48%"></div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="font-label-sm text-label-sm text-text-secondary uppercase">Rate Limiting / Quota</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">10,000 RPM</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">4,000,000 TPM Available</div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-raised font-code-md text-[11px] text-text-secondary">SRS Review</span>
+<span class="px-2 py-0.5 rounded bg-surface-raised font-code-md text-[11px] text-text-secondary">ADR Scoping</span>
+<span class="px-2 py-0.5 rounded bg-surface-raised font-code-md text-[11px] text-text-secondary">Multi-Modal Ingest</span>
+</div>
+<button class="text-text-secondary hover:text-on-surface font-label-md text-label-md flex items-center gap-1">
+<span>View Usage Matrix</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Provider 3: AWS Bedrock Anthropic Claude -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-raised flex items-center justify-center text-violet">
+<span class="material-symbols-outlined text-[24px]">hub</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">aws-bedrock-claude-vpc</span>
+<span class="px-2 py-0.5 rounded-full bg-violet/10 text-violet font-code-md text-label-sm">ENCRYPTED TIER 1</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+                  arn:aws:bedrock:us-east-1::foundation-model/claude-3-5-sonnet-v2 (IAM STS Assigned)
+                </div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="text-right">
+<span class="font-code-md text-label-sm text-success flex items-center justify-end gap-1">
+<span class="w-2 h-2 rounded-full bg-success"></span> ACTIVE
+                </span>
+<span class="font-code-md text-[11px] text-text-secondary">145ms · $42.10 spend</span>
+</div>
+<button class="p-2 rounded-lg bg-surface text-text-secondary hover:text-on-surface">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Provider 4: Edge Dev Fleet -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-raised flex items-center justify-center text-text-secondary">
+<span class="material-symbols-outlined text-[24px]">developer_board</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">edge-vllm-dev-fleet</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-raised text-text-secondary font-code-md text-label-sm">SANDBOX TIER 2</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+                  8x RTX 4090 Swarm · DeepSeek-Coder-16B / Mistral-Nemo-12B
+                </div>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="text-right">
+<span class="font-code-md text-label-sm text-text-secondary flex items-center justify-end gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> 8/8 NODES
+                </span>
+<span class="font-code-md text-[11px] text-text-secondary">Ephemeral Test Traces</span>
+</div>
+<button class="p-2 rounded-lg bg-surface text-text-secondary hover:text-on-surface">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Autonomous Routing & Failover Table -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Dynamic Routing Policies &amp; Failover Matrix</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Declarative priority waterfall for autonomous agents and IDE copilots</p>
+</div>
+<button class="flex items-center gap-1 text-secondary font-label-md text-label-md hover:underline">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+<span>Add Policy Rule</span>
+</button>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<table class="w-full text-left">
+<thead>
+<tr class="text-text-secondary font-label-sm text-label-sm uppercase bg-surface-raised/40">
+<th class="py-2.5 px-3 rounded-l-lg">Policy Objective</th>
+<th class="py-2.5 px-3">Primary Dispatch Target</th>
+<th class="py-2.5 px-3">Failover Target</th>
+<th class="py-2.5 px-3">Condition Trigger</th>
+<th class="py-2.5 px-3 text-right rounded-r-lg">Actions</th>
+</tr>
+</thead>
+<tbody class="font-code-md text-body-sm divide-y divide-border/20">
+<tr class="hover:bg-surface-raised/30 transition-colors">
+<td class="py-3 px-3">
+<span class="font-semibold text-on-surface">Code Synthesis</span>
+<div class="text-[11px] text-text-secondary">AST Invariant Generator</div>
+</td>
+<td class="py-3 px-3 text-secondary font-medium">Local Ollama DeepSeek-R1</td>
+<td class="py-3 px-3 text-primary">Vertex Gemini 1.5 Pro</td>
+<td class="py-3 px-3 text-text-secondary text-[11px]">Queue latency &gt; 800ms</td>
+<td class="py-3 px-3 text-right">
+<span class="px-2 py-0.5 rounded bg-success/15 text-success text-[11px]">ACTIVE</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-raised/30 transition-colors">
+<td class="py-3 px-3">
+<span class="font-semibold text-on-surface">Formal Spec &amp; ADRs</span>
+<div class="text-[11px] text-text-secondary">Architecture Decision System</div>
+</td>
+<td class="py-3 px-3 text-primary font-medium">Vertex Gemini 1.5 Pro</td>
+<td class="py-3 px-3 text-violet">Bedrock Claude 3.5 Sonnet</td>
+<td class="py-3 px-3 text-text-secondary text-[11px]">HTTP 429 / 5xx / Rate Cap</td>
+<td class="py-3 px-3 text-right">
+<span class="px-2 py-0.5 rounded bg-success/15 text-success text-[11px]">ACTIVE</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-raised/30 transition-colors">
+<td class="py-3 px-3">
+<span class="font-semibold text-on-surface">Real-Time Copilot Chat</span>
+<div class="text-[11px] text-text-secondary">Engineering Studio IDE</div>
+</td>
+<td class="py-3 px-3 text-secondary font-medium">Hybrid Parallel Consensus</td>
+<td class="py-3 px-3 text-text-secondary">Edge vLLM Sandbox</td>
+<td class="py-3 px-3 text-text-secondary text-[11px]">Local VRAM Spillover &gt; 92%</td>
+<td class="py-3 px-3 text-right">
+<span class="px-2 py-0.5 rounded bg-success/15 text-success text-[11px]">ACTIVE</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Right Column: Provider Inspector, Hardware Attestation & KMS (4 cols) -->
+<div class="lg:col-span-4 flex flex-col space-y-6">
+<!-- Hardware & KMS Inspector Panel -->
+<div class="bg-surface rounded-xl p-5 space-y-5 border border-secondary/30 shadow-[0_0_8px_rgba(100,184,154,0.6)]">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">shield_lock</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">KMS &amp; Hardware Vault</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary/15 text-secondary font-code-md text-[10px] font-semibold tracking-wide">CONFIDENTIAL ENCLAVE</span>
+</div>
+<!-- Node Credential Metadata -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="p-3 bg-surface-raised rounded-lg space-y-1">
+<div class="text-text-secondary text-label-sm uppercase">SPIFFE Identity Attestation</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">spiffe://orbit.internal/ns/prod/sa/ollama-h100</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center justify-between">
+<span class="text-text-secondary text-label-sm uppercase">Hardware Enclave Public Sig</span>
+<span class="text-success text-[10px]">VERIFIED (Valid 2025-12-31)</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+              sig:ed25519:7f9b8a402d139e88bf9c12b07a5180f9a204cc18e9
+            </div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center justify-between">
+<span class="text-text-secondary text-label-sm uppercase">Hardware Decrypted Key</span>
+<span class="text-secondary text-[10px]">TPM 2.0 BOUND</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<span class="text-on-surface font-mono">sk-orbit-local-••••••••••••••••839f</span>
+<button class="text-text-secondary hover:text-on-surface p-1">
+<span class="material-symbols-outlined text-[16px]">visibility_off</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Connection Health Metrics -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase">Cluster Live Telemetry</span>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="bg-surface-raised p-2.5 rounded-lg">
+<span class="text-text-secondary text-[11px]">Round-Trip Ping</span>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">4.18 ms</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<span class="text-text-secondary text-[11px]">VRAM Temperature</span>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">58°C avg</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<span class="text-text-secondary text-[11px]">Power Draw</span>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">420W / 700W</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<span class="text-text-secondary text-[11px]">In-Flight Requests</span>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">14 / 32 Slots</div>
+</div>
+</div>
+</div>
+<!-- Advanced Model Parameters Form -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase">Inference Generation Bounds</span>
+<span class="font-code-md text-[11px] text-primary">STRICT DETERMINISM</span>
+</div>
+<!-- Parameter 1: Temperature -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center justify-between font-code-md text-body-sm">
+<span class="text-text-secondary">Sampling Temperature</span>
+<span class="text-secondary font-semibold">0.10</span>
+</div>
+<input class="w-full h-1.5 bg-background rounded-lg appearance-none cursor-pointer accent-secondary" max="100" min="0" type="range" value="10"/>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<span>0.00 (Pure AST)</span>
+<span>1.00 (Creative)</span>
+</div>
+</div>
+<!-- Parameter 2: Context Window -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center justify-between font-code-md text-body-sm">
+<span class="text-text-secondary">Max Context Window</span>
+<span class="text-on-surface font-semibold">64,000 tokens</span>
+</div>
+<input class="w-full h-1.5 bg-background rounded-lg appearance-none cursor-pointer accent-primary" max="128" min="8" type="range" value="64"/>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<span>8k Tokens</span>
+<span>128k (Max Hardware)</span>
+</div>
+</div>
+<!-- Parameter 3: Lock Deterministic Seed -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface">Lock Seed for Replayability</span>
+<span class="font-code-md text-[11px] text-text-secondary">Fixed AST Verification runs</span>
+</div>
+<input class="w-20 h-7 text-center font-code-md text-body-sm bg-surface-raised rounded text-primary focus:outline-none focus:bg-background" type="text" value="42918"/>
+</div>
+<!-- Parameter 4: Timeout -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface">Router Fallback Timeout</span>
+<span class="font-code-md text-[11px] text-text-secondary">Before cloud failover engages</span>
+</div>
+<span class="font-code-md text-body-sm text-on-surface px-2 py-0.5 rounded bg-surface-raised">4,000ms</span>
+</div>
+</div>
+<!-- Action Drawer Buttons -->
+<div class="space-y-2 pt-2">
+<button class="w-full py-2.5 rounded-lg bg-surface-raised text-on-surface font-label-md text-label-md hover:bg-surface-bright flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span>Rotate SVID Certificates</span>
+</button>
+<button class="w-full py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold hover:bg-primary transition-colors flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">save</span>
+<span>Commit Provider Policy</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Visualizer: GPU Cluster Topology Strip -->
+<section class="p-6 pt-0">
+<div class="bg-surface rounded-xl p-5 space-y-4 border border-border/80 shadow-[0_0_8px_rgba(100,184,154,0.6)]">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">developer_board</span>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Local H100 Cluster Topology &amp; VRAM Matrix</h4>
+<p class="font-body-sm text-body-sm text-text-secondary">Real-time telemetry across all NVLink SXM5 interconnects (Node 01 to 04)</p>
+</div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-text-secondary">Throughput:</span>
+<span class="text-on-surface font-bold">3,420 tok/sec</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner"></div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<span class="text-text-secondary">Interconnect:</span>
+<span class="text-success font-semibold">900 GB/s NVLink</span>
+</div>
+</div>
+</div>
+<!-- Node Hardware Bars -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<!-- Node 1 -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center justify-between font-code-md text-body-sm">
+<span class="font-bold text-on-surface">GPU-00 (H100 SXM5)</span>
+<span class="text-success text-[11px]">54°C · 380W</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<span>VRAM: 62.4GB / 80GB</span>
+<span class="text-secondary font-semibold">78.0%</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="bg-secondary h-full rounded-full" style="width: 78%"></div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">Model: DeepSeek-R1-70B (Shard 0)</div>
+</div>
+<!-- Node 2 -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<div class="flex items-center justify-between font-code-md text-body-sm">
+<span class="font-bold text-on-surface">GPU-01 (H100 SXM5)</span>
+<span class="text-success text-[11px]">56°C · 410W</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<span>VRAM: 62.4GB / 80GB</span>
+<span class="text-secondary font-semibold">78.0%</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="bg-secondary h-full rounded-full" style="width: 78%"></div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">Model: DeepSeek-R1-70B (Shard 1)</div>
+</div>
+<!-- Node 3 -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center justify-between font-code-md text-body-sm">
+<span class="font-bold text-on-surface">GPU-02 (H100 SXM5)</span>
+<span class="text-success text-[11px]">58°C · 430W</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<span>VRAM: 61.2GB / 80GB</span>
+<span class="text-secondary font-semibold">76.5%</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="bg-secondary h-full rounded-full" style="width: 76.5%"></div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">Model: DeepSeek-R1-70B (Shard 2)</div>
+</div>
+<!-- Node 4 -->
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="flex items-center justify-between font-code-md text-body-sm">
+<span class="font-bold text-on-surface">GPU-03 (H100 SXM5)</span>
+<span class="text-success text-[11px]">61°C · 460W</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-secondary/40 shadow-inner">
+<span>VRAM: 62.0GB / 80GB</span>
+<span class="text-secondary font-semibold">77.5%</span>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">
+<div class="bg-secondary h-full rounded-full" style="width: 77.5%"></div>
+</div>
+<div class="p-3.5 bg-surface-raised rounded-lg space-y-2 border border-border shadow-inner">Model: DeepSeek-R1-70B (Shard 3)</div>
+</div>
+</div>
+</div>
+</section>
+</div></main></div></body></html>

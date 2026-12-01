@@ -1,0 +1,53 @@
+.observability-view { display: grid; gap: 14px; color: var(--orbit-text-primary); }
+.observability-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.observability-heading h2 { margin: 0; font: 700 clamp(22px, 2.4vw, 30px)/1.15 var(--orbit-font-display); letter-spacing: -.025em; }
+.observability-heading > div { min-width: 0; }
+.observability-eyebrow { display: flex; align-items: center; gap: 7px; margin: 0 0 6px; color: var(--orbit-teal); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.observability-subtitle { margin: 6px 0 0; color: var(--orbit-text-secondary); font-size: 13px; }
+.observability-heading > button { flex: none; display: inline-flex; align-items: center; gap: 7px; }
+.observability-spin { animation: observability-spin 900ms linear infinite; }
+@keyframes observability-spin { to { transform: rotate(360deg); } }
+.observability-source-status { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 12px 14px; border: 1px solid var(--orbit-border); border-radius: var(--orbit-radius-md); background: var(--orbit-material); }
+.observability-live-indicator { width: 10px; height: 10px; flex: none; border-radius: 50%; background: var(--orbit-success); box-shadow: 0 0 0 4px color-mix(in srgb, var(--orbit-success) 13%, transparent); }
+.observability-source-copy { display: grid; gap: 3px; min-width: 0; }
+.observability-source-copy strong { font-size: 13px; }
+.observability-source-copy span { color: var(--orbit-text-secondary); font-size: 11px; }
+.observability-source-pill { margin-left: auto; padding: 5px 9px; border: 1px solid var(--orbit-border); border-radius: 999px; font: 600 10px var(--orbit-font-code); white-space: nowrap; }
+.observability-source-pill.is-ready { color: var(--orbit-success); background: color-mix(in srgb, var(--orbit-success) 10%, var(--orbit-surface)); }
+.observability-source-pill.is-warning { color: var(--orbit-warning); background: color-mix(in srgb, var(--orbit-warning) 10%, var(--orbit-surface)); }
+.observability-error, .observability-partial { display: flex; align-items: center; gap: 9px; padding: 11px 13px; border: 1px solid color-mix(in srgb, var(--orbit-error) 36%, var(--orbit-border)); border-radius: var(--orbit-radius-md); color: var(--orbit-error); background: color-mix(in srgb, var(--orbit-error) 8%, var(--orbit-surface)); font-size: 12px; }
+.observability-partial { color: var(--orbit-warning); border-color: color-mix(in srgb, var(--orbit-warning) 32%, var(--orbit-border)); background: color-mix(in srgb, var(--orbit-warning) 7%, var(--orbit-surface)); }
+.observability-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.observability-metric { display: grid; gap: 6px; min-width: 0; padding: 13px 14px; border: 1px solid var(--orbit-border); border-radius: var(--orbit-radius-md); background: var(--orbit-surface); }
+.observability-metric__label { display: flex; align-items: center; gap: 7px; color: var(--orbit-text-secondary); font-size: 11px; font-weight: 650; }
+.observability-metric__label svg { color: var(--orbit-teal); }
+.observability-metric > strong { color: var(--orbit-text-primary); font: 700 25px/1.05 var(--orbit-font-display); }
+.observability-metric > span:last-child { color: var(--orbit-text-muted); font-size: 10px; }
+.observability-panel { min-width: 0; overflow: hidden; border: 1px solid var(--orbit-border); border-radius: var(--orbit-radius-md); background: var(--orbit-surface); }
+.observability-panel__heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 15px 16px 12px; }
+.observability-panel__heading h3 { margin: 0; font: 700 17px/1.3 var(--orbit-font-display); }
+.observability-panel__heading p { margin: 4px 0 0; color: var(--orbit-text-secondary); font-size: 11px; }
+.observability-shortcuts { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.observability-shortcuts button { min-height: 29px; padding: 5px 9px; border: 1px solid var(--orbit-border); border-radius: 7px; color: var(--orbit-teal); background: var(--orbit-surface-raised); font-size: 10px; font-weight: 650; cursor: pointer; }
+.observability-shortcuts button:hover { background: var(--orbit-surface-hover); }
+.observability-filters { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-block: 1px solid var(--orbit-border-subtle); background: color-mix(in srgb, var(--orbit-sidebar) 58%, var(--orbit-surface)); }
+.observability-search { display: flex; align-items: center; gap: 7px; flex: 1 1 240px; min-width: 100px; height: 33px; padding: 0 9px; border: 1px solid var(--orbit-border); border-radius: 7px; color: var(--orbit-text-muted); background: var(--orbit-surface); }
+.observability-search input { width: 100%; min-width: 0; border: 0; outline: 0; color: var(--orbit-text-primary); background: transparent; font: inherit; font-size: 11px; }
+.observability-search input::placeholder { color: var(--orbit-text-muted); }
+.observability-select-label { color: var(--orbit-text-secondary); font-size: 10px; }
+.observability-filters select { height: 33px; padding: 0 26px 0 9px; border: 1px solid var(--orbit-border); border-radius: 7px; color: var(--orbit-text-primary); background: var(--orbit-surface); font: inherit; font-size: 11px; }
+.observability-result-count { margin-left: auto; color: var(--orbit-text-muted); font: 10px var(--orbit-font-code); white-space: nowrap; }
+.observability-table { min-width: 720px; }
+.observability-table th, .observability-table td { vertical-align: middle; }
+.observability-table th:last-child, .observability-table td:last-child { text-align: right; white-space: nowrap; }
+.observability-detail { max-width: 380px; color: var(--orbit-text-secondary); overflow-wrap: anywhere; }
+.observability-tag, .observability-state { display: inline-flex; align-items: center; max-width: 150px; padding: 4px 7px; border: 1px solid var(--orbit-border); border-radius: 6px; color: var(--orbit-text-secondary); background: var(--orbit-surface-raised); font-size: 10px; white-space: nowrap; }
+.observability-tag--ai { color: var(--orbit-violet); }
+.observability-tag--jobs { color: var(--orbit-warning); }
+.observability-tag--audit { color: var(--orbit-teal); }
+.observability-state { color: var(--orbit-success); background: color-mix(in srgb, var(--orbit-success) 9%, var(--orbit-surface)); }
+.observability-state.is-failed { color: var(--orbit-error); background: color-mix(in srgb, var(--orbit-error) 9%, var(--orbit-surface)); }
+.observability-view :is(button, select, input):focus-visible { outline: 2px solid var(--orbit-focus); outline-offset: 2px; }
+@media (max-width: 900px) { .observability-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } .observability-panel__heading { flex-direction: column; } .observability-shortcuts { justify-content: flex-start; } }
+@media (max-width: 560px) { .observability-heading { align-items: flex-start; } .observability-heading > button { min-height: 33px; padding-inline: 8px; font-size: 11px; } .observability-heading > button svg { display: none; } .observability-source-status { align-items: flex-start; } .observability-source-pill { margin-left: auto; } .observability-filters { flex-wrap: wrap; } .observability-search { flex-basis: 100%; } .observability-select-label { margin-left: 2px; } .observability-result-count { margin-left: auto; } }
+@media (prefers-reduced-motion: reduce) { .observability-spin { animation: none; } }

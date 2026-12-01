@@ -1,0 +1,443 @@
+{
+  "projectId": 1,
+  "report": [
+    {
+      "slug": "orbit_activity_audit_trail_cryptographic_ledger_event_stream",
+      "projectId": 1,
+      "sources": {
+        "activity": 100
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_ai_agents_autonomous_agent_control_center",
+      "projectId": 1,
+      "sources": {
+        "agents": 0,
+        "mcpServers": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_ai_execution_history_autonomous_agent_trace_replay_engine",
+      "projectId": 1,
+      "sources": {
+        "executions": 23
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_ai_provider_settings_model_mesh_cluster_orchestration",
+      "projectId": 1,
+      "sources": {
+        "aiSettings": "object",
+        "providers": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_ai_provider_settings_tactical_j.a.r.v.i.s._edition",
+      "projectId": 1,
+      "sources": {
+        "aiSettings": "object",
+        "providers": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_architecture_studio_container_architecture_studio",
+      "projectId": 1,
+      "sources": {
+        "architectures": 0,
+        "architectureHandoff": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_architecture_studio_tactical_j.a.r.v.i.s._hud_edition",
+      "projectId": 1,
+      "sources": {
+        "architectures": 0,
+        "architectureHandoff": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_background_jobs_durable_workflow_temporal_engine",
+      "projectId": 1,
+      "sources": {
+        "jobs": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_command_center_project_intelligence_graph",
+      "projectId": 1,
+      "sources": {
+        "context": "object",
+        "activity": 100,
+        "jobs": 0,
+        "agents": 0,
+        "plans": 0,
+        "decisions": 0,
+        "architectures": 0,
+        "architectureHandoff": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 8,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_command_center_tactical_j.a.r.v.i.s._hud_edition",
+      "projectId": 1,
+      "sources": {
+        "context": "object",
+        "activity": 100,
+        "jobs": 0,
+        "agents": 0,
+        "plans": 0,
+        "decisions": 0,
+        "architectures": 0,
+        "architectureHandoff": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 8,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_copilot_universal_architecture_intelligence_assistant",
+      "projectId": 1,
+      "sources": {
+        "context": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_deployment_preview_environment_runway_canary_pipeline",
+      "projectId": 1,
+      "sources": {
+        "delivery": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_domain_clarifications_intelligent_question_inbox",
+      "projectId": 1,
+      "sources": {
+        "clarifications": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_engineering_studio_unified_cloud_ide",
+      "projectId": 1,
+      "sources": {
+        "files": "object",
+        "codingRuns": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_executive_dashboard_enterprise_intelligence_suite",
+      "projectId": 1,
+      "sources": {
+        "projects": 18,
+        "context": "object",
+        "activity": 100,
+        "jobs": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 4,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_governance_knowledge_evidence_regulatory_compliance_secgate_matrix",
+      "projectId": 1,
+      "sources": {
+        "permissions": "object",
+        "evidence": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_implementation_planning_strategic_roadmap_critical_path_engine",
+      "projectId": 1,
+      "sources": {
+        "plans": 0,
+        "handoff": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_mcp_integrations_model_context_protocol_hub_tool_ledger",
+      "projectId": 1,
+      "sources": {
+        "mcpServers": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_model_evaluations_multi_model_benchmark_rubric_scoring",
+      "projectId": 1,
+      "sources": {
+        "evaluations": 1
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_observability_operations_enterprise_telemetry",
+      "projectId": 1,
+      "sources": {
+        "activity": 100,
+        "executions": 23,
+        "jobs": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 3,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_project_decisions_adr_register_consensus_ledger",
+      "projectId": 1,
+      "sources": {
+        "decisions": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_project_intake_ai_assisted_architecture_scoping_studio",
+      "projectId": 1,
+      "sources": {
+        "intake": "null",
+        "questions": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_project_intelligence_report_executive_feasibility_risk_workspace",
+      "projectId": 1,
+      "sources": {
+        "reports": "object",
+        "context": "object",
+        "changes": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 3,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_project_portfolio_enterprise_fleet_overview",
+      "projectId": 1,
+      "sources": {
+        "projects": 18
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_requirements_engineering_acceptance_studio",
+      "projectId": 1,
+      "sources": {
+        "requirements": 0,
+        "engineering": "object",
+        "clarifications": 0
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 3,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_specification_workspace_formal_srs_review_studio",
+      "projectId": 1,
+      "sources": {
+        "specifications": 0,
+        "latestSpecification": "null"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 2,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    },
+    {
+      "slug": "orbit_testing_quality_deterministic_verification_engine",
+      "projectId": 1,
+      "sources": {
+        "delivery": "object"
+      },
+      "dataErrors": [],
+      "connection": "connected",
+      "livePanelSources": 1,
+      "bindingChecks": {
+        "agentCount": true,
+        "graphDisclosure": true
+      },
+      "pageErrors": []
+    }
+  ]
+}

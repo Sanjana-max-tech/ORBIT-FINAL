@@ -1,0 +1,9 @@
+{
+  "name": "orbit-playwright-mcp-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned local runtime for ORBIT's restricted Playwright MCP profile",
+  "dependencies": {
+    "@playwright/mcp": "0.0.83"
+  }
+}

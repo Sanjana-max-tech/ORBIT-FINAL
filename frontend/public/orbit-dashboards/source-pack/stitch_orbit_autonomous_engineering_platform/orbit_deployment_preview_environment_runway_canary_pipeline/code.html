@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#d3c6a5","tertiary-fixed-dim":"#c9c4da","surface-container-lowest":"#0f0e0c","sidebar":"#0D1214","on-primary-fixed":"#211b07","on-surface-variant":"#cdc6b9","surface-container-highest":"#363432","success":"#64B89A","on-secondary-fixed":"#00201e","border":"#28383B","on-secondary":"#061514","on-surface":"#F0F2EF","surface":"#101719","surface-container":"#211f1d","error":"#CB7373","outline-variant":"#4b463d","inverse-on-surface":"#32302e","secondary":"#73d7ce","background":"#080B0C","on-tertiary-fixed-variant":"#474557","on-primary":"#373019","primary":"#eee0bf","surface-raised":"#162023","surface-container-low":"#1d1b19","on-error-container":"#ffdad6","on-tertiary-fixed":"#1c1a2a","on-primary-fixed-variant":"#4f462e","outline":"#969085","primary-fixed":"#efe1c0","selected":"#1B292C","tertiary-fixed":"#e5dff6","secondary-container":"#00837c","on-secondary-container":"#f3fffd","violet":"#B7A3D4","on-tertiary":"#312e3f","on-secondary-fixed-variant":"#00504b","error-container":"#93000a","on-error":"#690005","on-background":"#F0F2EF","surface-container-high":"#2b2a27","on-primary-container":"#5a5137","primary-fixed-dim":"#d3c6a5","secondary-fixed-dim":"#73d7ce","inverse-primary":"#675e43","surface-dim":"#141311","tertiary-container":"#c7c2d8","primary-container":"#d1c4a4","warning":"#D1AC69","tertiary":"#e3def5","on-tertiary-container":"#524f62","surface-variant":"#363432","inverse-surface":"#e7e2dd","surface-bright":"#3b3936","text-secondary":"#A2B1B4","secondary-fixed":"#90f3eb"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","lg":"24px","margin":"1.5rem","xl":"32px","gutter-desktop":"1rem","xs":"4px","sm":"8px","space-lg":"1.5rem","margin-desktop":"1.5rem","gutter":"1rem","space-md":"1rem","space-sm":"0.5rem","desktop":"{'sidebar': '240px', 'header': '56px', 'gutter': '16px'}","space-xl":"2rem","md":"16px"},"fontFamily":{"body-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"code-md":["JetBrains Mono"],"label-md":["Inter"],"headline-md":["Manrope"],"headline-lg":["Manrope"],"body-sm":["Inter"],"headline-lg-mobile":["Manrope"],"headline-sm":["Manrope"]},"fontSize":{"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"1.55","fontWeight":"400"}],"code-md":["13px",{"lineHeight":"1.6","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"1.35","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"1.3","fontWeight":"650"}],"headline-lg":["32px",{"lineHeight":"1.2","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 left-0 right-0 h-14 bg-sidebar z-40 px-gutter flex items-center justify-between border-b border-border shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><svg class="w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="currentColor" fill-opacity="0.6" r="3"></circle><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-25 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.5" stroke-dasharray="3 3" transform="rotate(35 12 12)"></ellipse></svg><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">ORBIT</span><span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded-full bg-primary-container/20 text-primary uppercase font-bold tracking-wider">OBSIDIAN</span></div><div class="h-4 w-px bg-border"></div><div class="flex items-center gap-space-xs px-space-xs py-1 rounded bg-surface hover:bg-surface-raised cursor-pointer transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-code-md text-code-md text-on-surface font-medium truncate max-w-[180px]">Project Phoenix / Core</span><span class="material-symbols-outlined text-[16px] text-text-secondary">expand_more</span></div></div><div class="hidden md:flex items-center flex-1 max-w-lg mx-space-lg"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-space-xs text-[18px] text-text-secondary">search</span><input class="w-full h-8 pl-8 pr-12 rounded bg-surface text-on-surface font-body-sm text-body-sm placeholder:text-text-secondary border border-border focus:outline-none focus:border-secondary transition-colors" placeholder="Search telemetry, artifacts, nodes, traces..." type="text"/><kbd class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-raised font-code-md text-[10px] text-text-secondary border border-border">⌘K</kbd></div></div><div class="flex items-center gap-space-sm"><div class="hidden xl:flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface border border-border"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-code-md text-label-sm text-text-secondary">Gemini 1.5 Pro &amp; Ollama · Optimal</span></div><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors relative" title="Notifications"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-sidebar"></span></button><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Command Palette"><span class="material-symbols-outlined text-[20px]">terminal</span></button><button class="hidden sm:flex items-center gap-1.5 h-7 px-3 rounded bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors"><span class="material-symbols-outlined text-[16px]">add</span><span>New Project</span></button><div class="h-4 w-px bg-border hidden sm:block"></div><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden 2xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-none">Alex Vance</span><span class="font-body-sm text-[10px] text-text-secondary leading-none mt-0.5">Lead Architect</span></div></div></div></header><aside class="fixed left-0 top-14 bottom-0 w-60 bg-sidebar z-30 flex flex-col border-r border-border overflow-hidden"><nav class="flex-1 overflow-y-auto py-space-sm px-space-xs space-y-space-md" data-active-classes="bg-selected text-secondary font-semibold border-l-2 border-secondary"><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Command</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="orbit-command-center" href="#"><span class="truncate">Command Center</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-portfolio" href="#"><span class="truncate">Project Portfolio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="attention-queue" href="#"><span class="truncate">Attention Queue</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Discover &amp; Design</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-intake" href="#"><span class="truncate">Project Intake</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="intelligence-report" href="#"><span class="truncate">Intelligence Report</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="requirements-engineering-studio" href="#"><span class="truncate">Requirements Engineering Studio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="clarifications" href="#"><span class="truncate">Clarifications</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="specification" href="#"><span class="truncate">Specification</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-decisions" href="#"><span class="truncate">Project Decisions</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="architecture-studio" href="#"><span class="truncate">Architecture Studio</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Plan &amp; Deliver</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="implementation-planning" href="#"><span class="truncate">Implementation Planning</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="resource-allocation" href="#"><span class="truncate">Resource Allocation</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="workforce" href="#"><span class="truncate">Workforce</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="engineering-studio-ide" href="#"><span class="truncate">Engineering Studio IDE</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="testing" href="#"><span class="truncate">Testing &amp; QA</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="deployment" href="#"><span class="truncate">Deployment Pipeline</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Intelligence &amp; Ops</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-agents" href="#"><span class="truncate">AI Agents</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="mcp-integrations" href="#"><span class="truncate">MCP Integrations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="observability-and-operations" href="#"><span class="truncate">Observability &amp; Operations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="log-management" href="#"><span class="truncate">Log Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-execution-history" href="#"><span class="truncate">Execution History</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="background-jobs" href="#"><span class="truncate">Background Jobs</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Governance &amp; Admin</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="governance" href="#"><span class="truncate">Governance</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="evaluations" href="#"><span class="truncate">Evaluations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="master-management" href="#"><span class="truncate">Master Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="truncate">Settings</span></a></div></nav><div class="p-space-xs border-t border-border bg-sidebar flex items-center justify-between"><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-success animate-pulse"></span><span class="font-code-md text-[11px] text-text-secondary truncate">Backend · 14ms</span></div><button class="p-1 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Collapse Navigation"><span class="material-symbols-outlined text-[16px]">first_page</span></button></div></aside><div class="pl-60 pr-12 min-h-screen"><main class="relative w-full pt-14 px-gutter pb-xl"><div class="flex flex-col w-full">
+<!-- Top Context Breadcrumbs & Title Section -->
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<!-- Breadcrumb Row -->
+<div class="flex items-center gap-space-xs font-code-md text-[11px] text-text-secondary tracking-wider uppercase">
+<span class="hover:text-on-surface cursor-pointer transition-colors">Project Phoenix</span>
+<span class="text-text-secondary/40">/</span>
+<span class="hover:text-on-surface cursor-pointer transition-colors">Plan &amp; Deliver</span>
+<span class="text-text-secondary/40">/</span>
+<span class="text-secondary font-medium">Deployment Pipeline</span>
+<span class="ml-2 px-1.5 py-0.2 text-[10px] rounded bg-secondary/10 text-secondary uppercase font-semibold">Live Runway</span>
+</div>
+<!-- Master Header & Operational Actions Bar -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-sm">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Deployment &amp; Environment Runway</h1>
+<div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-secondary-container/20 border border-secondary/30 text-secondary font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="tracking-wide uppercase font-semibold">Canary Shadow Rollout • 10% Traffic</span>
+</div>
+</div>
+<!-- Action Button Group -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<button class="h-8 px-3 rounded bg-surface hover:bg-surface-raised border border-border text-on-surface font-label-md text-label-md flex items-center gap-1.5 transition-colors shadow-sm" title="Open Ephemeral Sandbox">
+<span class="material-symbols-outlined text-[16px] text-secondary">terminal</span>
+<span>Ephemeral Sandbox CLI</span>
+</button>
+<button class="h-8 px-3 rounded bg-surface hover:bg-surface-raised border border-border text-on-surface font-label-md text-label-md flex items-center gap-1.5 transition-colors shadow-sm" title="Export Signed Kubernetes &amp; Argo Manifests">
+<span class="material-symbols-outlined text-[16px] text-text-secondary">file_download</span>
+<span>Export Manifest</span>
+</button>
+<button class="h-8 px-3 rounded bg-surface hover:bg-error/10 border border-error/40 text-error font-label-md text-label-md flex items-center gap-1.5 transition-colors shadow-sm" title="Initiate Graceful Downgrade to Baseline">
+<span class="material-symbols-outlined text-[16px]">history</span>
+<span>Rollback to Baseline (v2.3.9)</span>
+</button>
+<button class="h-8 px-3.5 rounded bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1.5 transition-colors shadow-sm" title="Step up traffic proportion">
+<span class="material-symbols-outlined text-[16px]">upgrade</span>
+<span>Trigger Canary Promotion (25%)</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Top Metrics Row: 4 Metric Grouping Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md mb-space-lg">
+<!-- Metric 1: Active Runway Environment -->
+<div class="bg-surface border border-border rounded-lg p-space-md flex flex-col justify-between relative overflow-hidden group hover:border-secondary/40 transition-colors shadow-sm">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-secondary/5 blur-xl pointer-events-none"></div>
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Runway Target</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success/15 text-success font-label-sm text-[11px] font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Health 100%
+        </span>
+</div>
+<div class="mt-space-sm">
+<div class="font-headline-md text-headline-md text-on-surface font-semibold truncate">Production Canary</div>
+<div class="font-body-sm text-body-sm text-text-secondary mt-0.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-text-secondary">dns</span>
+<span>us-east-1 (H100 &amp; EKS v1.30)</span>
+</div>
+</div>
+<div class="mt-space-md pt-2 border-t border-border/50 flex items-center justify-between font-code-md text-[11px] text-text-secondary">
+<span>Mesh: Istio v1.21-mTLS</span>
+<span class="text-secondary font-medium">Phase 1 / 4</span>
+</div>
+</div>
+<!-- Metric 2: Canary Traffic Split -->
+<div class="bg-surface border border-border rounded-lg p-space-md flex flex-col justify-between relative overflow-hidden group hover:border-secondary/40 transition-colors shadow-sm">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Traffic Ratio</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary/15 text-secondary font-code-md text-[11px] font-semibold">
+          p99: 14.2ms
+        </span>
+</div>
+<div class="mt-space-sm">
+<div class="font-headline-md text-headline-md text-on-surface font-semibold flex items-baseline gap-2">
+<span>10% Shadow</span>
+<span class="text-body-sm text-text-secondary font-normal">/ 90% Prod</span>
+</div>
+<div class="font-body-sm text-body-sm text-text-secondary mt-0.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-success">verified</span>
+<span>Zero error rate deviation</span>
+</div>
+</div>
+<div class="mt-space-md pt-2 border-t border-border/50 flex items-center justify-between font-code-md text-[11px] text-text-secondary">
+<span>Baseline p99: 14.8ms</span>
+<span class="text-success font-semibold">-0.6ms (-4.05%)</span>
+</div>
+</div>
+<!-- Metric 3: Container Fleet Topology -->
+<div class="bg-surface border border-border rounded-lg p-space-md flex flex-col justify-between relative overflow-hidden group hover:border-secondary/40 transition-colors shadow-sm">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Fleet Topology</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success/15 text-success font-label-sm text-[11px] font-semibold">
+          0 Restarts
+        </span>
+</div>
+<div class="mt-space-sm">
+<div class="font-headline-md text-headline-md text-on-surface font-semibold">64 Pods Active</div>
+<div class="font-body-sm text-body-sm text-text-secondary mt-0.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-text-secondary">token</span>
+<span>12 MicroVM Sandboxes • 4 Edge</span>
+</div>
+</div>
+<div class="mt-space-md pt-2 border-t border-border/50 flex items-center justify-between font-code-md text-[11px] text-text-secondary">
+<span>Alloc: 256 vCPU / 512GB</span>
+<span class="text-on-surface">99.998% Ava</span>
+</div>
+</div>
+<!-- Metric 4: Guardrail Verification -->
+<div class="bg-surface border border-border rounded-lg p-space-md flex flex-col justify-between relative overflow-hidden group hover:border-secondary/40 transition-colors shadow-sm">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Guardrails</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary/20 text-primary font-label-sm text-[11px] font-semibold">
+          Signed &amp; Valid
+        </span>
+</div>
+<div class="mt-space-sm">
+<div class="font-headline-md text-headline-md text-on-surface font-semibold text-primary">All 6 Gates Passed</div>
+<div class="font-body-sm text-body-sm text-text-secondary mt-0.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-primary">shield_locked</span>
+<span>SecGate v4.1 &amp; Formal Policy clear</span>
+</div>
+</div>
+<div class="mt-space-md pt-2 border-t border-border/50 flex items-center justify-between font-code-md text-[11px] text-text-secondary">
+<span>Cosign KMS: YubiKey-9F</span>
+<span class="text-success font-medium">Valid Cosign</span>
+</div>
+</div>
+</div>
+<!-- Main Content Layout (12 Columns: 8 col workspace, 4 col inspector) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md">
+<!-- LEFT COLUMN: Workspace Operations (8 cols) -->
+<div class="xl:col-span-8 flex flex-col gap-space-md">
+<!-- SECTION 1: Deployment Runway Multi-Stage Flow -->
+<div class="bg-surface border border-border rounded-lg p-space-md relative overflow-hidden">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs pb-space-sm border-b border-border">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">linear_scale</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Runway Stage Pipeline</h2>
+<span class="font-code-md text-[11px] px-2 py-0.5 rounded bg-surface-raised text-text-secondary">Pipeline ID #RUN-8841-B</span>
+</div>
+<div class="flex items-center gap-space-sm text-[12px] font-code-md text-text-secondary">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-success"></span> 3 Complete</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span> 1 In Flight</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-surface-raised border border-border"></span> 1 Queued</span>
+</div>
+</div>
+<!-- Pipeline Stages Stepper Flow -->
+<div class="pt-space-md grid grid-cols-1 md:grid-cols-5 gap-space-xs relative">
+<!-- Stage 1 -->
+<div class="flex flex-col bg-surface-raised/60 hover:bg-surface-raised border border-border/80 rounded-md p-space-sm relative transition-all">
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-code-md text-[10px] text-text-secondary uppercase">Stage 01</span>
+<span class="material-symbols-outlined text-[16px] text-success">check_circle</span>
+</div>
+<div class="font-headline-sm text-[13px] text-on-surface leading-tight font-semibold">Build &amp; AST Verif</div>
+<div class="mt-2 text-[11px] font-code-md text-text-secondary flex flex-col gap-0.5">
+<span class="text-primary truncate">#9fb72e • dev-003</span>
+<span>42s elapsed</span>
+<span class="text-success text-[10px]">SHA256 OK</span>
+</div>
+</div>
+<!-- Stage 2 -->
+<div class="flex flex-col bg-surface-raised/60 hover:bg-surface-raised border border-border/80 rounded-md p-space-sm relative transition-all">
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-code-md text-[10px] text-text-secondary uppercase">Stage 02</span>
+<span class="material-symbols-outlined text-[16px] text-success">check_circle</span>
+</div>
+<div class="font-headline-sm text-[13px] text-on-surface leading-tight font-semibold">Deterministic Chaos QA</div>
+<div class="mt-2 text-[11px] font-code-md text-text-secondary flex flex-col gap-0.5">
+<span>4,142 tests pass</span>
+<span>1m 18s elapsed</span>
+<span class="text-success text-[10px]">Z3 Invariant Clear</span>
+</div>
+</div>
+<!-- Stage 3 -->
+<div class="flex flex-col bg-surface-raised/60 hover:bg-surface-raised border border-border/80 rounded-md p-space-sm relative transition-all">
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-code-md text-[10px] text-text-secondary uppercase">Stage 03</span>
+<span class="material-symbols-outlined text-[16px] text-success">verified_user</span>
+</div>
+<div class="font-headline-sm text-[13px] text-on-surface leading-tight font-semibold">Sign-Off Gate</div>
+<div class="mt-2 text-[11px] font-code-md text-text-secondary flex flex-col gap-0.5">
+<span class="text-on-surface truncate">A. Vance (Lead)</span>
+<span class="text-on-surface truncate">M. Kane (CISO)</span>
+<span class="text-success text-[10px]">Hardware Signed</span>
+</div>
+</div>
+<!-- Stage 4: ACTIVE -->
+<div class="flex flex-col bg-selected border-2 border-secondary rounded-md p-space-sm relative shadow-md shadow-secondary/5">
+<div class="absolute -top-2.5 right-2 px-1.5 py-0.2 bg-secondary text-on-secondary rounded text-[9px] font-code-md uppercase font-bold tracking-wider">
+              Active
+            </div>
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-code-md text-[10px] text-secondary uppercase font-semibold">Stage 04</span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+</div>
+<div class="font-headline-sm text-[13px] text-on-surface leading-tight font-semibold">Canary Shadow 10%</div>
+<div class="mt-2 text-[11px] font-code-md text-text-secondary flex flex-col gap-0.5">
+<span class="text-secondary font-medium">Telemetry streaming</span>
+<span>Health: 99.98%</span>
+<span class="text-success text-[10px]">SLA margin +4.8%</span>
+</div>
+</div>
+<!-- Stage 5: Scheduled -->
+<div class="flex flex-col bg-surface-raised/20 border border-border/40 rounded-md p-space-sm opacity-60">
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-code-md text-[10px] text-text-secondary uppercase">Stage 05</span>
+<span class="material-symbols-outlined text-[16px] text-text-secondary">schedule</span>
+</div>
+<div class="font-headline-sm text-[13px] text-text-secondary leading-tight font-semibold">Global Fleet Sync</div>
+<div class="mt-2 text-[11px] font-code-md text-text-secondary flex flex-col gap-0.5">
+<span>Awaiting soak time</span>
+<span>T-minus 01h 44m</span>
+<span class="text-text-secondary/70">100% Convergence</span>
+</div>
+</div>
+</div>
+<!-- Integrated Progress Ticker / Real-time Terminal Log Snippet -->
+<div class="mt-space-md bg-sidebar border border-border rounded p-space-sm font-code-md text-[12px] flex items-center justify-between">
+<div class="flex items-center gap-2 text-text-secondary truncate">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="text-secondary font-semibold">[ArgoCD-Rollout]</span>
+<span class="text-on-surface truncate">Mesh routing 10% ingress to pod-cluster-canary-04... Raft commit index sync confirmed at offset 1,849,204.</span>
+</div>
+<span class="text-text-secondary text-[11px] pl-2 whitespace-nowrap">00:04:12 ago</span>
+</div>
+</div>
+<!-- SECTION 2: Live Environment Runtime Grid -->
+<div class="bg-surface border border-border rounded-lg p-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">lan</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Target Environment Runways</h2>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-2 py-1 rounded bg-surface-raised text-text-secondary hover:text-on-surface font-code-md text-[11px] border border-border transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">refresh</span>
+              Sync All
+            </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="border-b border-border text-text-secondary font-label-sm uppercase tracking-wider text-[11px]">
+<th class="py-2.5 px-3">Environment &amp; Cluster</th>
+<th class="py-2.5 px-3">Deployed Build</th>
+<th class="py-2.5 px-3">Traffic Ingress</th>
+<th class="py-2.5 px-3">CPU / Memory</th>
+<th class="py-2.5 px-3">p95 Latency</th>
+<th class="py-2.5 px-3">Mesh Health</th>
+<th class="py-2.5 px-3 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border/60">
+<!-- Row 1: us-east-1 Production Core (Canary) -->
+<tr class="hover:bg-surface-raised bg-selected/20 transition-colors group">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<div>
+<div class="font-label-md text-on-surface font-semibold flex items-center gap-1.5">
+                        us-east-1 Production Core
+                        <span class="px-1.5 py-0.2 rounded bg-secondary/15 text-secondary text-[10px] font-code-md uppercase">Canary</span>
+</div>
+<div class="font-code-md text-[11px] text-text-secondary">EKS-prod-alpha-v1.30 (Zone us-east-1a)</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-primary">
+                  v2.4.0-rc3
+                  <div class="text-[10px] text-text-secondary">#9fb72e18</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-sidebar rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[10%]"></div>
+</div>
+<span class="font-code-md text-[11px] text-secondary font-semibold">10%</span>
+</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-on-surface">
+                  42% <span class="text-text-secondary">/</span> 68%
+                  <div class="text-[10px] text-text-secondary">24 Pods</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-success">
+                  12.1ms
+                  <div class="text-[10px] text-text-secondary">0.00% Err</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success/15 text-success font-label-sm text-[11px]">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Healthy
+                  </span>
+</td>
+<td class="py-3 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Inspect Pod Logs">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+</button>
+<button class="p-1 rounded text-text-secondary hover:text-secondary hover:bg-surface-raised transition-colors" title="Open Grafana Dashboards">
+<span class="material-symbols-outlined text-[16px]">query_stats</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: us-east-1 Production Baseline -->
+<tr class="hover:bg-surface-raised transition-colors">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-success"></span>
+<div>
+<div class="font-label-md text-on-surface font-semibold flex items-center gap-1.5">
+                        us-east-1 Production Baseline
+                        <span class="px-1.5 py-0.2 rounded bg-surface-raised text-text-secondary text-[10px] font-code-md uppercase">Stable</span>
+</div>
+<div class="font-code-md text-[11px] text-text-secondary">EKS-prod-main-v1.30 (Zone us-east-1b/c)</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-text-secondary">
+                  v2.3.9
+                  <div class="text-[10px] text-text-secondary/70">#4a1801c4</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-sidebar rounded-full overflow-hidden">
+<div class="h-full bg-success w-[90%]"></div>
+</div>
+<span class="font-code-md text-[11px] text-on-surface">90%</span>
+</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-on-surface">
+                  58% <span class="text-text-secondary">/</span> 74%
+                  <div class="text-[10px] text-text-secondary">40 Pods</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-text-secondary">
+                  14.4ms
+                  <div class="text-[10px] text-text-secondary">0.001% Err</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success/15 text-success font-label-sm text-[11px]">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Healthy
+                  </span>
+</td>
+<td class="py-3 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Inspect Pod Logs">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+</button>
+<button class="p-1 rounded text-text-secondary hover:text-secondary hover:bg-surface-raised transition-colors" title="Telemetry Metrics">
+<span class="material-symbols-outlined text-[16px]">query_stats</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: eu-west-1 Secondary Mesh -->
+<tr class="hover:bg-surface-raised transition-colors">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-warning"></span>
+<div>
+<div class="font-label-md text-on-surface font-semibold flex items-center gap-1.5">
+                        eu-west-1 Secondary Mesh
+                        <span class="px-1.5 py-0.2 rounded bg-warning/15 text-warning text-[10px] font-code-md uppercase">Standby Replication</span>
+</div>
+<div class="font-code-md text-[11px] text-text-secondary">EKS-eu-west-dr (Dublin)</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-text-secondary">
+                  v2.3.9
+                  <div class="text-[10px] text-text-secondary/70">#4a1801c4</div>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-sidebar rounded-full overflow-hidden">
+<div class="h-full bg-text-secondary w-0"></div>
+</div>
+<span class="font-code-md text-[11px] text-text-secondary">0% (DR)</span>
+</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-on-surface">
+                  18% <span class="text-text-secondary">/</span> 41%
+                  <div class="text-[10px] text-text-secondary">16 Pods</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-text-secondary">
+                  Raft lag 0ms
+                  <div class="text-[10px] text-text-secondary">Sync 100%</div>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-warning/15 text-warning font-label-sm text-[11px]">
+<span class="w-1.5 h-1.5 rounded-full bg-warning"></span> Standby Sync
+                  </span>
+</td>
+<td class="py-3 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Inspect Failover Plan">
+<span class="material-symbols-outlined text-[16px]">sync_saved_locally</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Local Ephemeral Sandbox (dev-003) -->
+<tr class="hover:bg-surface-raised transition-colors bg-surface-raised/20">
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<div>
+<div class="font-label-md text-on-surface font-semibold flex items-center gap-1.5">
+                        Local Ephemeral Sandbox (dev-003)
+                        <span class="px-1.5 py-0.2 rounded bg-primary/20 text-primary text-[10px] font-code-md uppercase">K3s MicroVM</span>
+</div>
+<div class="font-code-md text-[11px] text-text-secondary">node-us-east-k3s-04 • isolated cgroup</div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-primary">
+                  v2.4.0-rc3-debug
+                  <div class="text-[10px] text-secondary">Local Hot-Reload</div>
+</td>
+<td class="py-3 px-3">
+<span class="font-code-md text-[11px] text-secondary font-semibold">Tethered Stream</span>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-on-surface">
+                  24% <span class="text-text-secondary">/</span> 3.1 GB
+                  <div class="text-[10px] text-text-secondary">1 Sandbox</div>
+</td>
+<td class="py-3 px-3 font-code-md text-[12px] text-on-surface">
+                  Ports: <span class="text-secondary">8080</span>, <span class="text-secondary">9090</span>
+</td>
+<td class="py-3 px-3">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-[11px]">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active Preview
+                  </span>
+</td>
+<td class="py-3 px-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<a class="px-2 py-1 rounded bg-secondary/10 hover:bg-secondary/20 text-secondary font-label-md text-[11px] transition-colors flex items-center gap-1" href="#" title="Launch Sandbox Web Preview">
+<span>Open Preview</span>
+<span class="material-symbols-outlined text-[13px]">launch</span>
+</a>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- SECTION 3: Live Telemetry & Error Budget Graph -->
+<div class="bg-surface border border-border rounded-lg p-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs mb-space-sm pb-space-sm border-b border-border">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">ssid_chart</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Live Telemetry &amp; Latency Delta Verification</h2>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary mt-0.5">Dual-signal comparison: Production Baseline (v2.3.9) vs. Active Canary (v2.4.0-rc3) over 6 hours</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center gap-1.5 font-code-md text-[11px] text-secondary">
+<span class="w-3 h-0.5 bg-secondary inline-block"></span> Canary p99 (14.2ms)
+            </span>
+<span class="flex items-center gap-1.5 font-code-md text-[11px] text-text-secondary">
+<span class="w-3 h-0.5 bg-text-secondary inline-block border-t border-dashed"></span> Baseline p99 (14.8ms)
+            </span>
+</div>
+</div>
+<!-- Telemetry SVG Chart Visualization -->
+<div class="w-full h-48 relative pt-2">
+<svg class="w-full h-full overflow-visible" fill="none" preserveaspectratio="none" viewbox="0 0 760 140">
+<!-- Gridlines -->
+<line stroke="#28383B" stroke-dasharray="2 4" stroke-width="1" x1="0" x2="760" y1="20" y2="20"></line>
+<line stroke="#28383B" stroke-dasharray="2 4" stroke-width="1" x1="0" x2="760" y1="60" y2="60"></line>
+<line stroke="#28383B" stroke-dasharray="2 4" stroke-width="1" x1="0" x2="760" y1="100" y2="100"></line>
+<!-- Axis labels -->
+<text fill="#A2B1B4" font-family="JetBrains Mono" font-size="9" x="5" y="18">20ms</text>
+<text fill="#A2B1B4" font-family="JetBrains Mono" font-size="9" x="5" y="58">15ms</text>
+<text fill="#A2B1B4" font-family="JetBrains Mono" font-size="9" x="5" y="98">10ms</text>
+<!-- Baseline Line (Grey/Muted dashed) -->
+<path d="M 40 68 Q 120 72, 180 64 T 300 66 T 420 62 T 540 67 T 640 63 T 740 65" fill="none" opacity="0.65" stroke="#A2B1B4" stroke-dasharray="4 3" stroke-width="1.75"></path>
+<!-- Canary Area Fill Gradient -->
+<defs>
+<lineargradient id="canaryGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#73d7ce" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#73d7ce" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<path d="M 40 82 Q 120 76, 180 78 T 300 74 T 420 71 T 540 69 T 640 68 T 740 66 L 740 120 L 40 120 Z" fill="url(#canaryGrad)"></path>
+<!-- Canary Line (Secondary Teal solid) -->
+<path d="M 40 82 Q 120 76, 180 78 T 300 74 T 420 71 T 540 69 T 640 68 T 740 66" fill="none" stroke="#73d7ce" stroke-width="2"></path>
+<!-- Highlight marker on latest data point -->
+<circle cx="740" cy="66" fill="#73d7ce" r="3.5"></circle>
+<circle cx="740" cy="66" opacity="0.4" r="7" stroke="#73d7ce" stroke-width="1"></circle>
+</svg>
+<!-- Timeline Markers Row -->
+<div class="flex justify-between items-center text-[10px] font-code-md text-text-secondary mt-1 px-8">
+<span>-6h 00m</span>
+<span>-4h 30m</span>
+<span>-3h 00m</span>
+<span>-1h 30m</span>
+<span>-15m</span>
+<span class="text-secondary font-semibold">T-Now (Live Stream)</span>
+</div>
+</div>
+<!-- Telemetry Summary Badges -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs mt-space-md pt-space-sm border-t border-border font-code-md text-[11px]">
+<div class="bg-surface-raised p-2 rounded flex flex-col">
+<span class="text-text-secondary text-[10px]">Canary HTTP 5xx</span>
+<span class="text-success font-semibold mt-0.5">0.001% (Normal)</span>
+</div>
+<div class="bg-surface-raised p-2 rounded flex flex-col">
+<span class="text-text-secondary text-[10px]">Baseline HTTP 5xx</span>
+<span class="text-text-secondary font-semibold mt-0.5">0.002% (Normal)</span>
+</div>
+<div class="bg-surface-raised p-2 rounded flex flex-col">
+<span class="text-text-secondary text-[10px]">Raft Sync Drift</span>
+<span class="text-secondary font-semibold mt-0.5">0.02ms (Sub-Tick)</span>
+</div>
+<div class="bg-surface-raised p-2 rounded flex flex-col">
+<span class="text-text-secondary text-[10px]">Error Budget Burn</span>
+<span class="text-success font-semibold mt-0.5">0.0% / 30-Day</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Release Candidate Inspector & Guardrail Controls (4 cols) -->
+<div class="xl:col-span-4 flex flex-col gap-space-md">
+<!-- CARD 1: Release Candidate Inspector Panel -->
+<div class="bg-surface border border-border rounded-lg p-space-md relative overflow-hidden shadow-sm">
+<div class="flex items-start justify-between pb-space-sm border-b border-border">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Release Candidate Inspector</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-0.5">v2.4.0-rc3</h3>
+<div class="font-code-md text-[11px] text-secondary">Phoenix Ingestion Core</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-[11px] font-semibold border border-secondary/30">
+            Validated
+          </span>
+</div>
+<!-- Release Manifest Parameters Tree -->
+<div class="space-y-space-sm py-space-sm font-code-md text-[12px] border-b border-border">
+<!-- Commit -->
+<div class="flex flex-col gap-0.5">
+<span class="text-[10px] text-text-secondary uppercase">Source Commit &amp; PR</span>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-primary">commit</span>
+<span class="text-primary font-medium">#9fb72e18</span>
+<span class="text-text-secondary text-[11px] truncate">Merge PR #892: Distributed Raft</span>
+</div>
+</div>
+<!-- Target Architectural Decision Record (ADR) -->
+<div class="flex flex-col gap-0.5">
+<span class="text-[10px] text-text-secondary uppercase">Associated Architecture Decision</span>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-secondary">account_tree</span>
+<a class="text-secondary hover:underline truncate" href="#">ADR-042: Distributed Raft Migration</a>
+</div>
+</div>
+<!-- Target Requirement Specification -->
+<div class="flex flex-col gap-0.5">
+<span class="text-[10px] text-text-secondary uppercase">Target Specification</span>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-[15px] text-primary">description</span>
+<span class="truncate">REQ-089: Zero Data Loss Ingestion Fabric</span>
+</div>
+</div>
+<!-- Container Image Digest -->
+<div class="flex flex-col gap-0.5">
+<span class="text-[10px] text-text-secondary uppercase">Image Digest</span>
+<div class="flex items-center justify-between bg-sidebar px-2 py-1.5 rounded border border-border">
+<span class="text-text-secondary text-[11px] font-mono truncate max-w-[210px]">sha256:7f9b8a402d139e88bf9c12</span>
+<button class="text-text-secondary hover:text-on-surface" title="Copy digest">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Sign-Off Authority -->
+<div class="flex flex-col gap-1 pt-1">
+<span class="text-[10px] text-text-secondary uppercase">Cryptographic Approvals</span>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-[11px] bg-surface-raised p-1.5 rounded">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-success">verified</span>
+<span class="text-on-surface font-medium">Alex Vance</span>
+<span class="text-text-secondary text-[10px]">(Lead Architect)</span>
+</div>
+<span class="text-text-secondary font-mono text-[10px]">YubiKey: #9F-042</span>
+</div>
+<div class="flex items-center justify-between text-[11px] bg-surface-raised p-1.5 rounded">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-success">verified</span>
+<span class="text-on-surface font-medium">Marcus Kane</span>
+<span class="text-text-secondary text-[10px]">(CISO)</span>
+</div>
+<span class="text-text-secondary font-mono text-[10px]">Hardware: #MK-SecKey</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Automated Circuit Breakers -->
+<div class="pt-space-sm">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Circuit Breakers &amp; Guardrails</span>
+<span class="font-code-md text-[10px] text-success flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> All Armed
+            </span>
+</div>
+<div class="space-y-2 font-body-sm text-[12px]">
+<div class="bg-surface-raised/80 border border-border p-2 rounded">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface font-medium">Auto-Rollback Trigger</span>
+<span class="px-1.5 py-0.2 rounded bg-success/15 text-success font-code-md text-[10px] uppercase font-bold">Armed</span>
+</div>
+<p class="text-text-secondary text-[11px] mt-0.5">p99 latency &gt; 25ms sustained &gt; 60s</p>
+<div class="mt-1 flex items-center justify-between font-code-md text-[10px]">
+<span class="text-text-secondary">Telemetry Value:</span>
+<span class="text-success font-semibold">14.2ms (Safe)</span>
+</div>
+</div>
+<div class="bg-surface-raised/80 border border-border p-2 rounded">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface font-medium">Error Rate Breach</span>
+<span class="px-1.5 py-0.2 rounded bg-success/15 text-success font-code-md text-[10px] uppercase font-bold">Armed</span>
+</div>
+<p class="text-text-secondary text-[11px] mt-0.5">HTTP 5xx or gRPC drop &gt; 0.05%</p>
+<div class="mt-1 flex items-center justify-between font-code-md text-[10px]">
+<span class="text-text-secondary">Telemetry Value:</span>
+<span class="text-success font-semibold">0.00% (Clean)</span>
+</div>
+</div>
+<div class="bg-surface-raised/80 border border-border p-2 rounded">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-on-surface font-medium">Raft Split-Brain Sensor</span>
+<span class="px-1.5 py-0.2 rounded bg-secondary/15 text-secondary font-code-md text-[10px] uppercase font-bold">Optimal</span>
+</div>
+<p class="text-text-secondary text-[11px] mt-0.5">Dual-leader divergence detection</p>
+<div class="mt-1 flex items-center justify-between font-code-md text-[10px]">
+<span class="text-text-secondary">Uncommitted Logs:</span>
+<span class="text-secondary font-semibold">0 (Consensus Locked)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Immediate Execution Controls -->
+<div class="mt-space-md pt-space-sm border-t border-border flex flex-col gap-2">
+<button class="w-full h-8 rounded bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[16px]">fast_forward</span>
+<span>Advance Canary to 25% Traffic</span>
+</button>
+<button class="w-full h-8 rounded bg-surface hover:bg-error/15 border border-error/50 text-error font-label-md text-label-md font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[16px]">dangerous</span>
+<span>Instant Rollback (Kill Switch)</span>
+</button>
+<a class="w-full h-8 rounded bg-surface-raised hover:bg-border/60 border border-border text-secondary font-label-md text-label-md flex items-center justify-center gap-1.5 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Open Ephemeral Local Web Preview ↗</span>
+</a>
+</div>
+</div>
+<!-- CARD 2: Active Ephemeral Sandbox Status -->
+<div class="bg-surface border border-border rounded-lg p-space-md">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">developer_board</span>
+<h4 class="font-headline-sm text-[14px] text-on-surface font-semibold">Local Sandbox Controller</h4>
+</div>
+<span class="w-2 h-2 rounded-full bg-success"></span>
+</div>
+<p class="font-body-sm text-[12px] text-text-secondary">
+          Assigned to workstation microVM <span class="font-code-md text-on-surface">node-us-east-k3s-04</span>. Changes locally recompiled within 420ms.
+        </p>
+<div class="mt-3 bg-sidebar p-2 rounded border border-border font-code-md text-[11px] text-text-secondary flex flex-col gap-1">
+<div class="flex justify-between">
+<span>HTTP Proxy Endpoint:</span>
+<span class="text-secondary">localhost:8080</span>
+</div>
+<div class="flex justify-between">
+<span>gRPC Reflection Port:</span>
+<span class="text-secondary">localhost:9090</span>
+</div>
+<div class="flex justify-between">
+<span>Mesh Bypass Header:</span>
+<span class="text-on-surface">x-orbit-canary: true</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div><aside class="fixed right-0 top-14 bottom-0 w-12 bg-sidebar border-l border-border z-30 flex flex-col items-center py-space-sm gap-space-sm"><button class="w-8 h-8 rounded flex items-center justify-center bg-selected text-secondary hover:bg-secondary-container hover:text-on-secondary-container transition-colors" title="ORBIT Copilot Inspector"><span class="material-symbols-outlined text-[20px]">auto_awesome</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Telemetry Stream"><span class="material-symbols-outlined text-[20px]">speed</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Graph Explorer"><span class="material-symbols-outlined text-[20px]">hub</span></button></aside>
+<script src="/orbit-dashboards/orbit-api.js" defer></script>
+</body></html>

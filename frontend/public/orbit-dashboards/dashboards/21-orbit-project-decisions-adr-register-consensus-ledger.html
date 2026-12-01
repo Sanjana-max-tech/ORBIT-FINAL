@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#d3c6a5","tertiary-fixed-dim":"#c9c4da","surface-container-lowest":"#0f0e0c","sidebar":"#0D1214","on-primary-fixed":"#211b07","on-surface-variant":"#cdc6b9","surface-container-highest":"#363432","success":"#64B89A","on-secondary-fixed":"#00201e","border":"#28383B","on-secondary":"#061514","on-surface":"#F0F2EF","surface":"#101719","surface-container":"#211f1d","error":"#CB7373","outline-variant":"#4b463d","inverse-on-surface":"#32302e","secondary":"#73d7ce","background":"#080B0C","on-tertiary-fixed-variant":"#474557","on-primary":"#373019","primary":"#eee0bf","surface-raised":"#162023","surface-container-low":"#1d1b19","on-error-container":"#ffdad6","on-tertiary-fixed":"#1c1a2a","on-primary-fixed-variant":"#4f462e","outline":"#969085","primary-fixed":"#efe1c0","selected":"#1B292C","tertiary-fixed":"#e5dff6","secondary-container":"#00837c","on-secondary-container":"#f3fffd","violet":"#B7A3D4","on-tertiary":"#312e3f","on-secondary-fixed-variant":"#00504b","error-container":"#93000a","on-error":"#690005","on-background":"#F0F2EF","surface-container-high":"#2b2a27","on-primary-container":"#5a5137","primary-fixed-dim":"#d3c6a5","secondary-fixed-dim":"#73d7ce","inverse-primary":"#675e43","surface-dim":"#141311","tertiary-container":"#c7c2d8","primary-container":"#d1c4a4","warning":"#D1AC69","tertiary":"#e3def5","on-tertiary-container":"#524f62","surface-variant":"#363432","inverse-surface":"#e7e2dd","surface-bright":"#3b3936","text-secondary":"#A2B1B4","secondary-fixed":"#90f3eb"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","lg":"24px","margin":"1.5rem","xl":"32px","gutter-desktop":"1rem","xs":"4px","sm":"8px","space-lg":"1.5rem","margin-desktop":"1.5rem","gutter":"1rem","space-md":"1rem","space-sm":"0.5rem","desktop":"{'sidebar': '240px', 'header': '56px', 'gutter': '16px'}","space-xl":"2rem","md":"16px"},"fontFamily":{"body-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"code-md":["JetBrains Mono"],"label-md":["Inter"],"headline-md":["Manrope"],"headline-lg":["Manrope"],"body-sm":["Inter"],"headline-lg-mobile":["Manrope"],"headline-sm":["Manrope"]},"fontSize":{"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"1.55","fontWeight":"400"}],"code-md":["13px",{"lineHeight":"1.6","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"1.35","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"1.3","fontWeight":"650"}],"headline-lg":["32px",{"lineHeight":"1.2","letterSpacing":"-0.025em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 left-0 right-0 h-14 bg-sidebar z-40 px-gutter flex items-center justify-between border-b border-border shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><svg class="w-6 h-6 text-primary flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="currentColor" fill-opacity="0.6" r="3"></circle><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-25 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.5" stroke-dasharray="3 3" transform="rotate(35 12 12)"></ellipse></svg><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">ORBIT</span><span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded-full bg-primary-container/20 text-primary uppercase font-bold tracking-wider">OBSIDIAN</span></div><div class="h-4 w-px bg-border"></div><div class="flex items-center gap-space-xs px-space-xs py-1 rounded bg-surface hover:bg-surface-raised cursor-pointer transition-colors"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-code-md text-code-md text-on-surface font-medium truncate max-w-[180px]">Project Phoenix / Core</span><span class="material-symbols-outlined text-[16px] text-text-secondary">expand_more</span></div></div><div class="hidden md:flex items-center flex-1 max-w-lg mx-space-lg"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-space-xs text-[18px] text-text-secondary">search</span><input class="w-full h-8 pl-8 pr-12 rounded bg-surface text-on-surface font-body-sm text-body-sm placeholder:text-text-secondary border border-border focus:outline-none focus:border-secondary transition-colors" placeholder="Search telemetry, artifacts, nodes, traces..." type="text"/><kbd class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-raised font-code-md text-[10px] text-text-secondary border border-border">⌘K</kbd></div></div><div class="flex items-center gap-space-sm"><div class="hidden xl:flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface border border-border"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-code-md text-label-sm text-text-secondary">Gemini 1.5 Pro &amp; Ollama · Optimal</span></div><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors relative" title="Notifications"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-sidebar"></span></button><button class="p-1.5 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Command Palette"><span class="material-symbols-outlined text-[20px]">terminal</span></button><button class="hidden sm:flex items-center gap-1.5 h-7 px-3 rounded bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors"><span class="material-symbols-outlined text-[16px]">add</span><span>New Project</span></button><div class="h-4 w-px bg-border hidden sm:block"></div><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden 2xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-none">Alex Vance</span><span class="font-body-sm text-[10px] text-text-secondary leading-none mt-0.5">Lead Architect</span></div></div></div></header><aside class="fixed left-0 top-14 bottom-0 w-60 bg-sidebar z-30 flex flex-col border-r border-border overflow-hidden"><nav class="flex-1 overflow-y-auto py-space-sm px-space-xs space-y-space-md" data-active-classes="bg-selected text-secondary font-semibold border-l-2 border-secondary"><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Command</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="orbit-command-center" href="#"><span class="truncate">Command Center</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-portfolio" href="#"><span class="truncate">Project Portfolio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="attention-queue" href="#"><span class="truncate">Attention Queue</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Discover &amp; Design</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-intake" href="#"><span class="truncate">Project Intake</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="intelligence-report" href="#"><span class="truncate">Intelligence Report</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="requirements-engineering-studio" href="#"><span class="truncate">Requirements Engineering Studio</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="clarifications" href="#"><span class="truncate">Clarifications</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="specification" href="#"><span class="truncate">Specification</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="project-decisions" href="#"><span class="truncate">Project Decisions</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="architecture-studio" href="#"><span class="truncate">Architecture Studio</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Plan &amp; Deliver</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="implementation-planning" href="#"><span class="truncate">Implementation Planning</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="resource-allocation" href="#"><span class="truncate">Resource Allocation</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="workforce" href="#"><span class="truncate">Workforce</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="engineering-studio-ide" href="#"><span class="truncate">Engineering Studio IDE</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="testing" href="#"><span class="truncate">Testing &amp; QA</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="deployment" href="#"><span class="truncate">Deployment Pipeline</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Intelligence &amp; Ops</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-agents" href="#"><span class="truncate">AI Agents</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="mcp-integrations" href="#"><span class="truncate">MCP Integrations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="observability-and-operations" href="#"><span class="truncate">Observability &amp; Operations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="log-management" href="#"><span class="truncate">Log Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="ai-execution-history" href="#"><span class="truncate">Execution History</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="background-jobs" href="#"><span class="truncate">Background Jobs</span></a></div><div class="space-y-0.5"><div class="px-2 py-1 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary/70">Governance &amp; Admin</div><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="governance" href="#"><span class="truncate">Governance</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="evaluations" href="#"><span class="truncate">Evaluations</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="master-management" href="#"><span class="truncate">Master Management</span></a><a class="flex items-center px-2.5 py-1.5 rounded font-label-md text-label-md text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="truncate">Settings</span></a></div></nav><div class="p-space-xs border-t border-border bg-sidebar flex items-center justify-between"><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-success animate-pulse"></span><span class="font-code-md text-[11px] text-text-secondary truncate">Backend · 14ms</span></div><button class="p-1 rounded text-text-secondary hover:text-on-surface hover:bg-surface-raised transition-colors" title="Collapse Navigation"><span class="material-symbols-outlined text-[16px]">first_page</span></button></div></aside><div class="pl-60 pr-12 min-h-screen"><main class="relative w-full pt-14 px-gutter pb-xl"><div class="flex flex-col w-full">
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pt-4">
+<div class="flex flex-col gap-1.5 min-w-0">
+<div class="flex items-center gap-2 font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">
+<span>PROJECT PHOENIX</span>
+<span class="text-outline">/</span>
+<span>DISCOVER &amp; DESIGN</span>
+<span class="text-outline">/</span>
+<span class="text-secondary">PROJECT DECISIONS</span>
+</div>
+<div class="flex flex-wrap items-center gap-3">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Project Decisions &amp; ADR Register</h1>
+<span class="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-surface-raised text-secondary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-warning animate-pulse"></span>
+          14 ADRs · 2 Pending Vote
+        </span>
+</div>
+</div>
+<div class="flex items-center gap-3 flex-shrink-0">
+<button class="inline-flex items-center gap-2 h-9 px-4 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors shadow-sm cursor-pointer" id="propose-adr-btn">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Propose Decision (ADR)</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mt-6">
+<div class="bg-surface rounded-xl p-4 shadow-sm flex items-center justify-between">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Total ADRs</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface">14</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Across 4 domains</span>
+</div>
+</div>
+<div class="w-12 h-10 flex items-end gap-1 text-secondary/70 flex-shrink-0">
+<span class="w-2 h-4 rounded-sm bg-surface-raised"></span>
+<span class="w-2 h-6 rounded-sm bg-secondary/40"></span>
+<span class="w-2 h-5 rounded-sm bg-secondary/60"></span>
+<span class="w-2 h-9 rounded-sm bg-secondary"></span>
+</div>
+</div>
+<div class="bg-surface rounded-xl p-4 shadow-sm flex items-center justify-between">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Approved &amp; Locked</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-success">11</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Cryptographically signed</span>
+</div>
+</div>
+<svg class="w-10 h-10 text-success flex-shrink-0" viewbox="0 0 36 36">
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-opacity="0.15" stroke-width="3"></circle>
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-dasharray="74 94" stroke-linecap="round" stroke-width="3" transform="rotate(-90 18 18)"></circle>
+</svg>
+</div>
+<div class="bg-surface rounded-xl p-4 shadow-sm flex items-center justify-between">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Pending Consensus</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-warning">2</span>
+<span class="font-code-md text-code-md text-warning/90 truncate">ADR-042, ADR-043</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-warning/15 flex items-center justify-center text-warning flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">how_to_vote</span>
+</div>
+</div>
+<div class="bg-surface rounded-xl p-4 shadow-sm flex items-center justify-between">
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Superseded</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-text-secondary">1</span>
+<span class="font-code-md text-code-md text-text-secondary truncate">ADR-019</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-raised flex items-center justify-center text-text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">history</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-4 mt-6 items-start">
+<div class="lg:col-span-7 bg-surface rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="p-4 bg-surface-raised/50 flex flex-wrap items-center justify-between gap-3">
+<div class="flex flex-wrap items-center gap-1.5" id="status-filters">
+<button class="filter-btn h-7 px-3 rounded-full bg-selected text-secondary font-label-sm text-label-sm transition-colors cursor-pointer" data-filter="all">All (14)</button>
+<button class="filter-btn h-7 px-3 rounded-full bg-surface text-text-secondary hover:text-on-surface hover:bg-surface-raised font-label-sm text-label-sm transition-colors cursor-pointer" data-filter="Pending Vote">Pending Vote (2)</button>
+<button class="filter-btn h-7 px-3 rounded-full bg-surface text-text-secondary hover:text-on-surface hover:bg-surface-raised font-label-sm text-label-sm transition-colors cursor-pointer" data-filter="Approved">Approved (11)</button>
+<button class="filter-btn h-7 px-3 rounded-full bg-surface text-text-secondary hover:text-on-surface hover:bg-surface-raised font-label-sm text-label-sm transition-colors cursor-pointer" data-filter="Superseded">Superseded (1)</button>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-text-secondary">filter_list</span>
+<select class="h-7 px-2.5 rounded-lg bg-sidebar text-on-surface font-label-sm text-label-sm focus:outline-none cursor-pointer" id="domain-filter">
+<option value="all">All Domains</option>
+<option value="Core Engine">Core Engine</option>
+<option value="Security">Security</option>
+<option value="Orchestration">Orchestration</option>
+<option value="Data Tier">Data Tier</option>
+<option value="Runtime">Runtime</option>
+</select>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-sidebar/60 text-text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-2.5 px-4">ID</th>
+<th class="py-2.5 px-4">Decision Title</th>
+<th class="py-2.5 px-4">Domain</th>
+<th class="py-2.5 px-4">Status</th>
+<th class="py-2.5 px-4">Consensus</th>
+<th class="py-2.5 px-4 text-right">Updated</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md" id="adr-table-body">
+<tr class="adr-row bg-selected cursor-pointer transition-colors" data-domain="Core Engine" data-id="ADR-042" data-status="Pending Vote">
+<td class="py-3 px-4 font-code-md text-code-md text-secondary font-medium whitespace-nowrap">ADR-042</td>
+<td class="py-3 px-4 text-on-surface font-medium min-w-[200px]">Distributed Raft Consensus Migration</td>
+<td class="py-3 px-4 text-text-secondary whitespace-nowrap">Core Engine</td>
+<td class="py-3 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-warning/15 text-warning font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-warning"></span>
+                  Pending Vote
+                </span>
+</td>
+<td class="py-3 px-4 font-code-md text-code-md text-on-surface whitespace-nowrap">2/3 Votes</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-text-secondary text-right whitespace-nowrap">14m ago</td>
+</tr>
+<tr class="adr-row hover:bg-surface-raised cursor-pointer transition-colors" data-domain="Security" data-id="ADR-043" data-status="Pending Vote">
+<td class="py-3 px-4 font-code-md text-code-md text-primary whitespace-nowrap">ADR-043</td>
+<td class="py-3 px-4 text-on-surface font-medium min-w-[200px]">eBPF Kernel-Level Telemetry Filtering</td>
+<td class="py-3 px-4 text-text-secondary whitespace-nowrap">Security</td>
+<td class="py-3 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-warning/15 text-warning font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-warning"></span>
+                  Pending Vote
+                </span>
+</td>
+<td class="py-3 px-4 font-code-md text-code-md text-on-surface whitespace-nowrap">1/3 Votes</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-text-secondary text-right whitespace-nowrap">2h ago</td>
+</tr>
+<tr class="adr-row hover:bg-surface-raised cursor-pointer transition-colors" data-domain="Orchestration" data-id="ADR-038" data-status="Approved">
+<td class="py-3 px-4 font-code-md text-code-md text-primary whitespace-nowrap">ADR-038</td>
+<td class="py-3 px-4 text-on-surface font-medium min-w-[200px]">Adoption of Temporal.io for Durable AI Workflows</td>
+<td class="py-3 px-4 text-text-secondary whitespace-nowrap">Orchestration</td>
+<td class="py-3 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-success/15 text-success font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                  Approved
+                </span>
+</td>
+<td class="py-3 px-4 font-code-md text-code-md text-success whitespace-nowrap">3/3 Signed</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-text-secondary text-right whitespace-nowrap">2d ago</td>
+</tr>
+<tr class="adr-row hover:bg-surface-raised cursor-pointer transition-colors" data-domain="Data Tier" data-id="ADR-035" data-status="Approved">
+<td class="py-3 px-4 font-code-md text-code-md text-primary whitespace-nowrap">ADR-035</td>
+<td class="py-3 px-4 text-on-surface font-medium min-w-[200px]">Milvus 2.4 HNSW Vector Indexing Fabric</td>
+<td class="py-3 px-4 text-text-secondary whitespace-nowrap">Data Tier</td>
+<td class="py-3 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-success/15 text-success font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                  Approved
+                </span>
+</td>
+<td class="py-3 px-4 font-code-md text-code-md text-success whitespace-nowrap">3/3 Signed</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-text-secondary text-right whitespace-nowrap">5d ago</td>
+</tr>
+<tr class="adr-row hover:bg-surface-raised cursor-pointer transition-colors" data-domain="Runtime" data-id="ADR-031" data-status="Approved">
+<td class="py-3 px-4 font-code-md text-code-md text-primary whitespace-nowrap">ADR-031</td>
+<td class="py-3 px-4 text-on-surface font-medium min-w-[200px]">Go 1.22 + gRPC/Protobuf v3 Service Mesh</td>
+<td class="py-3 px-4 text-text-secondary whitespace-nowrap">Runtime</td>
+<td class="py-3 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-success/15 text-success font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                  Approved
+                </span>
+</td>
+<td class="py-3 px-4 font-code-md text-code-md text-success whitespace-nowrap">3/3 Signed</td>
+<td class="py-3 px-4 font-body-sm text-body-sm text-text-secondary text-right whitespace-nowrap">1w ago</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="lg:col-span-5 bg-surface-raised rounded-xl p-6 shadow-md flex flex-col gap-5">
+<div class="flex flex-col gap-2">
+<div class="flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center h-6 px-2.5 rounded-full bg-error/15 text-error font-label-sm text-label-sm">P0 Critical</span>
+<span class="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-warning/15 text-warning font-label-sm text-label-sm" id="inspector-status-badge">
+<span class="w-1.5 h-1.5 rounded-full bg-warning"></span>
+              Pending Vote
+            </span>
+</div>
+<span class="font-code-md text-code-md text-text-secondary">Core Engine</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface" id="inspector-title">ADR-042 · Distributed Raft Consensus Migration</h2>
+</div>
+<div class="flex flex-col gap-1.5 bg-surface rounded-lg p-4">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Context &amp; Problem Statement</span>
+<p class="font-body-md text-body-md text-on-surface/90" id="inspector-context">
+          Chaos testing under simulated 40% packet drop across multi-AZ agent supervisor clusters exposed non-deterministic split-brain recovery windows. Migrating state coordination to a strict quorum-backed Raft log guarantees linearizable reads and bounded failover.
+        </p>
+</div>
+<div class="flex flex-col gap-2.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Evaluated Alternatives</span>
+<div class="grid grid-cols-1 gap-2.5">
+<div class="bg-selected rounded-lg p-3.5 flex flex-col gap-1">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-md text-label-md text-secondary">etcd / Raft Consensus (Recommended)</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface/90">99.999% cohesion, deterministic leader election, +1.2ms write overhead.</p>
+</div>
+<div class="bg-surface rounded-lg p-3.5 flex flex-col gap-1">
+<div class="flex items-center justify-between gap-2">
+<span class="font-label-md text-label-md text-text-secondary">Gossip-based Eventual Consistency</span>
+<span class="material-symbols-outlined text-[16px] text-text-secondary">cancel</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">Lower latency, but risks split-brain state during network partitions.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Consequences &amp; Affected Artifacts</span>
+<div class="flex flex-wrap items-center gap-2">
+<a class="inline-flex items-center gap-1.5 h-7 px-3 rounded-lg bg-surface hover:bg-selected text-secondary font-code-md text-code-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[15px]">link</span>
+<span>REQ-089</span>
+</a>
+<a class="inline-flex items-center gap-1.5 h-7 px-3 rounded-lg bg-surface hover:bg-selected text-primary font-code-md text-code-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[15px]">deployed_code</span>
+<span>Container: Agent Supervisor</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-2.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Consensus &amp; Cryptographic Sign-Off</span>
+<div class="bg-surface rounded-lg p-3 flex flex-col gap-2.5">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="w-2 h-2 rounded-full bg-success flex-shrink-0"></span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Alex Vance <span class="text-text-secondary">(Principal Architect)</span></span>
+</div>
+<span class="font-code-md text-[11px] text-success bg-success/15 px-2 py-0.5 rounded">sig:0x892a...c8</span>
+</div>
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<span class="w-2 h-2 rounded-full bg-success flex-shrink-0"></span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Marcus Kane <span class="text-text-secondary">(CISO)</span></span>
+</div>
+<span class="font-code-md text-[11px] text-success bg-success/15 px-2 py-0.5 rounded">sig:0x7f31...40</span>
+</div>
+<div class="flex items-center justify-between gap-2" id="elena-signoff">
+<div class="flex items-center gap-2 min-w-0">
+<span class="w-2 h-2 rounded-full bg-warning animate-pulse flex-shrink-0" id="elena-dot"></span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Elena Rostova <span class="text-text-secondary">(Staff SRE)</span></span>
+</div>
+<span class="font-label-sm text-label-sm text-warning bg-warning/15 px-2 py-0.5 rounded" id="elena-badge">Pending Signature</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-end gap-3 pt-2">
+<button class="h-9 px-4 rounded-lg bg-surface hover:bg-selected text-on-surface font-label-md text-label-md transition-colors cursor-pointer" id="request-revision-btn">
+          Request Revision
+        </button>
+<button class="inline-flex items-center gap-2 h-9 px-4 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors shadow-sm cursor-pointer" id="cast-vote-btn">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Cast Approval Vote &amp; Sign</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const domainSelect = document.getElementById('domain-filter');
+    const rows = document.querySelectorAll('.adr-row');
+    const castVoteBtn = document.getElementById('cast-vote-btn');
+    const elenaDot = document.getElementById('elena-dot');
+    const elenaBadge = document.getElementById('elena-badge');
+    const inspectorStatus = document.getElementById('inspector-status-badge');
+
+    let activeStatus = 'all';
+
+    function applyFilters() {
+      const domain = domainSelect.value;
+      rows.forEach((row) => {
+        const rowStatus = row.getAttribute('data-status');
+        const rowDomain = row.getAttribute('data-domain');
+        const statusMatch = activeStatus === 'all' || rowStatus === activeStatus;
+        const domainMatch = domain === 'all' || rowDomain === domain;
+        row.style.display = statusMatch && domainMatch ? '' : 'none';
+      });
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeStatus = btn.getAttribute('data-filter');
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-selected', 'text-secondary');
+          b.classList.add('bg-surface', 'text-text-secondary');
+        });
+        btn.classList.remove('bg-surface', 'text-text-secondary');
+        btn.classList.add('bg-selected', 'text-secondary');
+        applyFilters();
+      });
+    });
+
+    domainSelect.addEventListener('change', applyFilters);
+
+    rows.forEach((row) => {
+      row.addEventListener('click', () => {
+        rows.forEach((r) => r.classList.remove('bg-selected'));
+        row.classList.add('bg-selected');
+      });
+    });
+
+    if (castVoteBtn) {
+      castVoteBtn.addEventListener('click', () => {
+        elenaDot.classList.remove('bg-warning', 'animate-pulse');
+        elenaDot.classList.add('bg-success');
+        elenaBadge.className = 'font-code-md text-[11px] text-success bg-success/15 px-2 py-0.5 rounded';
+        elenaBadge.textContent = 'sig:0x4a19...f2';
+        inspectorStatus.className = 'inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full bg-success/15 text-success font-label-sm text-label-sm';
+        inspectorStatus.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-success"></span>Approved';
+        castVoteBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">lock</span><span>Signed &amp; Locked</span>';
+        castVoteBtn.disabled = true;
+        castVoteBtn.classList.add('opacity-75', 'cursor-default');
+      });
+    }
+  })();
+</script></main></div><aside class="fixed right-0 top-14 bottom-0 w-12 bg-sidebar border-l border-border z-30 flex flex-col items-center py-space-sm gap-space-sm"><button class="w-8 h-8 rounded flex items-center justify-center bg-selected text-secondary hover:bg-secondary-container hover:text-on-secondary-container transition-colors" title="ORBIT Copilot Inspector"><span class="material-symbols-outlined text-[20px]">auto_awesome</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Telemetry Stream"><span class="material-symbols-outlined text-[20px]">speed</span></button><button class="w-8 h-8 rounded flex items-center justify-center text-text-secondary hover:bg-surface-raised hover:text-on-surface transition-colors" title="Graph Explorer"><span class="material-symbols-outlined text-[20px]">hub</span></button></aside></body></html>

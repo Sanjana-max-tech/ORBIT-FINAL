@@ -1,0 +1,503 @@
+"""Safe external MCP client manager with ephemeral credentials and execution audit records."""
+
+from __future__ import annotations
+
+import asyncio
+import json
+
+from contextlib import asynccontextmanager
+from dataclasses import dataclass
+from typing import Any, AsyncIterator, Protocol
+
+import httpx
+
+from fastapi import HTTPException
+from mcp import ClientSession
+from mcp.client.stdio import StdioServerParameters, stdio_client
+from mcp.client.streamable_http import streamable_http_client
+from sqlalchemy.orm import Session
+
+from app.core.authorization import require_permission
+from app.models.mcp_server import MCPServerRegistration
+from app.models.mcp_tool_execution import MCPToolExecution
+
+
+# ============================================================
+# CREDENTIAL MANAGEMENT
+# ============================================================
+
+class CredentialProvider(Protocol):
+    """Resolves credentials for an individual MCP connection."""
+
+    async def resolve(self, reference: str) -> str | None:
+        ...
+
+
+@dataclass
+class RuntimeCredentialProvider:
+    """
+    In-memory credential resolver.
+
+    Credentials are not persisted in database records or audit logs.
+    """
+
+    values: dict[str, str]
+
+    async def resolve(self, reference: str) -> str | None:
+        return self.values.get(reference)
+
+
+# ============================================================
+# AUDIT HELPERS
+# ============================================================
+
+def _safe_summary(value: Any) -> dict:
+    """
+    Generate a limited audit summary without storing full payloads
+    or values associated with sensitive field names.
+    """
+
+    if isinstance(value, dict):
+
+        summary = {}
+
+        sensitive_fields = (
+            "secret",
+            "token",
+            "password",
+            "authorization",
+            "key",
+        )
+
+        for key, item in list(value.items())[:30]:
+
+            key_string = str(key)
+
+            if any(
+                field in key_string.casefold()
+                for field in sensitive_fields
+            ):
+                summary[key_string] = "[redacted]"
+            else:
+                summary[key_string] = type(item).__name__
+
+        return summary
+
+    return {"type": type(value).__name__}
+
+
+def _serialize_content(item: Any) -> dict:
+    """
+    Serialize MCP tool results.
+
+    Normalize JSON-formatted text while preserving ordinary text.
+    """
+
+    value = item.model_dump(mode="json")
+
+    if (
+        value.get("type") == "text"
+        and isinstance(value.get("text"), str)
+    ):
+
+        try:
+
+            parsed = json.loads(value["text"])
+
+            value["text"] = json.dumps(
+                parsed,
+                ensure_ascii=False,
+                separators=(",", ":"),
+            )
+
+        except (TypeError, ValueError):
+            pass
+
+    return value
+
+
+# ============================================================
+# EXTERNAL MCP MANAGER
+# ============================================================
+
+class ExternalMCPManager:
+
+    def __init__(
+        self,
+        *,
+        timeout_seconds: float = 20.0,
+        credential_provider: CredentialProvider | None = None,
+    ):
+
+        self.timeout_seconds = timeout_seconds
+        self.credential_provider = credential_provider
+
+    # --------------------------------------------------------
+    # CREDENTIAL RESOLUTION
+    # --------------------------------------------------------
+
+    async def _credential(
+        self,
+        server: MCPServerRegistration,
+        supplied: str | None,
+    ) -> str | None:
+
+        if supplied is not None:
+            return supplied
+
+        if (
+            server.credential_reference
+            and self.credential_provider
+        ):
+
+            return await self.credential_provider.resolve(
+                server.credential_reference
+            )
+
+        return None
+
+    # --------------------------------------------------------
+    # MCP SESSION MANAGEMENT
+    # --------------------------------------------------------
+
+    @asynccontextmanager
+    async def _session(
+        self,
+        server: MCPServerRegistration,
+        credential: str | None = None,
+    ) -> AsyncIterator[ClientSession]:
+
+        if not server.enabled:
+            raise HTTPException(
+                status_code=409,
+                detail="MCP server is disabled",
+            )
+
+        credential = await self._credential(
+            server,
+            credential,
+        )
+
+        # ====================================================
+        # STDIO TRANSPORT
+        # ====================================================
+
+        if server.transport == "stdio":
+
+            parameters = StdioServerParameters(
+                command=server.command,
+                args=server.arguments or [],
+            )
+
+            async with stdio_client(parameters) as (
+                read,
+                write,
+            ):
+
+                async with ClientSession(
+                    read,
+                    write,
+                ) as session:
+
+                    await session.initialize()
+
+                    yield session
+
+            return
+
+        # ====================================================
+        # STREAMABLE HTTP TRANSPORT
+        # ====================================================
+
+        if server.transport == "streamable_http":
+
+            headers = (
+                {"Authorization": f"Bearer {credential}"}
+                if credential
+                else {}
+            )
+
+            async with httpx.AsyncClient(
+                headers=headers,
+                follow_redirects=False,
+            ) as client:
+
+                async with streamable_http_client(
+                    server.endpoint,
+                    http_client=client,
+                ) as (read, write, *_):
+
+                    async with ClientSession(
+                        read,
+                        write,
+                    ) as session:
+
+                        await session.initialize()
+
+                        yield session
+
+            return
+
+        raise HTTPException(
+            status_code=422,
+            detail="Unsupported MCP transport",
+        )
+
+    # --------------------------------------------------------
+    # MCP HEALTH CHECK
+    # --------------------------------------------------------
+
+    async def health_check(
+        self,
+        db: Session,
+        principal: dict,
+        project_id: int,
+        server: MCPServerRegistration,
+        *,
+        credential: str | None = None,
+    ) -> dict:
+
+        require_permission(
+            principal,
+            project_id,
+            "read",
+        )
+
+        if server.project_id != project_id:
+            raise HTTPException(
+                status_code=404,
+                detail="MCP server not found",
+            )
+
+        try:
+
+            async with asyncio.timeout(
+                self.timeout_seconds
+            ):
+
+                async with self._session(
+                    server,
+                    credential,
+                ) as session:
+
+                    tools = await session.list_tools()
+
+            return {
+                "status": "healthy",
+                "tool_count": len(tools.tools),
+            }
+
+        except TimeoutError as exc:
+
+            raise HTTPException(
+                status_code=504,
+                detail="External MCP connection timed out",
+            ) from exc
+
+        except HTTPException:
+            raise
+
+        except Exception as exc:
+
+            raise HTTPException(
+                status_code=503,
+                detail="External MCP connection is unavailable",
+            ) from exc
+
+    # --------------------------------------------------------
+    # MCP TOOL DISCOVERY
+    # --------------------------------------------------------
+
+    async def discover_tools(
+        self,
+        db: Session,
+        principal: dict,
+        project_id: int,
+        server: MCPServerRegistration,
+        *,
+        credential: str | None = None,
+    ) -> list[dict]:
+
+        require_permission(
+            principal,
+            project_id,
+            "read",
+        )
+
+        if server.project_id != project_id:
+            raise HTTPException(
+                status_code=404,
+                detail="MCP server not found",
+            )
+
+        try:
+
+            async with asyncio.timeout(
+                self.timeout_seconds
+            ):
+
+                async with self._session(
+                    server,
+                    credential,
+                ) as session:
+
+                    result = await session.list_tools()
+
+        except TimeoutError as exc:
+
+            raise HTTPException(
+                status_code=504,
+                detail="External MCP connection timed out",
+            ) from exc
+
+        except HTTPException:
+            raise
+
+        except Exception as exc:
+
+            raise HTTPException(
+                status_code=503,
+                detail="External MCP connection is unavailable",
+            ) from exc
+
+        return [
+            {
+                "name": item.name,
+                "description": item.description or "",
+                "input_schema": item.input_schema,
+            }
+            for item in result.tools
+        ]
+
+    # --------------------------------------------------------
+    # MCP TOOL EXECUTION
+    # --------------------------------------------------------
+
+    async def invoke_tool(
+        self,
+        db: Session,
+        principal: dict,
+        project_id: int,
+        server: MCPServerRegistration,
+        tool_name: str,
+        arguments: dict[str, Any],
+        *,
+        credential: str | None = None,
+    ) -> dict:
+
+        require_permission(
+            principal,
+            project_id,
+            "write",
+        )
+
+        if server.project_id != project_id:
+            raise HTTPException(
+                status_code=404,
+                detail="MCP server not found",
+            )
+
+        # Create execution audit record
+
+        audit = MCPToolExecution(
+            project_id=project_id,
+            server_id=server.id,
+            tool_name=tool_name,
+            actor_id=(
+                str(principal.get("actor_id") or "")[:160]
+                or None
+            ),
+            status="running",
+            input_summary=_safe_summary(arguments),
+            result_summary={},
+        )
+
+        db.add(audit)
+        db.commit()
+
+        try:
+
+            async with asyncio.timeout(
+                self.timeout_seconds
+            ):
+
+                async with self._session(
+                    server,
+                    credential,
+                ) as session:
+
+                    result = await session.call_tool(
+                        tool_name,
+                        arguments,
+                    )
+
+            is_error = bool(result.is_error)
+
+            payload = {
+                "is_error": is_error,
+                "content": [
+                    _serialize_content(item)
+                    for item in result.content
+                ],
+            }
+
+            audit.status = (
+                "error"
+                if is_error
+                else "success"
+            )
+
+            audit.result_summary = _safe_summary(
+                payload
+            )
+
+            db.commit()
+
+            return payload
+
+        except TimeoutError as exc:
+
+            audit.status = "timeout"
+
+            audit.error_message = (
+                "External MCP tool invocation timed out"
+            )
+
+            db.commit()
+
+            raise HTTPException(
+                status_code=504,
+                detail="External MCP tool invocation timed out",
+            ) from exc
+
+        except HTTPException as exc:
+
+            audit.status = "error"
+            audit.error_message = "MCP invocation rejected"
+            db.commit()
+
+            raise
+
+        except Exception as exc:
+
+            audit.status = "error"
+
+            # Avoid storing raw exception text that may contain
+            # credentials, request data, or other sensitive details.
+            audit.error_message = (
+                "External MCP tool invocation failed"
+            )
+
+            db.commit()
+
+            raise HTTPException(
+                status_code=502,
+                detail="External MCP tool invocation failed",
+            ) from exc
+
+
+# ============================================================
+# SINGLETON MCP MANAGER
+# ============================================================
+
+external_mcp_manager = ExternalMCPManager()

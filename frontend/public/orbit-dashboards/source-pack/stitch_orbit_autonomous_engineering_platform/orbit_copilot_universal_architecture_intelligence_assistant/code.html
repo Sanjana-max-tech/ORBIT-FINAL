@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Manrope:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary": "#003734", "on-tertiary": "#312e3f", "primary-fixed-dim": "#d3c6a5", "background": "#080B0C", "surface-container": "#211f1d", "on-primary-fixed": "#211b07", "inverse-on-surface": "#32302e", "on-surface-variant": "#cdc6b9", "surface-tint": "#d3c6a5", "sidebar": "#0D1214", "inverse-surface": "#e7e2dd", "primary": "#eee0bf", "surface-container-low": "#1d1b19", "outline-variant": "#4b463d", "on-tertiary-fixed": "#1c1a2a", "on-primary": "#373019", "outline": "#969085", "on-surface": "#F0F2EF", "tertiary-fixed": "#e5dff6", "surface-container-high": "#2b2a27", "primary-fixed": "#efe1c0", "secondary-fixed-dim": "#73d7ce", "surface-bright": "#3b3936", "inverse-primary": "#675e43", "on-tertiary-fixed-variant": "#474557", "on-error": "#690005", "surface": "#101719", "on-secondary-fixed": "#00201e", "surface-dim": "#141311", "tertiary-container": "#c7c2d8", "surface-container-highest": "#363432", "surface-container-lowest": "#0f0e0c", "error": "#CB7373", "tertiary": "#e3def5", "on-background": "#e7e2dd", "on-error-container": "#ffdad6", "text-secondary": "#A2B1B4", "primary-container": "#d1c4a4", "warning": "#D1AC69", "tertiary-fixed-dim": "#c9c4da", "violet": "#B7A3D4", "on-secondary-container": "#f3fffd", "surface-raised": "#162023", "error-container": "#93000a", "on-secondary-fixed-variant": "#00504b", "on-primary-container": "#5a5137", "on-tertiary-container": "#524f62", "border": "#28383B", "selected": "#1B292C", "surface-variant": "#363432", "secondary": "#73d7ce", "success": "#64B89A", "secondary-fixed": "#90f3eb", "on-primary-fixed-variant": "#4f462e", "secondary-container": "#00837c" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.5rem", "gutter": "1rem", "xl": "32px", "space-xs": "0.25rem", "space-sm": "0.5rem", "xs": "4px", "sm": "8px", "lg": "24px", "md": "16px", "space-md": "1rem", "margin-desktop": "1.5rem", "space-xl": "2rem", "gutter-desktop": "1rem", "space-lg": "1.5rem", "desktop": "{'sidebar': '240px', 'header': '56px', 'gutter': '16px'}" }, "fontFamily": { "headline-md": ["Manrope"], "headline-sm": ["Manrope"], "code-md": ["JetBrains Mono"], "label-md": ["Inter"], "body-sm": ["Inter"], "body-lg": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Manrope"], "headline-lg-mobile": ["Manrope"] }, "fontSize": { "headline-md": ["20px", { "lineHeight": "1.3", "fontWeight": "650" }], "headline-sm": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "code-md": ["13px", { "lineHeight": "1.6", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "1.35", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "1.55", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.025em", "fontWeight": "700" }], "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-selected selection:text-secondary"><aside class="fixed left-0 top-0 bottom-0 w-[240px] bg-sidebar border-r border-border z-50 flex flex-col justify-between select-none"><div class="flex flex-col h-full"><div class="h-[56px] px-4 flex items-center justify-between border-b border-border bg-surface-container-lowest"><div class="flex items-center gap-2"><div class="w-7 h-7 rounded bg-surface-raised border border-border flex items-center justify-center text-primary font-headline-sm text-headline-sm font-bold shadow-inner">Ø</div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface">ORBIT</span><span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Obsidian</span></div></div><span class="px-1.5 py-0.5 rounded bg-surface border border-border font-code-md text-[10px] text-text-secondary">v2.4</span></div><div class="flex-1 overflow-y-auto py-3 px-2 space-y-4"><nav class="space-y-4" data-active-classes="bg-selected text-secondary font-semibold border-l-2 border-secondary pl-[14px]"><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Command</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="command-center" href="#">Command Center</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="project-portfolio" href="#">Project Portfolio</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="attention-queue" href="#">Attention Queue</a></div><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Discover &amp; Design</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="project-intake" href="#">Project Intake</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="intelligence-report" href="#">Intelligence Report</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="requirements" href="#">Requirements</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="clarifications" href="#">Clarifications</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="specification" href="#">Specification</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="project-decisions" href="#">Project Decisions</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="architecture-studio" href="#">Architecture Studio</a></div><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Plan &amp; Deliver</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="implementation-planning" href="#">Implementation Plan</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="resource-allocation" href="#">Resource Allocation</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="workforce" href="#">Workforce</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="engineering-studio-ide" href="#">Engineering Studio</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="testing-and-qa" href="#">Testing &amp; QA</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="deployment-pipeline" href="#">Deployment Pipeline</a></div><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Intelligence &amp; Ops</div><a aria-current="page" class="flex items-center px-2 py-1.5 rounded transition-colors bg-selected text-secondary font-semibold border-l-2 border-secondary pl-[14px]" data-path="orbit-copilot" href="#">19 ORBIT Copilot</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="ai-agents" href="#">AI Agents</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="mcp-integrations" href="#">MCP Integrations</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="observability-and-operations" href="#">Observability</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="activity-and-audit-trail" href="#">Activity &amp; Audit</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="ai-execution-history" href="#">Execution History</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="background-jobs" href="#">Background Jobs</a></div><div class="space-y-1"><div class="px-2 py-1 font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Governance &amp; Admin</div><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="governance" href="#">Governance</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="evaluations" href="#">Evaluations</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="ai-settings" href="#">AI Settings</a><a class="flex items-center px-2 py-1.5 rounded text-on-surface-variant hover:bg-surface-raised hover:text-on-surface font-body-sm text-body-sm transition-colors" data-path="ai-provider-settings" href="#">25 AI Provider Settings</a></div></nav></div><div class="p-3 border-t border-border bg-surface-container-lowest flex items-center justify-between font-code-md text-code-md"><div class="flex items-center gap-2 text-text-secondary"><span class="w-2 h-2 rounded-full bg-success animate-pulse"></span><span class="text-[11px]">Backend · 14ms</span></div><button class="text-text-secondary hover:text-on-surface p-1 rounded hover:bg-surface-raised transition-colors"><span class="material-symbols-outlined text-[16px]">first_page</span></button></div></div></aside><div class="pl-[240px]"><header class="fixed top-0 left-[240px] right-0 h-[56px] bg-background/90 backdrop-blur-md border-b border-border z-40 px-4 flex items-center justify-between gap-4"><div class="flex items-center gap-3"><div class="flex items-center gap-2 px-2.5 py-1.5 rounded bg-surface border border-border cursor-pointer hover:border-outline-variant transition-colors"><span class="material-symbols-outlined text-secondary text-[18px]">deployed_code</span><span class="font-label-md text-label-md text-on-surface font-medium">Project Phoenix / Core</span><span class="material-symbols-outlined text-text-secondary text-[16px]">expand_more</span></div><div class="h-4 w-[1px] bg-border"></div><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-2.5 text-text-secondary text-[16px]">search</span><input class="w-80 h-9 bg-sidebar border border-border rounded-lg pl-8 pr-12 font-body-sm text-body-sm text-on-surface placeholder:text-text-secondary focus:outline-none focus:border-secondary transition-all" placeholder="Search telemetry, artifacts, nodes, traces..." type="text"/><kbd class="absolute right-2 px-1.5 py-0.5 rounded bg-surface-raised border border-border font-code-md text-[10px] text-text-secondary">⌘K</kbd></div></div><div class="flex items-center gap-3"><div class="flex items-center gap-2 px-2.5 py-1 rounded-full bg-surface border border-border"><span class="w-2 h-2 rounded-full bg-success shadow-[0_0_8px_rgba(100,184,154,0.6)]"></span><span class="font-label-sm text-label-sm text-on-surface font-mono">Gemini 1.5 Pro &amp; Ollama</span><span class="font-label-sm text-label-sm text-secondary font-semibold">· Optimal</span></div><button class="relative p-1.5 rounded hover:bg-surface-raised text-text-secondary hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full ring-2 ring-background"></span></button><button class="p-1.5 rounded hover:bg-surface-raised text-text-secondary hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">terminal</span></button><button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold hover:bg-primary transition-all shadow-sm"><span class="material-symbols-outlined text-[16px]">add</span><span>New Action</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="w-full pt-[56px] min-h-screen bg-background text-on-surface"><div class="flex flex-col w-full">
+<!-- Top Command & Session Navigation Bar -->
+<div class="w-full bg-sidebar px-6 py-3 border-b border-border flex flex-wrap items-center justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 font-code-md text-[11px] text-text-secondary tracking-wider uppercase">
+<span class="hover:text-on-surface cursor-pointer transition-colors">PROJECT PHOENIX</span>
+<span>/</span>
+<span class="hover:text-on-surface cursor-pointer transition-colors">COPILOT STUDIO</span>
+<span>/</span>
+<span class="text-secondary font-semibold">SESSION #CP-9042</span>
+</div>
+<div class="flex items-center gap-3">
+<h1 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">ORBIT Copilot</h1>
+<span class="text-text-secondary font-body-sm text-body-sm">— Autonomous Architecture &amp; Delivery Partner</span>
+<div class="flex items-center gap-1.5 ml-2">
+<span class="px-2 py-0.5 rounded-full bg-selected border border-secondary/30 text-secondary font-code-md text-[11px] font-medium flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+            ACTIVE SESSION #CP-9042
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-raised border border-border text-primary font-code-md text-[11px]">
+            ENGINE: DUAL HYBRID (GEMINI 1.5 PRO + LOCAL DEEPSEEK-R1)
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-raised border border-border text-success font-code-md text-[11px] flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-success">verified</span>
+            Z3 SOLVER VERIFIED
+          </span>
+</div>
+</div>
+</div>
+<!-- Header Action Controls -->
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface hover:bg-surface-raised border border-border text-text-secondary hover:text-on-surface font-label-md text-label-md transition-colors" title="Flush context window">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+<span>Clear Context</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface hover:bg-surface-raised border border-border text-text-secondary hover:text-on-surface font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">add_link</span>
+<span>Attach Evidence (+)</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface hover:bg-surface-raised border border-border text-text-secondary hover:text-on-surface font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">data_object</span>
+<span>Export Log (JSON)</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-primary-container text-on-primary-container hover:bg-primary font-label-md text-label-md font-semibold transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[16px]">fork_right</span>
+<span>Fork Agent Session</span>
+</button>
+</div>
+</div>
+<!-- Copilot Telemetry & Context Awareness Strip (4 KPI Panels) -->
+<div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 px-6 py-4 bg-background border-b border-border">
+<!-- KPI 1 -->
+<div class="bg-surface border border-border rounded-lg p-3 flex flex-col justify-between relative overflow-hidden group hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">ACTIVE AGENT MODES</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">psychology</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-sm text-headline-sm text-on-surface font-medium truncate">Principal Architect &amp; Formal Verifier</div>
+<div class="font-code-md text-[11px] text-text-secondary mt-1 flex items-center gap-1.5">
+<span class="text-primary font-medium">Grounded:</span> REQ-089, ADR-042, TST-104
+        </div>
+</div>
+<div class="w-full bg-surface-raised h-1 rounded-full mt-3 overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 88%"></div>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface border border-border rounded-lg p-3 flex flex-col justify-between group hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">CONTEXT BUFFER &amp; MEMORY</span>
+<span class="material-symbols-outlined text-warning text-[18px]">memory</span>
+</div>
+<div class="mt-2">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium">54.2k</span>
+<span class="font-code-md text-[12px] text-text-secondary">/ 128k Tokens (42.3%)</span>
+</div>
+<div class="font-code-md text-[11px] text-text-secondary mt-1">
+          14 Spec Nodes · 3 Commits · 8 Rego Policies
+        </div>
+</div>
+<div class="w-full bg-surface-raised h-1 rounded-full mt-3 overflow-hidden">
+<div class="bg-warning h-full rounded-full" style="width: 42.3%"></div>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface border border-border rounded-lg p-3 flex flex-col justify-between group hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">DETERMINISTIC ACCURACY</span>
+<span class="material-symbols-outlined text-success text-[18px]">gavel</span>
+</div>
+<div class="mt-2">
+<div class="flex items-baseline gap-2">
+<span class="font-headline-sm text-headline-sm text-success font-medium">100% Invariant Compliant</span>
+</div>
+<div class="font-code-md text-[11px] text-text-secondary mt-1 flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span> Zero AST Drift · 16 Assertions Pass
+        </div>
+</div>
+<div class="w-full bg-surface-raised h-1 rounded-full mt-3 overflow-hidden">
+<div class="bg-success h-full rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface border border-border rounded-lg p-3 flex flex-col justify-between group hover:border-secondary/40 transition-colors">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">ACTION PRIVILEGES</span>
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-sm text-headline-sm text-on-surface font-medium">Level 3: Gated State-Mutating</div>
+<div class="font-code-md text-[11px] text-text-secondary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-primary">key</span> Hardware YubiKey Auth Required
+        </div>
+</div>
+<div class="w-full bg-surface-raised h-1 rounded-full mt-3 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 75%"></div>
+</div>
+</div>
+</div>
+<!-- Main Three-Pane Workplace Studio -->
+<div class="w-full flex-1 grid grid-cols-12 min-h-[calc(100vh-175px)]">
+<!-- PANE 1: Context & Knowledge Pinboard (22% - col-span-3) -->
+<div class="col-span-12 lg:col-span-3 bg-sidebar border-r border-border flex flex-col justify-between overflow-y-auto">
+<div class="p-4 space-y-4">
+<!-- Search graph filter -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-2.5 text-text-secondary text-[16px]">search</span>
+<input class="w-full h-8 bg-surface border border-border rounded pl-8 pr-3 font-code-md text-code-md text-on-surface placeholder:text-text-secondary focus:outline-none focus:border-secondary transition-all" placeholder="Search project graph..." type="text"/>
+</div>
+<!-- Section: Pinned Grounding Knowledge -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">PINNED CONTEXT NODES</span>
+<span class="font-code-md text-[10px] text-secondary bg-selected px-1.5 py-0.2 rounded border border-secondary/20">4 Linked</span>
+</div>
+<div class="space-y-1.5 font-code-md text-code-md">
+<!-- Item 1 -->
+<div class="p-2.5 rounded bg-surface border border-border hover:border-secondary/40 cursor-pointer transition-all">
+<div class="flex items-center justify-between text-[11px]">
+<span class="text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">contract</span> REQ-089
+                </span>
+<span class="text-success text-[10px]">Ratified</span>
+</div>
+<div class="text-on-surface text-[12px] font-sans font-medium mt-1">Zero Data Loss Ingestion Fabric</div>
+<div class="text-text-secondary text-[11px] mt-0.5 truncate">Max batch drift ≤ 2ms, dual-disk fsync</div>
+</div>
+<!-- Item 2 -->
+<div class="p-2.5 rounded bg-surface border border-border hover:border-secondary/40 cursor-pointer transition-all">
+<div class="flex items-center justify-between text-[11px]">
+<span class="text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">account_tree</span> ADR-042
+                </span>
+<span class="text-secondary text-[10px]">Active Spec</span>
+</div>
+<div class="text-on-surface text-[12px] font-sans font-medium mt-1">Distributed Raft Consensus Migration</div>
+<div class="text-text-secondary text-[11px] mt-0.5 truncate">Section 4.1: Log Compaction &amp; Snapshotting</div>
+</div>
+<!-- Item 3 -->
+<div class="p-2.5 rounded bg-surface border border-border hover:border-secondary/40 cursor-pointer transition-all">
+<div class="flex items-center justify-between text-[11px]">
+<span class="text-success font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">fact_check</span> TST-104
+                </span>
+<span class="text-success text-[10px]">100% Pass</span>
+</div>
+<div class="text-on-surface text-[12px] font-sans font-medium mt-1">Raft Partition Fault Injection Suite</div>
+<div class="text-text-secondary text-[11px] mt-0.5 truncate">Simulates 2/5 split-brain drop offline</div>
+</div>
+<!-- Item 4 -->
+<div class="p-2.5 rounded bg-surface border border-border hover:border-secondary/40 cursor-pointer transition-all">
+<div class="flex items-center justify-between text-[11px]">
+<span class="text-violet font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">code</span> ProtoBuf v3
+                </span>
+<span class="text-text-secondary text-[10px]">AST Schema</span>
+</div>
+<div class="text-on-surface text-[12px] font-sans font-medium mt-1">RaftStateEnvelope.proto</div>
+<div class="text-text-secondary text-[11px] mt-0.5 truncate">crc64 checksum, index offsets, term monotonic</div>
+</div>
+</div>
+</div>
+<!-- Section: Attached MCP Protocol Servers -->
+<div class="space-y-2 pt-2 border-t border-border">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">ACTIVE MCP DAEMONS</span>
+<span class="w-2 h-2 rounded-full bg-success"></span>
+</div>
+<div class="space-y-1.5 font-code-md text-[11px]">
+<div class="flex items-center justify-between p-2 rounded bg-surface border border-border text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[14px]">hub</span>
+<span>mcp-server-git-ast</span>
+</div>
+<span class="text-text-secondary">ast_parse</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface border border-border text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-warning text-[14px]">search_insights</span>
+<span>mcp-server-milvus</span>
+</div>
+<span class="text-text-secondary">hybrid_search</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface border border-border text-on-surface">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-success text-[14px]">calculate</span>
+<span>z3-solver-daemon</span>
+</div>
+<span class="text-text-secondary">verify_inv</span>
+</div>
+</div>
+</div>
+<!-- Mini Visual: Grounding Knowledge Graph Density -->
+<div class="p-3 bg-surface border border-border rounded-lg space-y-2">
+<div class="flex items-center justify-between text-[11px] font-label-sm">
+<span class="text-text-secondary">GRAPH TOPOLOGY RELEVANCE</span>
+<span class="text-secondary font-code-md">98.4%</span>
+</div>
+<div class="w-full bg-surface-raised h-2 rounded-full overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 60%" title="Direct Spec Match"></div>
+<div class="bg-primary h-full" style="width: 25%" title="Semantic Embeddings"></div>
+<div class="bg-success h-full" style="width: 13.4%" title="Test Assertions"></div>
+</div>
+<div class="flex items-center justify-between text-[10px] text-text-secondary font-code-md">
+<span>Direct (60%)</span>
+<span>Vector (25%)</span>
+<span>Invariant (13%)</span>
+</div>
+</div>
+</div>
+<!-- Left Bottom Health status -->
+<div class="p-3 bg-surface-container-lowest border-t border-border flex items-center justify-between font-code-md text-[11px] text-text-secondary">
+<span class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+          Vector Cache: Synced
+        </span>
+<button class="hover:text-secondary flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[13px]">refresh</span> Re-index
+        </button>
+</div>
+</div>
+<!-- PANE 2: Interactive Conversation & Agent Stream (49% - col-span-6) -->
+<div class="col-span-12 lg:col-span-6 bg-background flex flex-col justify-between border-r border-border overflow-hidden">
+<!-- Chat Conversation History Stream -->
+<div class="flex-1 overflow-y-auto p-5 space-y-5">
+<!-- Initial Context Banner -->
+<div class="p-3 rounded-lg bg-surface border border-border flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">auto_awesome</span>
+<div class="flex-1">
+<div class="font-headline-sm text-[13px] text-on-surface font-semibold">ORBIT Copilot Workspace Initialized</div>
+<div class="font-body-sm text-[12px] text-text-secondary mt-0.5">
+              Context grounded in Project Phoenix core repository. 142 historical traces, ADR repository, and latest CI/CD telemetry loaded into working memory.
+            </div>
+</div>
+<span class="px-2 py-0.5 rounded bg-selected text-secondary font-code-md text-[10px] border border-secondary/30">Ready</span>
+</div>
+<!-- TURN 1: User Prompt -->
+<div class="flex items-start gap-3 justify-end pl-12">
+<div class="bg-surface-raised border border-border rounded-xl p-4 text-on-surface max-w-2xl space-y-2">
+<div class="flex items-center justify-between text-[11px] text-text-secondary font-code-md border-b border-border pb-1.5">
+<span class="font-medium text-primary">Senior Staff Architect (You)</span>
+<span>10:42:19 AM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+              Analyze the failure modes of the proposed Raft log compaction routine during an active network partition where 2 out of 5 nodes drop offline. Provide an atomic Go implementation that guarantees zero state regression and adheres strictly to ADR-042.
+            </p>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[16px]">person</span>
+</div>
+</div>
+<!-- TURN 2: Copilot Agent Response with Expandable Reasoning & Verification -->
+<div class="flex items-start gap-3 pr-4">
+<div class="w-8 h-8 rounded-full bg-surface-raised border border-secondary flex items-center justify-center shrink-0 shadow-[0_0_10px_rgba(115,215,206,0.2)]">
+<span class="material-symbols-outlined text-secondary text-[16px]">neurology</span>
+</div>
+<div class="flex-1 space-y-3">
+<!-- Expandable Reasoning Drawer -->
+<details class="group bg-surface rounded-lg border border-border overflow-hidden" open="">
+<summary class="px-3.5 py-2 cursor-pointer bg-sidebar hover:bg-surface-raised flex items-center justify-between text-[12px] font-code-md select-none transition-colors">
+<span class="flex items-center gap-2 text-text-secondary group-open:text-secondary">
+<span class="material-symbols-outlined text-[16px]">psychology_alt</span>
+                  Deep Deductive Reasoning &amp; Invariant Synthesis (DeepSeek-R1 Engine)
+                </span>
+<span class="text-[11px] text-text-secondary group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</span>
+</summary>
+<div class="p-3 text-[12px] font-code-md text-text-secondary space-y-2 bg-surface/50 border-t border-border leading-relaxed">
+<div class="flex items-center gap-2 text-primary font-semibold">
+<span class="material-symbols-outlined text-[14px]">search</span>
+                  Cross-Referencing Architectural Constraints:
+                </div>
+<p>1. Raft consensus quorum threshold with N=5 requires ⌊5/2⌋ + 1 = 3 healthy nodes. When 2 nodes drop offline, quorum is preserved (3 nodes online), so atomic snapshot advancement must commit without split-brain halt.</p>
+<p>2. Evaluated ADR-042 §4.1: Log compaction must not block synchronous append entries on the hot write path. Implemented a double-buffered snapshot swap utilizing <code class="text-secondary font-mono">atomic.Pointer[SnapshotReceipt]</code> to prevent mutex contention pauses.</p>
+<p>3. Dispatched Z3 SMT solver query to check state transitions: Log truncation index <code class="text-secondary font-mono">L ≤ AppliedIndex</code> invariant holds for all concurrent reads.</p>
+</div>
+</details>
+<!-- Technical Synthesis Response -->
+<div class="bg-surface border border-border rounded-xl p-4 text-on-surface space-y-3">
+<p class="font-body-md text-body-md text-on-surface leading-normal">
+                Under a 2-node partition, the remaining 3 nodes preserve active quorum. To comply with <strong>ADR-042</strong> without triggering tail-latency spikes during compaction, we isolate the active write log from the snapshot reader using copy-on-write memory fences and an atomic swap pointer.
+              </p>
+<!-- Interactive Syntax Highlighted Code Block -->
+<div class="rounded-lg bg-surface-container-lowest border border-border overflow-hidden">
+<div class="px-3 py-2 bg-sidebar border-b border-border flex items-center justify-between text-[11px] font-code-md">
+<div class="flex items-center gap-2 text-text-secondary">
+<span class="material-symbols-outlined text-secondary text-[14px]">data_object</span>
+<span>pkg/consensus/raft_compaction.go</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-2 py-0.5 rounded bg-surface hover:bg-surface-raised border border-border text-on-surface transition-colors flex items-center gap-1" onclick="navigator.clipboard.writeText('func (r *RaftEngine)...')">
+<span class="material-symbols-outlined text-[12px]">content_copy</span> Copy
+                    </button>
+<button class="px-2 py-0.5 rounded bg-selected text-secondary border border-secondary/30 transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">compare_arrows</span> Open Diff
+                    </button>
+</div>
+</div>
+<div class="p-3 overflow-x-auto font-code-md text-code-md text-on-surface leading-relaxed">
+<pre><code><span class="text-text-secondary">// Package consensus - Raft state compaction with zero-copy snapshotting</span>
+<span class="text-secondary">func</span> (r *<span class="text-primary">RaftEngine</span>) <span class="text-success">CompactLogBuffer</span>(snapshotIndex <span class="text-secondary">uint64</span>) (*<span class="text-primary">SnapshotReceipt</span>, <span class="text-secondary">error</span>) {
+    r.mu.<span class="text-warning">RLock</span>()
+    lastApplied := r.appliedIndex
+    <span class="text-secondary">if</span> snapshotIndex &gt; lastApplied {
+        r.mu.<span class="text-warning">RUnlock</span>()
+        <span class="text-secondary">return nil</span>, <span class="text-error">ErrCompactionAheadOfApplied</span>
+    }
+    r.mu.<span class="text-warning">RUnlock</span>()
+
+    <span class="text-text-secondary">// Double-buffered snapshot swap under atomic fence</span>
+    receipt := &amp;<span class="text-primary">SnapshotReceipt</span>{
+        CompactIndex: snapshotIndex,
+        Term:         r.currentTerm,
+        CreatedAt:    time.<span class="text-warning">Now</span>().<span class="text-warning">UTC</span>(),
+    }
+    
+    <span class="text-text-secondary">// Atomic pointer swap ensures 0 write-path mutex contention</span>
+    r.activeSnapshot.<span class="text-warning">Store</span>(receipt)
+    <span class="text-secondary">return</span> receipt, <span class="text-secondary">nil</span>
+}</code></pre>
+</div>
+</div>
+<!-- Verification Telemetry Badge -->
+<div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded bg-surface-raised border border-border text-[11px] font-code-md">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-success/15 text-success border border-success/30 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check_circle</span> Z3 SMT: UNSAT (0 Regressions)
+                  </span>
+<span class="text-text-secondary">Latency: <span class="text-on-surface">382ms</span></span>
+<span class="text-text-secondary">Model Cost: <span class="text-on-surface">$0.0034</span></span>
+</div>
+<div class="flex items-center gap-1 text-text-secondary">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Zero AST Drift
+                </div>
+</div>
+<!-- Suggested Next Actions -->
+<div class="flex flex-wrap gap-2 pt-1">
+<button class="px-3 py-1 rounded bg-surface-raised hover:bg-selected hover:text-secondary border border-border text-on-surface font-label-sm text-label-sm flex items-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[14px]">commit</span>
+<span>Apply Diff to PR #892</span>
+</button>
+<button class="px-3 py-1 rounded bg-surface-raised hover:bg-selected hover:text-secondary border border-border text-on-surface font-label-sm text-label-sm flex items-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+<span>Run Chaos Simulation TST-104</span>
+</button>
+<button class="px-3 py-1 rounded bg-surface-raised hover:bg-selected hover:text-secondary border border-border text-on-surface font-label-sm text-label-sm flex items-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[14px]">history_edu</span>
+<span>Draft ADR-042 Amendment</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- TURN 3: User Follow-up -->
+<div class="flex items-start gap-3 justify-end pl-12">
+<div class="bg-surface-raised border border-border rounded-xl p-3 text-on-surface max-w-xl space-y-1">
+<div class="flex items-center justify-between text-[11px] text-text-secondary font-code-md">
+<span class="text-primary font-medium">Senior Staff Architect (You)</span>
+<span>10:44:02 AM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+              Verify if this implementation introduces any heap escape or GC pause risk under 150k msg/sec throughput.
+            </p>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[16px]">person</span>
+</div>
+</div>
+<!-- TURN 4: Copilot Memory Bounds & AST Escape Analysis -->
+<div class="flex items-start gap-3 pr-4">
+<div class="w-8 h-8 rounded-full bg-surface-raised border border-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-[16px]">neurology</span>
+</div>
+<div class="flex-1 bg-surface border border-border rounded-xl p-4 space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">speed</span>
+                GC Free Path &amp; Escape Analysis Verified
+              </span>
+<span class="font-code-md text-[11px] text-success bg-success/15 border border-success/30 px-2 py-0.5 rounded">0 B/op in Steady-State</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Go compiler AST escape analysis output confirms zero heap leak on the critical snapshot pointer swap. Memory overhead remains strictly constant at 150k msg/sec:
+            </p>
+<div class="p-2.5 rounded bg-surface-container-lowest border border-border font-code-md text-[11px] text-text-secondary space-y-1">
+<div><span class="text-success">✓</span> <code class="text-on-surface">r.appliedIndex</code>: reads via CPU L1 cache line (no memory bus lock)</div>
+<div><span class="text-success">✓</span> <code class="text-on-surface">receipt</code> pointer: stack allocated via sync.Pool recyclable buffer</div>
+<div><span class="text-success">✓</span> Steady-state throughput: <span class="text-primary">150,000 ops/s</span> • 99th percentile GC latency: <span class="text-secondary">&lt; 14μs</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Floating Multimodal Command Input Bar -->
+<div class="p-4 bg-sidebar border-t border-border space-y-3">
+<!-- Quick Action Suggestion Pills -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1 text-text-secondary font-code-md text-[11px]">
+<span class="font-label-sm text-label-sm uppercase text-text-secondary tracking-wider text-[10px] shrink-0">Prompts:</span>
+<button class="px-2.5 py-1 rounded-full bg-surface hover:bg-surface-raised border border-border hover:border-secondary/40 text-on-surface whitespace-nowrap transition-colors">
+            Synthesize BDD Test
+          </button>
+<button class="px-2.5 py-1 rounded-full bg-surface hover:bg-surface-raised border border-border hover:border-secondary/40 text-on-surface whitespace-nowrap transition-colors">
+            Explain ADR-042
+          </button>
+<button class="px-2.5 py-1 rounded-full bg-surface hover:bg-surface-raised border border-border hover:border-secondary/40 text-on-surface whitespace-nowrap transition-colors">
+            Check Rego Policy
+          </button>
+<button class="px-2.5 py-1 rounded-full bg-surface hover:bg-surface-raised border border-border hover:border-secondary/40 text-on-surface whitespace-nowrap transition-colors">
+            Profile MicroVM
+          </button>
+</div>
+<!-- Main Prompt Input Box -->
+<div class="relative bg-surface rounded-xl border border-border focus-within:border-secondary transition-all p-2 flex flex-col gap-2">
+<textarea class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-text-secondary focus:outline-none resize-none px-2 pt-1" placeholder="Ask Copilot or give instructions to generate code, refactor architecture, or query SecGate evidence... (Ctrl+K)" rows="2"></textarea>
+<div class="flex items-center justify-between pt-1 border-t border-border/60">
+<div class="flex items-center gap-1.5 text-text-secondary">
+<button class="p-1 hover:text-on-surface rounded hover:bg-surface-raised transition-colors" title="Attach file">
+<span class="material-symbols-outlined text-[18px]">attach_file</span>
+</button>
+<button class="p-1 hover:text-on-surface rounded hover:bg-surface-raised transition-colors" title="Select Spec Node">
+<span class="material-symbols-outlined text-[18px]">account_tree</span>
+</button>
+<button class="p-1 hover:text-on-surface rounded hover:bg-surface-raised transition-colors" title="Select Tool">
+<span class="material-symbols-outlined text-[18px]">construction</span>
+</button>
+<div class="h-3 w-[1px] bg-border mx-1"></div>
+<span class="font-code-md text-[11px] text-text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Gemini 1.5 Pro + DeepSeek-R1
+              </span>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-colors shadow-sm">
+<span>Execute</span>
+<span class="material-symbols-outlined text-[16px]">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- PANE 3: Live Dynamic Artifact & Diff Preview Inspector (29% - col-span-3) -->
+<div class="col-span-12 lg:col-span-3 bg-sidebar flex flex-col justify-between overflow-y-auto">
+<div class="p-4 space-y-4">
+<!-- Inspector Header -->
+<div class="flex items-center justify-between pb-3 border-b border-border">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">LIVE ARTIFACT INSPECTOR</span>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-0.5">Synthesized Git Diff</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-selected border border-secondary/30 text-secondary font-code-md text-[11px] font-mono">+48 -12</span>
+</div>
+<!-- Target File Path Specifier -->
+<div class="flex items-center justify-between p-2 rounded bg-surface border border-border text-on-surface font-code-md text-[11px]">
+<span class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-primary text-[15px]">description</span>
+            pkg/consensus/raft_compaction.go
+          </span>
+<span class="text-text-secondary">v2.4.1</span>
+</div>
+<!-- Interactive Unified Git Diff View -->
+<div class="rounded-lg bg-surface-container-lowest border border-border overflow-hidden font-code-md text-[11px] leading-relaxed">
+<div class="px-3 py-1.5 bg-surface border-b border-border flex items-center justify-between text-text-secondary">
+<span>Unified Diff Preview</span>
+<span>Hunk @@ -34,12 +34,22 @@</span>
+</div>
+<div class="p-2 space-y-0.5 font-mono overflow-x-auto">
+<div class="text-text-secondary opacity-60"> func (r *RaftEngine) truncateLog() {</div>
+<div class="text-error bg-error/10 px-1 rounded">-    r.mu.Lock()</div>
+<div class="text-error bg-error/10 px-1 rounded">-    defer r.mu.Unlock()</div>
+<div class="text-error bg-error/10 px-1 rounded">-    r.entries = r.entries[snapshotIndex:]</div>
+<div class="text-success bg-success/10 px-1 rounded">+    r.mu.RLock()</div>
+<div class="text-success bg-success/10 px-1 rounded">+    lastApplied := r.appliedIndex</div>
+<div class="text-success bg-success/10 px-1 rounded">+    if snapshotIndex &gt; lastApplied {</div>
+<div class="text-success bg-success/10 px-1 rounded">+        r.mu.RUnlock()</div>
+<div class="text-success bg-success/10 px-1 rounded">+        return nil, ErrCompactionAheadOfApplied</div>
+<div class="text-success bg-success/10 px-1 rounded">+    }</div>
+<div class="text-success bg-success/10 px-1 rounded">+    r.mu.RUnlock()</div>
+<div class="text-success bg-success/10 px-1 rounded">+    r.activeSnapshot.Store(receipt)</div>
+<div class="text-text-secondary opacity-60"> }</div>
+</div>
+</div>
+<!-- SecGate & Compliance Pre-Flight Matrix -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">SECGATE PRE-FLIGHT VERIFICATION</span>
+<span class="text-success font-code-md text-[10px]">ALL PASS</span>
+</div>
+<div class="space-y-1.5 font-code-md text-[11px]">
+<!-- Check 1 -->
+<div class="p-2 rounded bg-surface border border-border flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-success text-[14px]">shield</span>
+<span class="text-on-surface">OPA Policy Check</span>
+</div>
+<span class="text-success">PASS (0 Violations)</span>
+</div>
+<!-- Check 2 -->
+<div class="p-2 rounded bg-surface border border-border flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-success text-[14px]">fingerprint</span>
+<span class="text-on-surface">Ed25519 Attestation</span>
+</div>
+<span class="text-primary">Key Paired</span>
+</div>
+<!-- Check 3 -->
+<div class="p-2 rounded bg-surface border border-border flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-success text-[14px]">bug_report</span>
+<span class="text-on-surface">Static Analysis &amp; CVEs</span>
+</div>
+<span class="text-success">0 Alerts (Clean)</span>
+</div>
+</div>
+</div>
+<!-- Invariant Verification Vector Telemetry Card -->
+<div class="p-3 bg-surface border border-border rounded-lg space-y-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary block">FORMAL INVARIANT STATUS</span>
+<div class="space-y-1 font-code-md text-[11px]">
+<div class="flex items-center justify-between text-text-secondary">
+<span>L ≤ AppliedIndex</span>
+<span class="text-success font-semibold">SATISFIED</span>
+</div>
+<div class="flex items-center justify-between text-text-secondary">
+<span>Leader Term Monotonic</span>
+<span class="text-success font-semibold">SATISFIED</span>
+</div>
+<div class="flex items-center justify-between text-text-secondary">
+<span>Quorum Lockless Read</span>
+<span class="text-success font-semibold">VERIFIED</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pane 3 Bottom Operational Delivery Actions -->
+<div class="p-4 bg-surface-container-lowest border-t border-border space-y-2">
+<button class="w-full py-2 px-3 rounded bg-primary-container text-on-primary-container hover:bg-primary font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">call_split</span>
+<span>Commit to Ephemeral Branch (dev-003)</span>
+</button>
+<button class="w-full py-2 px-3 rounded bg-surface hover:bg-surface-raised border border-border text-on-surface font-label-md text-label-md transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[16px]">rocket_launch</span>
+<span>Dispatch to MicroVM Runner</span>
+</button>
+<button class="w-full py-1.5 px-3 rounded text-error hover:bg-error/10 font-label-sm text-label-sm transition-colors flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]">delete</span>
+<span>Discard Diff</span>
+</button>
+</div>
+</div>
+</div>
+</div></main></div>
+<script src="/orbit-dashboards/orbit-api.js" defer></script>
+</body></html>
